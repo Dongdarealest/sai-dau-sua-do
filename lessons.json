@@ -11450,6 +11450,95 @@
    "image_src": "ngay-17/Tinh-huong-001-explain-you.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "quiz-017",
+   "code": "Quiz #017",
+   "type": "Quiz",
+   "topic": "ngữ pháp",
+   "date": "2026-11-28",
+   "title": "during và while",
+   "wrong": "While the meeting, I took notes.",
+   "wrong_note": "",
+   "right": "During the meeting, I took notes.",
+   "right_note": "",
+   "why": "during đi với danh từ, while đi với mệnh đề.",
+   "problem": "Trong buổi họp, bạn ghi chép mà viết While the meeting thì sai ở đâu?",
+   "core": "Sau during là danh từ, sau while là mệnh đề.",
+   "compare": [
+    {
+     "a": "During the meeting",
+     "b": "While we were in the meeting",
+     "note": "Một bên dùng danh từ, một bên dùng mệnh đề."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "I read a book during the flight.",
+     "wrong": "I read a book while the flight."
+    },
+    {
+     "right": "While she was cooking, he cleaned the house.",
+     "wrong": "During she was cooking, he cleaned the house."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I listened to music during the trip.",
+     "vi": "Tôi nghe nhạc trong suốt chuyến đi."
+    },
+    {
+     "en": "While I was waiting, I read a book.",
+     "vi": "Trong lúc chờ, tôi đọc một cuốn sách."
+    }
+   ],
+   "quiz": {
+    "question": "___ the meeting, I took notes.",
+    "prompt": "Chọn từ đúng để điền vào chỗ trống.",
+    "options": [
+     "While",
+     "During",
+     "When"
+    ],
+    "answer": 1,
+    "explanation": "the meeting là danh từ nên dùng during, còn while cần đi với mệnh đề."
+   },
+   "practice": [
+    {
+     "prompt": "Điền từ đúng: ___ the movie, my phone rang.",
+     "options": [
+      "While",
+      "During"
+     ],
+     "answer": 1,
+     "explanation": "the movie là danh từ nên dùng during."
+    },
+    {
+     "prompt": "Câu nào đúng?",
+     "options": [
+      "During I was sleeping, it rained.",
+      "While I was sleeping, it rained."
+     ],
+     "answer": 1,
+     "explanation": "I was sleeping là mệnh đề nên dùng while."
+    },
+    {
+     "prompt": "Điền từ đúng: She called me ___ I was driving.",
+     "options": [
+      "During",
+      "While"
+     ],
+     "answer": 1,
+     "explanation": "I was driving là mệnh đề nên dùng while."
+    }
+   ],
+   "remember": "Sau during là danh từ, sau while là mệnh đề.",
+   "fb": "https://www.facebook.com/1374376739101577/posts/122111803761550200",
+   "image_src": "ngay-17/Quiz-017-during-while.png",
+   "ipa": [],
+   "dict_links": [],
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {

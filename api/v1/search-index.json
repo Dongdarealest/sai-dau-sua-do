@@ -3166,5 +3166,34 @@
     "type": "Lỗi",
     "date": "2026-11-28",
     "paths": []
+  },
+  {
+    "slug": "quiz-017",
+    "code": "Quiz #017",
+    "title": "during và while",
+    "wrong": "While the meeting, I took notes.",
+    "right": "During the meeting, I took notes.",
+    "remember": "Sau during là danh từ, sau while là mệnh đề.",
+    "why": "during đi với danh từ, while đi với mệnh đề.",
+    "examples": [
+      "I listened to music during the trip. Tôi nghe nhạc trong suốt chuyến đi.",
+      "While I was waiting, I read a book. Trong lúc chờ, tôi đọc một cuốn sách."
+    ],
+    "quiz": [
+      "___ the meeting, I took notes.",
+      "Chọn từ đúng để điền vào chỗ trống.",
+      "While",
+      "During",
+      "When"
+    ],
+    "practice": [
+      "Điền từ đúng: ___ the movie, my phone rang. While During",
+      "Câu nào đúng? During I was sleeping, it rained. While I was sleeping, it rained.",
+      "Điền từ đúng: She called me ___ I was driving. During While"
+    ],
+    "topic": "ngữ pháp",
+    "type": "Quiz",
+    "date": "2026-11-28",
+    "paths": []
   }
 ]

@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 119,
-    "visible_lessons": 111,
+    "total_lessons": 120,
+    "visible_lessons": 112,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -1796,6 +1796,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/tinh-huong-001/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122111692713550200",
       "image": "ngay-17/Tinh-huong-001-explain-you.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "quiz-017",
+      "code": "Quiz #017",
+      "type": "Quiz",
+      "topic": "ngữ pháp",
+      "title": "during và while",
+      "date": "2026-11-28",
+      "wrong": "While the meeting, I took notes.",
+      "right": "During the meeting, I took notes.",
+      "remember": "Sau during là danh từ, sau while là mệnh đề.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-017/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122111803761550200",
+      "image": "ngay-17/Quiz-017-during-while.png",
       "show_in_ui": true
     }
   ]
