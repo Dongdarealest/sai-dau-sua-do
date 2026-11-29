@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 122,
-    "visible_lessons": 114,
+    "total_lessons": 123,
+    "visible_lessons": 115,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -1841,6 +1841,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/on-tap-003-i-agree/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122112116973550200",
       "image": "ngay-06/Loi-007-i-agree.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "do-5-giay-002",
+      "code": "Đố 5 giây #002",
+      "type": "Quiz",
+      "topic": "ngữ pháp",
+      "title": "be used to và động từ ing",
+      "date": "2026-11-29",
+      "wrong": "I am used to wake up early.",
+      "right": "I am used to waking up early.",
+      "remember": "Sau be used to, động từ thêm ing.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/do-5-giay-002/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122112195189550200",
+      "image": "ngay-18/Do-5-giay-002-used-to-waking-poster.png",
       "show_in_ui": true
     }
   ]

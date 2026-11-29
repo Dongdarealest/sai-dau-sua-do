@@ -3245,5 +3245,34 @@
     "type": "Lỗi",
     "date": "2026-11-29",
     "paths": []
+  },
+  {
+    "slug": "do-5-giay-002",
+    "code": "Đố 5 giây #002",
+    "title": "be used to và động từ ing",
+    "wrong": "I am used to wake up early.",
+    "right": "I am used to waking up early.",
+    "remember": "Sau be used to, động từ thêm ing.",
+    "why": "sau be used to phải dùng động từ thêm ing.",
+    "examples": [
+      "I am used to waking up early. Tôi quen dậy sớm.",
+      "She is used to working at night. Cô ấy quen làm việc vào ban đêm."
+    ],
+    "quiz": [
+      "I am used to ___ up early.",
+      "Chọn dạng đúng để điền vào chỗ trống.",
+      "wake",
+      "waking",
+      "woke"
+    ],
+    "practice": [
+      "Câu nào đúng? She is used to work at night. She is used to working at night.",
+      "Điền dạng đúng: He is used to ___ in a noisy office. (work) work working",
+      "Điền dạng đúng: We are used to ___ early on Mondays. (get up) get up getting up"
+    ],
+    "topic": "ngữ pháp",
+    "type": "Quiz",
+    "date": "2026-11-29",
+    "paths": []
   }
 ]

@@ -11676,6 +11676,95 @@
    "image_src": "ngay-06/Loi-007-i-agree.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "code": "Đố 5 giây #002",
+   "compare": [
+    {
+     "a": "I am used to waking up early.",
+     "b": "I am used to wake up early.",
+     "note": "Một bên dùng động từ thêm ing sau to, một bên dùng động từ nguyên thể."
+    }
+   ],
+   "core": "Sau be used to, động từ thêm ing.",
+   "date": "2026-11-29",
+   "dict_links": [],
+   "examples": [
+    {
+     "en": "I am used to waking up early.",
+     "vi": "Tôi quen dậy sớm."
+    },
+    {
+     "en": "She is used to working at night.",
+     "vi": "Cô ấy quen làm việc vào ban đêm."
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122112195189550200",
+   "image_src": "ngay-18/Do-5-giay-002-used-to-waking-poster.png",
+   "ipa": [],
+   "mistakes": [
+    {
+     "right": "I am used to waking up early.",
+     "wrong": "I am used to wake up early."
+    },
+    {
+     "right": "She is used to working at night.",
+     "wrong": "She is used to work at night."
+    }
+   ],
+   "practice": [
+    {
+     "answer": 1,
+     "explanation": "sau be used to phải dùng động từ thêm ing.",
+     "options": [
+      "She is used to work at night.",
+      "She is used to working at night."
+     ],
+     "prompt": "Câu nào đúng?"
+    },
+    {
+     "answer": 1,
+     "explanation": "sau be used to phải dùng động từ thêm ing.",
+     "options": [
+      "work",
+      "working"
+     ],
+     "prompt": "Điền dạng đúng: He is used to ___ in a noisy office. (work)"
+    },
+    {
+     "answer": 1,
+     "explanation": "sau be used to phải dùng động từ thêm ing.",
+     "options": [
+      "get up",
+      "getting up"
+     ],
+     "prompt": "Điền dạng đúng: We are used to ___ early on Mondays. (get up)"
+    }
+   ],
+   "problem": "Quen dậy sớm mà nói I am used to wake up early thì sai ở đâu?",
+   "quiz": {
+    "answer": 1,
+    "explanation": "sau be used to phải dùng động từ thêm ing.",
+    "options": [
+     "wake",
+     "waking",
+     "woke"
+    ],
+    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
+    "question": "I am used to ___ up early."
+   },
+   "reel": null,
+   "remember": "Sau be used to, động từ thêm ing.",
+   "right": "I am used to waking up early.",
+   "right_note": "",
+   "show_in_ui": true,
+   "slug": "do-5-giay-002",
+   "title": "be used to và động từ ing",
+   "topic": "ngữ pháp",
+   "type": "Quiz",
+   "why": "sau be used to phải dùng động từ thêm ing.",
+   "wrong": "I am used to wake up early.",
+   "wrong_note": ""
   }
  ],
  "site": {

@@ -1908,7 +1908,8 @@
         }
       ],
       "mistakes": [
-        "luu-lai-hoc-dan-001"
+        "luu-lai-hoc-dan-001",
+        "do-5-giay-002"
       ]
     },
     "earth": {
@@ -7735,7 +7736,8 @@
         }
       ],
       "mistakes": [
-        "loi-nhanh-000"
+        "loi-nhanh-000",
+        "do-5-giay-002"
       ]
     },
     "us": {
@@ -7765,7 +7767,9 @@
           "meaning": "đã từng"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "do-5-giay-002"
+      ]
     },
     "usually": {
       "senses": [
