@@ -11605,6 +11605,77 @@
    "dict_links": [],
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "on-tap-003-i-agree",
+   "code": "Ôn tập #003",
+   "type": "Lỗi",
+   "topic": "nhắc lại",
+   "date": "2026-11-29",
+   "title": "I agree",
+   "wrong": "I am agree with you.",
+   "wrong_note": "",
+   "right": "I agree with you.",
+   "right_note": "",
+   "problem": "Nhiều bạn thêm am trước agree khi đồng ý, câu nghe thừa một từ.",
+   "core": "Đồng ý thì dùng agree ngay sau chủ ngữ.",
+   "why": "agree là động từ nên đứng ngay sau chủ ngữ, không cần am. Thêm am là thừa một từ.",
+   "compare": [
+    {
+     "a": "I agree.",
+     "b": "I am happy.",
+     "note": "agree là động từ nên đi thẳng sau chủ ngữ, còn happy là tính từ nên cần am trước nó."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "We agree with the plan.",
+     "wrong": "We are agree with the plan."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I agree with the new plan.",
+     "vi": "Tôi đồng ý với kế hoạch mới."
+    },
+    {
+     "en": "She agrees with her manager.",
+     "vi": "Cô ấy đồng ý với quản lý của mình."
+    }
+   ],
+   "practice": [
+    {
+     "prompt": "Chọn câu đúng khi đồng ý trong buổi họp:",
+     "options": [
+      "I agree with the plan.",
+      "I am agree with the plan."
+     ],
+     "answer": 0,
+     "explanation": "agree là động từ, không cần am."
+    },
+    {
+     "prompt": "Điền từ còn thiếu: I ___ with your idea.",
+     "options": [
+      "agree",
+      "am agree"
+     ],
+     "answer": 0,
+     "explanation": "agree đứng ngay sau chủ ngữ, không cần am."
+    }
+   ],
+   "remember": "Nhớ: đồng ý chỉ nói I agree, không thêm am.",
+   "quiz": null,
+   "ipa": [],
+   "dict_links": [
+    {
+     "label": "Cambridge, agree",
+     "url": "https://dictionary.cambridge.org/dictionary/english/agree"
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122112116973550200",
+   "image_src": "ngay-06/Loi-007-i-agree.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {

@@ -3220,5 +3220,30 @@
     "type": "Lỗi",
     "date": "2026-11-29",
     "paths": []
+  },
+  {
+    "slug": "on-tap-003-i-agree",
+    "code": "Ôn tập #003",
+    "title": "I agree",
+    "wrong": "I am agree with you.",
+    "right": "I agree with you.",
+    "remember": "Nhớ: đồng ý chỉ nói I agree, không thêm am.",
+    "why": "agree là động từ nên đứng ngay sau chủ ngữ, không cần am. Thêm am là thừa một từ.",
+    "examples": [
+      "I agree with the new plan. Tôi đồng ý với kế hoạch mới.",
+      "She agrees with her manager. Cô ấy đồng ý với quản lý của mình."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Chọn câu đúng khi đồng ý trong buổi họp: I agree with the plan. I am agree with the plan.",
+      "Điền từ còn thiếu: I ___ with your idea. agree am agree"
+    ],
+    "topic": "nhắc lại",
+    "type": "Lỗi",
+    "date": "2026-11-29",
+    "paths": []
   }
 ]

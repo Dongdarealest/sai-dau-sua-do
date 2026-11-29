@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 121,
-    "visible_lessons": 113,
+    "total_lessons": 122,
+    "visible_lessons": 114,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -1826,6 +1826,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/on-tap-002-go-home/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122112050685550200",
       "image": "thu-thach-7-ngay/ngay-3-ve-nha.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "on-tap-003-i-agree",
+      "code": "Ôn tập #003",
+      "type": "Lỗi",
+      "topic": "nhắc lại",
+      "title": "I agree",
+      "date": "2026-11-29",
+      "wrong": "I am agree with you.",
+      "right": "I agree with you.",
+      "remember": "Nhớ: đồng ý chỉ nói I agree, không thêm am.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/on-tap-003-i-agree/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122112116973550200",
+      "image": "ngay-06/Loi-007-i-agree.png",
       "show_in_ui": true
     }
   ]
