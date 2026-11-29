@@ -11765,6 +11765,104 @@
    "why": "sau be used to phải dùng động từ thêm ing.",
    "wrong": "I am used to wake up early.",
    "wrong_note": ""
+  },
+  {
+   "code": "Chấm điểm câu của bạn #002",
+   "compare": [
+    {
+     "a": "She is listening to the radio.",
+     "b": "He is listening to a podcast.",
+     "note": "listen đi với to khi nói đang nghe cái gì."
+    },
+    {
+     "a": "Listen to me, please.",
+     "b": "Please listen carefully.",
+     "note": "Có đối tượng thì thêm to sau listen, không có đối tượng thì listen đứng một mình."
+    }
+   ],
+   "core": "What are you listening to? listen luôn đi với to khi có đối tượng đang nghe.",
+   "date": "2026-11-29",
+   "dict_links": [],
+   "examples": [
+    {
+     "en": "We are listening to the news.",
+     "vi": "Chúng tôi đang nghe tin tức."
+    },
+    {
+     "en": "They are listening to a story.",
+     "vi": "Họ đang nghe một câu chuyện."
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122112314757550200",
+   "image_src": "ngay-18/Cham-diem-cau-002-listening-to.png",
+   "ipa": [],
+   "mistakes": [
+    {
+     "right": "I am listening to a new song.",
+     "wrong": "I am listening a new song."
+    },
+    {
+     "right": "What song are you listening to?",
+     "wrong": "What song are you listening?"
+    }
+   ],
+   "practice": [
+    {
+     "answer": 0,
+     "explanation": "listen đi với to khi hỏi đang nghe cái gì.",
+     "options": [
+      "to",
+      "at",
+      "for"
+     ],
+     "prompt": "Điền từ đúng: What are you listening ___?"
+    },
+    {
+     "answer": 1,
+     "explanation": "listen đi với to, và đang nghe thì dùng am listening.",
+     "options": [
+      "I am listening music now.",
+      "I am listening to music now.",
+      "I listening to music now."
+     ],
+     "prompt": "Chọn câu đúng."
+    },
+    {
+     "answer": 0,
+     "explanation": "listen đi với to khi có đối tượng đang nghe.",
+     "options": [
+      "to",
+      "at",
+      "on"
+     ],
+     "prompt": "Điền từ đúng: She is listening ___ her favorite song."
+    }
+   ],
+   "problem": "Hỏi bạn đang nghe gì mà viết What are you listening thì thiếu một từ nhỏ ở cuối câu.",
+   "quiz": {
+    "answer": 1,
+    "explanation": "Câu này 5 điểm vì sai 1 chỗ: thiếu to cuối câu, listen phải đi với to khi hỏi đang nghe cái gì.",
+    "options": [
+     "10 điểm",
+     "5 điểm",
+     "0 điểm"
+    ],
+    "prompt": "What are you listening?",
+    "question": "Câu này được mấy điểm?"
+   },
+   "remember": "listen đi với to khi hỏi hoặc nói đang nghe cái gì.",
+   "right": "What are you listening to?",
+   "right_note": "Bạn đang nghe gì vậy?",
+   "slug": "cham-diem-cau-002",
+   "tip": "Nhớ nhanh: hỏi đang nghe gì thì câu phải kết thúc bằng to.",
+   "title": "listening to",
+   "topic": "ngữ pháp",
+   "type": "Lỗi",
+   "why": "Câu này sai 1 chỗ: listen đi với to khi hỏi đang nghe cái gì, thiếu to cuối câu.",
+   "wrong": "What are you listening?",
+   "wrong_note": "",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {

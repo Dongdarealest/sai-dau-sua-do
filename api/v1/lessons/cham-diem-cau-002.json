@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "cham-diem-cau-002",
+    "code": "Chấm điểm câu của bạn #002",
+    "type": "Lỗi",
+    "topic": "ngữ pháp",
+    "title": "listening to",
+    "date": "2026-11-29",
+    "wrong": "What are you listening?",
+    "wrong_note": "",
+    "right": "What are you listening to?",
+    "right_note": "Bạn đang nghe gì vậy?",
+    "why": "Câu này sai 1 chỗ: listen đi với to khi hỏi đang nghe cái gì, thiếu to cuối câu.",
+    "problem": "Hỏi bạn đang nghe gì mà viết What are you listening thì thiếu một từ nhỏ ở cuối câu.",
+    "core": "What are you listening to? listen luôn đi với to khi có đối tượng đang nghe.",
+    "compare": [
+      {
+        "a": "She is listening to the radio.",
+        "b": "He is listening to a podcast.",
+        "note": "listen đi với to khi nói đang nghe cái gì."
+      },
+      {
+        "a": "Listen to me, please.",
+        "b": "Please listen carefully.",
+        "note": "Có đối tượng thì thêm to sau listen, không có đối tượng thì listen đứng một mình."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "I am listening to a new song.",
+        "wrong": "I am listening a new song."
+      },
+      {
+        "right": "What song are you listening to?",
+        "wrong": "What song are you listening?"
+      }
+    ],
+    "remember": "listen đi với to khi hỏi hoặc nói đang nghe cái gì.",
+    "examples": [
+      {
+        "en": "We are listening to the news.",
+        "vi": "Chúng tôi đang nghe tin tức."
+      },
+      {
+        "en": "They are listening to a story.",
+        "vi": "Họ đang nghe một câu chuyện."
+      }
+    ],
+    "practice": [
+      {
+        "answer": 0,
+        "explanation": "listen đi với to khi hỏi đang nghe cái gì.",
+        "options": [
+          "to",
+          "at",
+          "for"
+        ],
+        "prompt": "Điền từ đúng: What are you listening ___?"
+      },
+      {
+        "answer": 1,
+        "explanation": "listen đi với to, và đang nghe thì dùng am listening.",
+        "options": [
+          "I am listening music now.",
+          "I am listening to music now.",
+          "I listening to music now."
+        ],
+        "prompt": "Chọn câu đúng."
+      },
+      {
+        "answer": 0,
+        "explanation": "listen đi với to khi có đối tượng đang nghe.",
+        "options": [
+          "to",
+          "at",
+          "on"
+        ],
+        "prompt": "Điền từ đúng: She is listening ___ her favorite song."
+      }
+    ],
+    "quiz": {
+      "answer": 1,
+      "explanation": "Câu này 5 điểm vì sai 1 chỗ: thiếu to cuối câu, listen phải đi với to khi hỏi đang nghe cái gì.",
+      "options": [
+        "10 điểm",
+        "5 điểm",
+        "0 điểm"
+      ],
+      "prompt": "What are you listening?",
+      "question": "Câu này được mấy điểm?"
+    },
+    "reel": null,
+    "tip": "Nhớ nhanh: hỏi đang nghe gì thì câu phải kết thúc bằng to.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [],
+    "image": "ngay-18/Cham-diem-cau-002-listening-to.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122112314757550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/cham-diem-cau-002/",
+    "show_in_ui": true
+  }
+}

@@ -3274,5 +3274,34 @@
     "type": "Quiz",
     "date": "2026-11-29",
     "paths": []
+  },
+  {
+    "slug": "cham-diem-cau-002",
+    "code": "Chấm điểm câu của bạn #002",
+    "title": "listening to",
+    "wrong": "What are you listening?",
+    "right": "What are you listening to?",
+    "remember": "listen đi với to khi hỏi hoặc nói đang nghe cái gì.",
+    "why": "Câu này sai 1 chỗ: listen đi với to khi hỏi đang nghe cái gì, thiếu to cuối câu.",
+    "examples": [
+      "We are listening to the news. Chúng tôi đang nghe tin tức.",
+      "They are listening to a story. Họ đang nghe một câu chuyện."
+    ],
+    "quiz": [
+      "Câu này được mấy điểm?",
+      "What are you listening?",
+      "10 điểm",
+      "5 điểm",
+      "0 điểm"
+    ],
+    "practice": [
+      "Điền từ đúng: What are you listening ___? to at for",
+      "Chọn câu đúng. I am listening music now. I am listening to music now. I listening to music now.",
+      "Điền từ đúng: She is listening ___ her favorite song. to at on"
+    ],
+    "topic": "ngữ pháp",
+    "type": "Lỗi",
+    "date": "2026-11-29",
+    "paths": []
   }
 ]

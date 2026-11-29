@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 123,
-    "visible_lessons": 115,
+    "total_lessons": 124,
+    "visible_lessons": 116,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -1856,6 +1856,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/do-5-giay-002/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122112195189550200",
       "image": "ngay-18/Do-5-giay-002-used-to-waking-poster.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "cham-diem-cau-002",
+      "code": "Chấm điểm câu của bạn #002",
+      "type": "Lỗi",
+      "topic": "ngữ pháp",
+      "title": "listening to",
+      "date": "2026-11-29",
+      "wrong": "What are you listening?",
+      "right": "What are you listening to?",
+      "remember": "listen đi với to khi hỏi hoặc nói đang nghe cái gì.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/cham-diem-cau-002/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122112314757550200",
+      "image": "ngay-18/Cham-diem-cau-002-listening-to.png",
       "show_in_ui": true
     }
   ]
