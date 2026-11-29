@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "on-tap-002-go-home",
+    "code": "Ôn tập #002",
+    "type": "Lỗi",
+    "topic": "nhắc lại",
+    "title": "go home",
+    "date": "2026-11-29",
+    "wrong": "I will go to home.",
+    "wrong_note": "",
+    "right": "I will go home.",
+    "right_note": "",
+    "why": "go home là cụm cố định, không có to. Thêm to là thừa một từ.",
+    "problem": "Nhiều bạn thêm to khi nói về nhà, câu nghe thừa một từ.",
+    "core": "go home không có to.",
+    "compare": [
+      {
+        "a": "go home",
+        "b": "go to school",
+        "note": "home là trạng từ chỉ nơi chốn nên không cần to, school là danh từ nên cần to."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "We go home after dinner.",
+        "wrong": "We go to home after dinner."
+      }
+    ],
+    "remember": "Nhớ: về nhà chỉ nói go home, không thêm to.",
+    "examples": [
+      {
+        "en": "I go home at 6 pm every day.",
+        "vi": "Tôi về nhà lúc 6 giờ chiều mỗi ngày."
+      },
+      {
+        "en": "She goes home after class.",
+        "vi": "Cô ấy về nhà sau giờ học."
+      }
+    ],
+    "practice": [
+      {
+        "answer": 0,
+        "explanation": "Câu đúng không có to.",
+        "options": [
+          "I go home now.",
+          "I go to home now."
+        ],
+        "prompt": "Chọn câu đúng khi tạm biệt bạn:"
+      },
+      {
+        "answer": 0,
+        "explanation": "home đứng ngay sau go, không cần to.",
+        "options": [
+          "home",
+          "to home"
+        ],
+        "prompt": "Điền từ còn thiếu: I will go ___ after work."
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": null,
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [],
+    "image": "thu-thach-7-ngay/ngay-3-ve-nha.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122112050685550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/on-tap-002-go-home/",
+    "show_in_ui": true
+  }
+}

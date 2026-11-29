@@ -11539,6 +11539,72 @@
    "dict_links": [],
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "code": "Ôn tập #002",
+   "compare": [
+    {
+     "a": "go home",
+     "b": "go to school",
+     "note": "home là trạng từ chỉ nơi chốn nên không cần to, school là danh từ nên cần to."
+    }
+   ],
+   "core": "go home không có to.",
+   "date": "2026-11-29",
+   "examples": [
+    {
+     "en": "I go home at 6 pm every day.",
+     "vi": "Tôi về nhà lúc 6 giờ chiều mỗi ngày."
+    },
+    {
+     "en": "She goes home after class.",
+     "vi": "Cô ấy về nhà sau giờ học."
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122112050685550200",
+   "image_src": "thu-thach-7-ngay/ngay-3-ve-nha.png",
+   "mistakes": [
+    {
+     "right": "We go home after dinner.",
+     "wrong": "We go to home after dinner."
+    }
+   ],
+   "practice": [
+    {
+     "answer": 0,
+     "explanation": "Câu đúng không có to.",
+     "options": [
+      "I go home now.",
+      "I go to home now."
+     ],
+     "prompt": "Chọn câu đúng khi tạm biệt bạn:"
+    },
+    {
+     "answer": 0,
+     "explanation": "home đứng ngay sau go, không cần to.",
+     "options": [
+      "home",
+      "to home"
+     ],
+     "prompt": "Điền từ còn thiếu: I will go ___ after work."
+    }
+   ],
+   "problem": "Nhiều bạn thêm to khi nói về nhà, câu nghe thừa một từ.",
+   "quiz": null,
+   "remember": "Nhớ: về nhà chỉ nói go home, không thêm to.",
+   "right": "I will go home.",
+   "right_note": "",
+   "slug": "on-tap-002-go-home",
+   "title": "go home",
+   "topic": "nhắc lại",
+   "type": "Lỗi",
+   "why": "go home là cụm cố định, không có to. Thêm to là thừa một từ.",
+   "wrong": "I will go to home.",
+   "wrong_note": "",
+   "ipa": [],
+   "dict_links": [],
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {

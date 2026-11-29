@@ -3195,5 +3195,30 @@
     "type": "Quiz",
     "date": "2026-11-28",
     "paths": []
+  },
+  {
+    "slug": "on-tap-002-go-home",
+    "code": "Ôn tập #002",
+    "title": "go home",
+    "wrong": "I will go to home.",
+    "right": "I will go home.",
+    "remember": "Nhớ: về nhà chỉ nói go home, không thêm to.",
+    "why": "go home là cụm cố định, không có to. Thêm to là thừa một từ.",
+    "examples": [
+      "I go home at 6 pm every day. Tôi về nhà lúc 6 giờ chiều mỗi ngày.",
+      "She goes home after class. Cô ấy về nhà sau giờ học."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Chọn câu đúng khi tạm biệt bạn: I go home now. I go to home now.",
+      "Điền từ còn thiếu: I will go ___ after work. home to home"
+    ],
+    "topic": "nhắc lại",
+    "type": "Lỗi",
+    "date": "2026-11-29",
+    "paths": []
   }
 ]

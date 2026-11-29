@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 120,
-    "visible_lessons": 112,
+    "total_lessons": 121,
+    "visible_lessons": 113,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -1811,6 +1811,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-017/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122111803761550200",
       "image": "ngay-17/Quiz-017-during-while.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "on-tap-002-go-home",
+      "code": "Ôn tập #002",
+      "type": "Lỗi",
+      "topic": "nhắc lại",
+      "title": "go home",
+      "date": "2026-11-29",
+      "wrong": "I will go to home.",
+      "right": "I will go home.",
+      "remember": "Nhớ: về nhà chỉ nói go home, không thêm to.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/on-tap-002-go-home/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122112050685550200",
+      "image": "thu-thach-7-ngay/ngay-3-ve-nha.png",
       "show_in_ui": true
     }
   ]
