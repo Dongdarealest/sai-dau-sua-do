@@ -3358,5 +3358,34 @@
     "type": "Lỗi",
     "date": "2026-11-25",
     "paths": []
+  },
+  {
+    "slug": "do-5-giay-001",
+    "code": "Đố 5 giây #001",
+    "title": "suggest và mệnh đề that",
+    "wrong": "She suggested me to go.",
+    "right": "She suggested that I go.",
+    "remember": "suggest that cộng mệnh đề, hoặc suggest cộng động từ thêm ing.",
+    "why": "suggest không đi với tân ngữ rồi to, dùng suggest that cộng mệnh đề.",
+    "examples": [
+      "She suggested that I go. Cô ấy gợi ý tôi đi.",
+      "He suggested going home early. Anh ấy gợi ý về nhà sớm."
+    ],
+    "quiz": [
+      "She suggested ___ early.",
+      "Chọn dạng đúng để điền vào chỗ trống.",
+      "me to go",
+      "that I go",
+      "me going"
+    ],
+    "practice": [
+      "Câu nào đúng? She suggested me to stay. She suggested that I stay.",
+      "Câu nào đúng? He suggested to go home. He suggested going home.",
+      "Câu nào đúng? I advise you to go early. I suggest you to go early."
+    ],
+    "topic": "ngữ pháp",
+    "type": "Quiz",
+    "date": "2026-11-26",
+    "paths": []
   }
 ]

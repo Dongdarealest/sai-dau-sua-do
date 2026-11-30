@@ -12044,6 +12044,95 @@
    "dict_links": [],
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "code": "Đố 5 giây #001",
+   "compare": [
+    {
+     "a": "She suggested that I go.",
+     "b": "She suggested me to go.",
+     "note": "Một bên dùng mệnh đề that sau suggest, một bên dùng sai mẫu người + to V."
+    }
+   ],
+   "core": "suggest that + mệnh đề, không dùng suggest + người + to V.",
+   "date": "2026-11-26",
+   "examples": [
+    {
+     "en": "She suggested that I go.",
+     "vi": "Cô ấy gợi ý tôi đi."
+    },
+    {
+     "en": "He suggested going home early.",
+     "vi": "Anh ấy gợi ý về nhà sớm."
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122110541895550200",
+   "image_src": "ngay-16/Do-5-giay-001-suggested-poster.png",
+   "mistakes": [
+    {
+     "right": "She suggested that I go.",
+     "wrong": "She suggested me to go."
+    },
+    {
+     "right": "He suggested going home early.",
+     "wrong": "He suggested me to go home early."
+    }
+   ],
+   "practice": [
+    {
+     "answer": 1,
+     "explanation": "suggest không đi với mẫu người + to V, dùng suggest that + mệnh đề.",
+     "options": [
+      "She suggested me to stay.",
+      "She suggested that I stay."
+     ],
+     "prompt": "Câu nào đúng?"
+    },
+    {
+     "answer": 1,
+     "explanation": "Sau suggest dùng động từ thêm ing khi không có mệnh đề that.",
+     "options": [
+      "He suggested to go home.",
+      "He suggested going home."
+     ],
+     "prompt": "Câu nào đúng?"
+    },
+    {
+     "answer": 0,
+     "explanation": "advise mới đi với mẫu người + to V, suggest thì không.",
+     "options": [
+      "I advise you to go early.",
+      "I suggest you to go early."
+     ],
+     "prompt": "Câu nào đúng?"
+    }
+   ],
+   "problem": "Cô ấy gợi ý tôi đi, câu này sai ở đâu?",
+   "quiz": {
+    "answer": 1,
+    "explanation": "suggest không đi với tân ngữ rồi to, dùng suggest that cộng mệnh đề.",
+    "options": [
+     "me to go",
+     "that I go",
+     "me going"
+    ],
+    "prompt": "Chọn dạng đúng để điền vào chỗ trống.",
+    "question": "She suggested ___ early."
+   },
+   "remember": "suggest that cộng mệnh đề, hoặc suggest cộng động từ thêm ing.",
+   "right": "She suggested that I go.",
+   "right_note": "Cô ấy gợi ý tôi đi.",
+   "slug": "do-5-giay-001",
+   "title": "suggest và mệnh đề that",
+   "topic": "ngữ pháp",
+   "type": "Quiz",
+   "why": "suggest không đi với tân ngữ rồi to, dùng suggest that cộng mệnh đề.",
+   "wrong": "She suggested me to go.",
+   "wrong_note": "Cô ấy gợi ý tôi đi.",
+   "ipa": [],
+   "dict_links": [],
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {

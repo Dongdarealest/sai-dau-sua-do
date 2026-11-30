@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 126,
-    "visible_lessons": 118,
+    "total_lessons": 127,
+    "visible_lessons": 119,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -1901,6 +1901,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-give-me-the-pdf/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122109754749550200",
       "image": "ngay-17/Bai-ghim-moi-v3-1080.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "do-5-giay-001",
+      "code": "Đố 5 giây #001",
+      "type": "Quiz",
+      "topic": "ngữ pháp",
+      "title": "suggest và mệnh đề that",
+      "date": "2026-11-26",
+      "wrong": "She suggested me to go.",
+      "right": "She suggested that I go.",
+      "remember": "suggest that cộng mệnh đề, hoặc suggest cộng động từ thêm ing.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/do-5-giay-001/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122110541895550200",
+      "image": "ngay-16/Do-5-giay-001-suggested-poster.png",
       "show_in_ui": true
     }
   ]
