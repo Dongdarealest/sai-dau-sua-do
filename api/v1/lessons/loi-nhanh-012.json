@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "loi-nhanh-012",
+    "code": "Lỗi nhanh #012",
+    "type": "Lỗi",
+    "topic": "công sở",
+    "title": "inform to me",
+    "date": "2026-11-30",
+    "wrong": "Please inform to me when you are free.",
+    "wrong_note": "Làm ơn cho tôi biết khi nào bạn rảnh.",
+    "right": "Please inform me when you are free.",
+    "right_note": "Làm ơn cho tôi biết khi nào bạn rảnh.",
+    "why": "inform đi thẳng với người, không có to.",
+    "problem": "Xin sếp báo lại khi rảnh, bạn viết Please inform to me, sếp đọc xong chờ xem to này đi với ai.",
+    "core": "inform đi thẳng với người, không có to.",
+    "compare": [
+      {
+        "a": "Can you inform to me about the meeting?",
+        "b": "Can you inform me about the meeting?",
+        "note": "inform đi thẳng với người, không có to."
+      },
+      {
+        "a": "Please inform to her when it is ready.",
+        "b": "Please inform her when it is ready.",
+        "note": "inform her, không nói inform to her."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "Please inform me if anything changes.",
+        "wrong": "Please inform to me if anything changes."
+      },
+      {
+        "right": "She will inform us about the result.",
+        "wrong": "She will inform to us about the result."
+      }
+    ],
+    "remember": "inform đi thẳng với người, không có to.",
+    "examples": [
+      {
+        "en": "Please inform me when the meeting starts.",
+        "vi": "Làm ơn cho tôi biết khi nào cuộc họp bắt đầu."
+      },
+      {
+        "en": "He will inform the team about the new plan.",
+        "vi": "Anh ấy sẽ báo cho cả nhóm về kế hoạch mới."
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Please ___ me when you are free.",
+        "kind": "fill_blank",
+        "options": [
+          "inform to",
+          "inform"
+        ],
+        "answer": 1,
+        "explanation": "inform đi thẳng với người, không có to."
+      },
+      {
+        "prompt": "Chọn câu đúng:",
+        "options": [
+          "Please inform to me about the delay.",
+          "Please inform me about the delay."
+        ],
+        "answer": 1,
+        "explanation": "inform đi với người, không dùng to."
+      },
+      {
+        "prompt": "She will ___ us about the result tomorrow.",
+        "kind": "fill_blank",
+        "options": [
+          "inform to",
+          "inform"
+        ],
+        "answer": 1,
+        "explanation": "inform đi thẳng với người nhận tin."
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": "Dùng khi nhờ ai báo lại, viết email.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [
+      {
+        "label": "Cambridge, inform",
+        "url": "https://dictionary.cambridge.org/dictionary/english/inform"
+      }
+    ],
+    "image": "ngay-16/Loi-nhanh-012-inform-me.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122112530397550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-nhanh-012/",
+    "show_in_ui": true
+  }
+}

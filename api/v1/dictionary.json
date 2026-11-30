@@ -2534,7 +2534,9 @@
           "meaning": "miễn phí, rảnh"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "loi-nhanh-012"
+      ]
     },
     "friday": {
       "senses": [
@@ -5370,7 +5372,8 @@
         "loi-nhanh-004",
         "loi-nhanh-005",
         "loi-nhanh-008",
-        "dang-c-001"
+        "dang-c-001",
+        "loi-nhanh-012"
       ]
     },
     "point": {
@@ -8178,7 +8181,8 @@
       ],
       "mistakes": [
         "cau-do-nguoc-001",
-        "reel-008"
+        "reel-008",
+        "loi-nhanh-012"
       ]
     },
     "where": {

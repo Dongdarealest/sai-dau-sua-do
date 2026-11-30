@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 124,
-    "visible_lessons": 116,
+    "total_lessons": 125,
+    "visible_lessons": 117,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -1871,6 +1871,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/cham-diem-cau-002/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122112314757550200",
       "image": "ngay-18/Cham-diem-cau-002-listening-to.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "loi-nhanh-012",
+      "code": "Lỗi nhanh #012",
+      "type": "Lỗi",
+      "topic": "công sở",
+      "title": "inform to me",
+      "date": "2026-11-30",
+      "wrong": "Please inform to me when you are free.",
+      "right": "Please inform me when you are free.",
+      "remember": "inform đi thẳng với người, không có to.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-nhanh-012/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122112530397550200",
+      "image": "ngay-16/Loi-nhanh-012-inform-me.png",
       "show_in_ui": true
     }
   ]

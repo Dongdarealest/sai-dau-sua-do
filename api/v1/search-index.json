@@ -3303,5 +3303,31 @@
     "type": "Lỗi",
     "date": "2026-11-29",
     "paths": []
+  },
+  {
+    "slug": "loi-nhanh-012",
+    "code": "Lỗi nhanh #012",
+    "title": "inform to me",
+    "wrong": "Please inform to me when you are free.",
+    "right": "Please inform me when you are free.",
+    "remember": "inform đi thẳng với người, không có to.",
+    "why": "inform đi thẳng với người, không có to.",
+    "examples": [
+      "Please inform me when the meeting starts. Làm ơn cho tôi biết khi nào cuộc họp bắt đầu.",
+      "He will inform the team about the new plan. Anh ấy sẽ báo cho cả nhóm về kế hoạch mới."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Please ___ me when you are free. inform to inform",
+      "Chọn câu đúng: Please inform to me about the delay. Please inform me about the delay.",
+      "She will ___ us about the result tomorrow. inform to inform"
+    ],
+    "topic": "công sở",
+    "type": "Lỗi",
+    "date": "2026-11-30",
+    "paths": []
   }
 ]
