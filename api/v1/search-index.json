@@ -3447,5 +3447,31 @@
     "type": "Lỗi",
     "date": "2026-11-30",
     "paths": []
+  },
+  {
+    "slug": "hoi-thoai-011",
+    "code": "Hội thoại #011",
+    "title": "3 times",
+    "wrong": "I have visited Da Lat for 3 times.",
+    "right": "I have visited Da Lat 3 times.",
+    "remember": "Nói số lần thì chỉ giữ số đếm, không thêm for.",
+    "why": "Nói số lần thì không dùng for, chỉ nói 3 times.",
+    "examples": [
+      "I have been to Da Lat 3 times, and I still love it. Tôi đã đến Đà Lạt 3 lần rồi mà vẫn mê nơi này.",
+      "She has called me 2 times today. Hôm nay cô ấy đã gọi cho tôi 2 lần."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "I have visited Da Lat 3 ___. times for times",
+      "They have met her ___ times this week. for 2 2",
+      "Sắp xếp thành câu đúng: 'I / have / visited / Da Lat / 3 / times / .' times I have visited Da Lat 3 ."
+    ],
+    "topic": "giao tiếp",
+    "type": "Lỗi",
+    "date": "2026-11-30",
+    "paths": []
   }
 ]

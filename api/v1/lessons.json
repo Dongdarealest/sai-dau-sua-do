@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 130,
-    "visible_lessons": 121,
+    "total_lessons": 131,
+    "visible_lessons": 122,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -1961,6 +1961,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/tinh-huong-002/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122112665859550200",
       "image": "ngay-19/Tinh-huong-002-good-cook.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "hoi-thoai-011",
+      "code": "Hội thoại #011",
+      "type": "Lỗi",
+      "topic": "giao tiếp",
+      "title": "3 times",
+      "date": "2026-11-30",
+      "wrong": "I have visited Da Lat for 3 times.",
+      "right": "I have visited Da Lat 3 times.",
+      "remember": "Nói số lần thì chỉ giữ số đếm, không thêm for.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/hoi-thoai-011/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122112769521550200",
+      "image": "ngay-14/Hoi-thoai-011-3-times.png",
       "show_in_ui": true
     }
   ]

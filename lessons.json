@@ -12399,6 +12399,107 @@
    "why": "cooker là cái bếp, cook mới là người nấu ăn. Khen cook thành khen cái bếp.",
    "wrong": "You are a good cooker.",
    "wrong_note": ""
+  },
+  {
+   "code": "Hội thoại #011",
+   "compare": [
+    {
+     "a": "He has been to Ha Long for 2 times.",
+     "b": "He has been to Ha Long 2 times.",
+     "note": "Nói số lần thì bỏ for, chỉ giữ số đếm."
+    },
+    {
+     "a": "We have tried this dish for 4 times.",
+     "b": "We have tried this dish 4 times.",
+     "note": "Thử món này 4 lần thì nói 4 times, không thêm for."
+    }
+   ],
+   "core": "Nói số lần thì dùng số đếm ngay sau động từ, không thêm for.",
+   "date": "2026-11-30",
+   "dict_links": [],
+   "examples": [
+    {
+     "en": "I have been to Da Lat 3 times, and I still love it.",
+     "vi": "Tôi đã đến Đà Lạt 3 lần rồi mà vẫn mê nơi này."
+    },
+    {
+     "en": "She has called me 2 times today.",
+     "vi": "Hôm nay cô ấy đã gọi cho tôi 2 lần."
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122112769521550200",
+   "image_src": "ngay-14/Hoi-thoai-011-3-times.png",
+   "ipa": [],
+   "mistakes": [
+    {
+     "right": "I have read this book 3 times.",
+     "wrong": "I have read this book for 3 times."
+    },
+    {
+     "right": "They have met her 2 times this week.",
+     "wrong": "They have met her for 2 times this week."
+    }
+   ],
+   "practice": [
+    {
+     "answer": 0,
+     "explanation": "Nói số lần thì nói 3 times, không thêm for.",
+     "kind": "fill_blank",
+     "options": [
+      "times",
+      "for times"
+     ],
+     "prompt": "I have visited Da Lat 3 ___."
+    },
+    {
+     "answer": 1,
+     "explanation": "Nói số lần thì chỉ giữ số đếm, không thêm for.",
+     "kind": "fill_blank",
+     "options": [
+      "for 2",
+      "2"
+     ],
+     "prompt": "They have met her ___ times this week."
+    },
+    {
+     "answer": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      0,
+      6
+     ],
+     "explanation": "Xếp đúng thứ tự: I, have, visited, Da Lat, 3, times, dấu chấm.",
+     "kind": "word_order",
+     "options": [
+      "times",
+      "I",
+      "have",
+      "visited",
+      "Da Lat",
+      "3",
+      "."
+     ],
+     "prompt": "Sắp xếp thành câu đúng: 'I / have / visited / Da Lat / 3 / times / .'"
+    }
+   ],
+   "problem": "Bạn khoe với bạn bè rằng mình đã đến Đà Lạt 3 lần, nhưng thêm for vào giữa câu khiến người nghe khựng lại một nhịp.",
+   "quiz": null,
+   "remember": "Nói số lần thì chỉ giữ số đếm, không thêm for.",
+   "right": "I have visited Da Lat 3 times.",
+   "right_note": "Tôi đã đến Đà Lạt 3 lần.",
+   "slug": "hoi-thoai-011",
+   "tip": "Dùng khi khoe mình đã làm gì đó mấy lần, kể chuyện đi chơi hay xem phim.",
+   "title": "3 times",
+   "topic": "giao tiếp",
+   "type": "Lỗi",
+   "why": "Nói số lần thì không dùng for, chỉ nói 3 times.",
+   "wrong": "I have visited Da Lat for 3 times.",
+   "wrong_note": "Tôi đã đến Đà Lạt 3 lần.",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
