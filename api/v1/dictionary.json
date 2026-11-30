@@ -1405,7 +1405,9 @@
           "example_vi": "Tôi nấu bữa tối."
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "tinh-huong-002"
+      ]
     },
     "correct": {
       "senses": [

@@ -3421,5 +3421,31 @@
     "type": "Mẫu câu",
     "date": "2026-11-30",
     "paths": []
+  },
+  {
+    "slug": "tinh-huong-002",
+    "code": "Tình huống #002",
+    "title": "Khen chủ nhà nấu ngon",
+    "wrong": "You are a good cooker.",
+    "right": "You are a good cook.",
+    "remember": "Khen người nấu ăn thì dùng cook, cooker là cái bếp.",
+    "why": "cooker là cái bếp, cook mới là người nấu ăn. Khen cook thành khen cái bếp.",
+    "examples": [
+      "My mom is a very good cook. Mẹ tôi nấu ăn rất ngon.",
+      "He wants to be a cook one day. Một ngày nào đó anh ấy muốn trở thành đầu bếp."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "You are a good ___. cooker cook cooking",
+      "She is a great ___. cooker cook",
+      "The rice ___ is on the table. cook cooker cooks"
+    ],
+    "topic": "giao tiếp",
+    "type": "Lỗi",
+    "date": "2026-11-30",
+    "paths": []
   }
 ]

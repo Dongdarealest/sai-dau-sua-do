@@ -12309,6 +12309,96 @@
    "image_src": "ngay-19/Tong-hop-002-slide-1.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "code": "Tình huống #002",
+   "compare": [
+    {
+     "a": "You are a good cooker.",
+     "b": "You are a good cook.",
+     "note": "cooker là cái bếp, chủ nhà nghe thành bị chê là đồ vật."
+    }
+   ],
+   "core": "cooker là đồ vật, cook là người nấu ăn.",
+   "date": "2026-11-30",
+   "dict_links": [
+    {
+     "label": "Cambridge, cook",
+     "url": "https://dictionary.cambridge.org/dictionary/english/cook"
+    },
+    {
+     "label": "Cambridge, cooker",
+     "url": "https://dictionary.cambridge.org/dictionary/english/cooker"
+    }
+   ],
+   "examples": [
+    {
+     "en": "My mom is a very good cook.",
+     "vi": "Mẹ tôi nấu ăn rất ngon."
+    },
+    {
+     "en": "He wants to be a cook one day.",
+     "vi": "Một ngày nào đó anh ấy muốn trở thành đầu bếp."
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122112665859550200",
+   "image_src": "ngay-19/Tinh-huong-002-good-cook.png",
+   "ipa": [],
+   "mistakes": [
+    {
+     "right": "You are a good cook.",
+     "wrong": "You are a good cooker."
+    },
+    {
+     "right": "She is a great cook.",
+     "wrong": "She is a great cooker."
+    }
+   ],
+   "practice": [
+    {
+     "answer": 1,
+     "explanation": "cook là người nấu ăn, cooker là cái bếp.",
+     "options": [
+      "cooker",
+      "cook",
+      "cooking"
+     ],
+     "prompt": "You are a good ___."
+    },
+    {
+     "answer": 1,
+     "explanation": "Khen người nấu ngon thì dùng cook.",
+     "options": [
+      "cooker",
+      "cook"
+     ],
+     "prompt": "She is a great ___."
+    },
+    {
+     "answer": 1,
+     "explanation": "cooker là đồ vật, nồi cơm điện là rice cooker.",
+     "options": [
+      "cook",
+      "cooker",
+      "cooks"
+     ],
+     "prompt": "The rice ___ is on the table."
+    }
+   ],
+   "problem": "Nhiều bạn khen chủ nhà nấu ngon bằng You are a good cooker.",
+   "quiz": null,
+   "reel": null,
+   "remember": "Khen người nấu ăn thì dùng cook, cooker là cái bếp.",
+   "right": "You are a good cook.",
+   "right_note": "",
+   "show_in_ui": true,
+   "slug": "tinh-huong-002",
+   "title": "Khen chủ nhà nấu ngon",
+   "topic": "giao tiếp",
+   "type": "Lỗi",
+   "why": "cooker là cái bếp, cook mới là người nấu ăn. Khen cook thành khen cái bếp.",
+   "wrong": "You are a good cooker.",
+   "wrong_note": ""
   }
  ],
  "site": {

@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 129,
-    "visible_lessons": 120,
+    "total_lessons": 130,
+    "visible_lessons": 121,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -1946,6 +1946,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/tong-hop-002/",
       "fb": "https://www.facebook.com/61596506009854/posts/122112605805550200/",
       "image": "ngay-19/Tong-hop-002-slide-1.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "tinh-huong-002",
+      "code": "Tình huống #002",
+      "type": "Lỗi",
+      "topic": "giao tiếp",
+      "title": "Khen chủ nhà nấu ngon",
+      "date": "2026-11-30",
+      "wrong": "You are a good cooker.",
+      "right": "You are a good cook.",
+      "remember": "Khen người nấu ăn thì dùng cook, cooker là cái bếp.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/tinh-huong-002/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122112665859550200",
+      "image": "ngay-19/Tinh-huong-002-good-cook.png",
       "show_in_ui": true
     }
   ]
