@@ -3329,5 +3329,34 @@
     "type": "Lỗi",
     "date": "2026-11-30",
     "paths": []
+  },
+  {
+    "slug": "loi-give-me-the-pdf",
+    "code": "Bài ghim v3",
+    "title": "Nhờ gửi tài liệu lịch sự",
+    "wrong": "Give me the PDF.",
+    "right": "Could you please send me the PDF?",
+    "remember": "Nhờ ai làm gì thì hỏi bằng could you please, không ra lệnh.",
+    "why": "Nhờ ai gửi tài liệu thì dùng câu hỏi lịch sự với could you please, không ra lệnh.",
+    "examples": [
+      "Could you please send me the PDF? Bạn gửi giúp mình file PDF được không?",
+      "Could you please check this report? Bạn kiểm tra giúp mình báo cáo này được không?"
+    ],
+    "quiz": [
+      "Nhờ đồng nghiệp gửi file PDF, câu nào đúng?",
+      "Chọn câu nhờ lịch sự nhất.",
+      "Give me the PDF.",
+      "Could you please send me the PDF?",
+      "You send me the PDF."
+    ],
+    "practice": [
+      "Câu nào lịch sự hơn khi nhờ đồng nghiệp gửi file? Give me the file. Could you please send me the file?",
+      "Câu nào đúng khi nhờ sếp gửi báo cáo? Send me the report now. Could you please send me the report?",
+      "Câu nào đúng khi nhờ giúp đỡ? Could you please help me with this? Give me help with this."
+    ],
+    "topic": "giao tiếp",
+    "type": "Lỗi",
+    "date": "2026-11-25",
+    "paths": []
   }
 ]

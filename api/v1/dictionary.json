@@ -1424,7 +1424,8 @@
         }
       ],
       "mistakes": [
-        "dang-c-001"
+        "dang-c-001",
+        "loi-give-me-the-pdf"
       ]
     },
     "country": {
@@ -2675,7 +2676,9 @@
           "example_vi": "Đưa tay cho tôi."
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "loi-give-me-the-pdf"
+      ]
     },
     "glass": {
       "senses": [
@@ -6033,7 +6036,8 @@
         }
       ],
       "mistakes": [
-        "loi-nhanh-004"
+        "loi-nhanh-004",
+        "loi-give-me-the-pdf"
       ]
     },
     "sent": {

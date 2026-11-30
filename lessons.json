@@ -11955,6 +11955,95 @@
    "image_src": "ngay-16/Loi-nhanh-012-inform-me.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "code": "Bài ghim v3",
+   "compare": [
+    {
+     "a": "Could you please send me the PDF?",
+     "b": "Give me the PDF.",
+     "note": "Một bên là câu hỏi lịch sự, một bên là câu ra lệnh."
+    }
+   ],
+   "core": "Nhờ ai làm gì thì hỏi lịch sự bằng could you please.",
+   "date": "2026-11-25",
+   "examples": [
+    {
+     "en": "Could you please send me the PDF?",
+     "vi": "Bạn gửi giúp mình file PDF được không?"
+    },
+    {
+     "en": "Could you please check this report?",
+     "vi": "Bạn kiểm tra giúp mình báo cáo này được không?"
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122109754749550200",
+   "image_src": "ngay-17/Bai-ghim-moi-v3-1080.png",
+   "mistakes": [
+    {
+     "right": "Could you please send me the PDF?",
+     "wrong": "Give me the PDF."
+    },
+    {
+     "right": "Could you please check this report?",
+     "wrong": "Check this report."
+    }
+   ],
+   "practice": [
+    {
+     "answer": 1,
+     "explanation": "Nhờ đồng nghiệp thì dùng could you please, không ra lệnh.",
+     "options": [
+      "Give me the file.",
+      "Could you please send me the file?"
+     ],
+     "prompt": "Câu nào lịch sự hơn khi nhờ đồng nghiệp gửi file?"
+    },
+    {
+     "answer": 1,
+     "explanation": "Could you please là cách nhờ lịch sự nhất trong công sở.",
+     "options": [
+      "Send me the report now.",
+      "Could you please send me the report?"
+     ],
+     "prompt": "Câu nào đúng khi nhờ sếp gửi báo cáo?"
+    },
+    {
+     "answer": 0,
+     "explanation": "Câu hỏi lịch sự dùng could you please, không dùng give me.",
+     "options": [
+      "Could you please help me with this?",
+      "Give me help with this."
+     ],
+     "prompt": "Câu nào đúng khi nhờ giúp đỡ?"
+    }
+   ],
+   "problem": "Nhờ đồng nghiệp gửi file, bạn nhắn gọn 4 chữ Give me the PDF.",
+   "quiz": {
+    "answer": 1,
+    "explanation": "Nhờ ai gửi tài liệu thì dùng câu hỏi lịch sự với could you please.",
+    "options": [
+     "Give me the PDF.",
+     "Could you please send me the PDF?",
+     "You send me the PDF."
+    ],
+    "prompt": "Chọn câu nhờ lịch sự nhất.",
+    "question": "Nhờ đồng nghiệp gửi file PDF, câu nào đúng?"
+   },
+   "remember": "Nhờ ai làm gì thì hỏi bằng could you please, không ra lệnh.",
+   "right": "Could you please send me the PDF?",
+   "right_note": "Bạn gửi giúp mình file PDF được không?",
+   "slug": "loi-give-me-the-pdf",
+   "title": "Nhờ gửi tài liệu lịch sự",
+   "topic": "giao tiếp",
+   "type": "Lỗi",
+   "why": "Nhờ ai gửi tài liệu thì dùng câu hỏi lịch sự với could you please, không ra lệnh.",
+   "wrong": "Give me the PDF.",
+   "wrong_note": "Bạn nhắn gọn 4 chữ khi nhờ đồng nghiệp gửi file.",
+   "ipa": [],
+   "dict_links": [],
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
