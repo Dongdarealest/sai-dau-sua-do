@@ -12133,6 +12133,64 @@
    "dict_links": [],
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "code": "Reel 8 từ #001",
+   "core": "desk, chair, laptop, keyboard, mouse, monitor, printer, notebook.",
+   "date": "2026-11-27",
+   "examples": [
+    {
+     "en": "Desk",
+     "vi": "bàn làm việc"
+    },
+    {
+     "en": "Chair",
+     "vi": "ghế"
+    },
+    {
+     "en": "Laptop",
+     "vi": "máy tính xách tay"
+    },
+    {
+     "en": "Keyboard",
+     "vi": "bàn phím"
+    },
+    {
+     "en": "Mouse",
+     "vi": "chuột máy tính"
+    },
+    {
+     "en": "Monitor",
+     "vi": "màn hình"
+    },
+    {
+     "en": "Printer",
+     "vi": "máy in"
+    },
+    {
+     "en": "Notebook",
+     "vi": "sổ tay"
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122111163195550200",
+   "image_src": "reels/frames/reel-a-001-f1.png",
+   "problem": "8 đồ dùng trên bàn làm việc, bạn biết mấy từ?",
+   "remember": "monitor là màn hình, mouse là chuột máy tính, keyboard là bàn phím.",
+   "right": "This is a monitor.",
+   "right_note": "Đây là màn hình máy tính.",
+   "slug": "reel-a-001",
+   "title": "8 đồ dùng trên bàn làm việc",
+   "topic": "công sở",
+   "type": "Reels",
+   "why": "monitor là màn hình máy tính; 8 đồ dùng trên bàn: desk, chair, laptop, keyboard, mouse, monitor, printer, notebook.",
+   "wrong": "I don't know the name of this thing on my desk.",
+   "wrong_note": "Tôi không biết tên thứ này trên bàn làm việc.",
+   "ipa": [],
+   "dict_links": [],
+   "quiz": null,
+   "practice": [],
+   "reel": null,
+   "show_in_ui": false
   }
  ],
  "site": {

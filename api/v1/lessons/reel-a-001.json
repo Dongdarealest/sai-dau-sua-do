@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "reel-a-001",
+    "code": "Reel 8 từ #001",
+    "type": "Reels",
+    "topic": "công sở",
+    "title": "8 đồ dùng trên bàn làm việc",
+    "date": "2026-11-27",
+    "wrong": "I don't know the name of this thing on my desk.",
+    "wrong_note": "Tôi không biết tên thứ này trên bàn làm việc.",
+    "right": "This is a monitor.",
+    "right_note": "Đây là màn hình máy tính.",
+    "why": "monitor là màn hình máy tính; 8 đồ dùng trên bàn: desk, chair, laptop, keyboard, mouse, monitor, printer, notebook.",
+    "problem": "8 đồ dùng trên bàn làm việc, bạn biết mấy từ?",
+    "core": "desk, chair, laptop, keyboard, mouse, monitor, printer, notebook.",
+    "compare": [],
+    "mistakes": [],
+    "remember": "monitor là màn hình, mouse là chuột máy tính, keyboard là bàn phím.",
+    "examples": [
+      {
+        "en": "Desk",
+        "vi": "bàn làm việc"
+      },
+      {
+        "en": "Chair",
+        "vi": "ghế"
+      },
+      {
+        "en": "Laptop",
+        "vi": "máy tính xách tay"
+      },
+      {
+        "en": "Keyboard",
+        "vi": "bàn phím"
+      },
+      {
+        "en": "Mouse",
+        "vi": "chuột máy tính"
+      },
+      {
+        "en": "Monitor",
+        "vi": "màn hình"
+      },
+      {
+        "en": "Printer",
+        "vi": "máy in"
+      },
+      {
+        "en": "Notebook",
+        "vi": "sổ tay"
+      }
+    ],
+    "practice": [],
+    "quiz": null,
+    "reel": null,
+    "tip": null,
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [],
+    "image": "reels/frames/reel-a-001-f1.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122111163195550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/reel-a-001/",
+    "show_in_ui": false
+  }
+}

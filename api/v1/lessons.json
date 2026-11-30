@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 127,
+    "total_lessons": 128,
     "visible_lessons": 119,
     "source": {
       "name": "Sai Đâu Sửa Đó",
@@ -1917,6 +1917,21 @@
       "fb": "https://www.facebook.com/1374376739101577/posts/122110541895550200",
       "image": "ngay-16/Do-5-giay-001-suggested-poster.png",
       "show_in_ui": true
+    },
+    {
+      "slug": "reel-a-001",
+      "code": "Reel 8 từ #001",
+      "type": "Reels",
+      "topic": "công sở",
+      "title": "8 đồ dùng trên bàn làm việc",
+      "date": "2026-11-27",
+      "wrong": "I don't know the name of this thing on my desk.",
+      "right": "This is a monitor.",
+      "remember": "monitor là màn hình, mouse là chuột máy tính, keyboard là bàn phím.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/reel-a-001/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122111163195550200",
+      "image": "reels/frames/reel-a-001-f1.png",
+      "show_in_ui": false
     }
   ]
 }
