@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 128,
-    "visible_lessons": 119,
+    "total_lessons": 129,
+    "visible_lessons": 120,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -1932,6 +1932,21 @@
       "fb": "https://www.facebook.com/1374376739101577/posts/122111163195550200",
       "image": "reels/frames/reel-a-001-f1.png",
       "show_in_ui": false
+    },
+    {
+      "slug": "tong-hop-002",
+      "code": "Tổng hợp #002",
+      "type": "Mẫu câu",
+      "topic": "ngữ pháp",
+      "title": "Tổng hợp câu hỏi đuôi",
+      "date": "2026-11-30",
+      "wrong": "She is nice, is she?",
+      "right": "She is nice, isn't she?",
+      "remember": "Khẳng định đuôi phủ định, phủ định đuôi khẳng định, đuôi dùng trợ động từ của câu chính.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/tong-hop-002/",
+      "fb": "https://www.facebook.com/61596506009854/posts/122112605805550200/",
+      "image": "ngay-19/Tong-hop-002-slide-1.png",
+      "show_in_ui": true
     }
   ]
 }

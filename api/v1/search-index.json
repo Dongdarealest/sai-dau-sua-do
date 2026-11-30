@@ -3387,5 +3387,39 @@
     "type": "Quiz",
     "date": "2026-11-26",
     "paths": []
+  },
+  {
+    "slug": "tong-hop-002",
+    "code": "Tổng hợp #002",
+    "title": "Tổng hợp câu hỏi đuôi",
+    "wrong": "She is nice, is she?",
+    "right": "She is nice, isn't she?",
+    "remember": "Khẳng định đuôi phủ định, phủ định đuôi khẳng định, đuôi dùng trợ động từ của câu chính.",
+    "why": "Đuôi hỏi sai dấu thì người nghe không biết bạn đang hỏi hay đang khẳng định.",
+    "examples": [
+      "She isn't nice, is she? Cô ấy không tốt bụng, phải không?",
+      "You like tea, don't you? Bạn thích trà, phải không?",
+      "He can swim, can't he? Anh ấy bơi được, phải không?",
+      "I am late, aren't I? Tôi đến muộn, phải không?",
+      "Let's go, shall we? Đi thôi, nhé?",
+      "Open the door, will you? Mở cửa giúp tôi, được không?",
+      "He likes tea, doesn't he? Anh ấy thích trà, phải không?"
+    ],
+    "quiz": [
+      "You are a student, ___?",
+      "Chọn đuôi hỏi đúng.",
+      "aren't you",
+      "don't you",
+      "isn't you"
+    ],
+    "practice": [
+      "Điền đuôi hỏi đúng: They are happy, ___? aren't they are they don't they",
+      "Điền đuôi hỏi đúng: It rains a lot, ___? doesn't it does it isn't it",
+      "Điền đuôi hỏi đúng: You don't like coffee, ___? do you don't you are you"
+    ],
+    "topic": "ngữ pháp",
+    "type": "Mẫu câu",
+    "date": "2026-11-30",
+    "paths": []
   }
 ]

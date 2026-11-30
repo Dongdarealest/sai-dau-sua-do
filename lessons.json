@@ -12191,6 +12191,124 @@
    "practice": [],
    "reel": null,
    "show_in_ui": false
+  },
+  {
+   "slug": "tong-hop-002",
+   "code": "Tổng hợp #002",
+   "type": "Mẫu câu",
+   "topic": "ngữ pháp",
+   "date": "2026-11-30",
+   "title": "Tổng hợp câu hỏi đuôi",
+   "wrong": "She is nice, is she?",
+   "wrong_note": "",
+   "right": "She is nice, isn't she?",
+   "right_note": "",
+   "why": "Đuôi hỏi sai dấu thì người nghe không biết bạn đang hỏi hay đang khẳng định.",
+   "problem": "Nhờ bạn xác nhận một câu, thêm đuôi hỏi sai thì người nghe bối rối.",
+   "core": "Khẳng định thì đuôi phủ định, phủ định thì đuôi khẳng định, đuôi hỏi dùng trợ động từ, be hoặc modal của câu chính.",
+   "compare": [
+    {
+     "a": "isn't she",
+     "b": "is she",
+     "note": "Câu khẳng định thì đuôi phủ định."
+    },
+    {
+     "a": "don't you",
+     "b": "do you",
+     "note": "Câu có like thì đuôi dùng don't, không dùng do."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "aren't I",
+     "wrong": "am I"
+    },
+    {
+     "right": "doesn't he",
+     "wrong": "does he"
+    }
+   ],
+   "tip": "Trường hợp đặc biệt: I am thì đuôi là aren't I, Let's thì đuôi là shall we, câu mệnh lệnh thì đuôi là will you.",
+   "examples": [
+    {
+     "en": "She isn't nice, is she?",
+     "vi": "Cô ấy không tốt bụng, phải không?"
+    },
+    {
+     "en": "You like tea, don't you?",
+     "vi": "Bạn thích trà, phải không?"
+    },
+    {
+     "en": "He can swim, can't he?",
+     "vi": "Anh ấy bơi được, phải không?"
+    },
+    {
+     "en": "I am late, aren't I?",
+     "vi": "Tôi đến muộn, phải không?"
+    },
+    {
+     "en": "Let's go, shall we?",
+     "vi": "Đi thôi, nhé?"
+    },
+    {
+     "en": "Open the door, will you?",
+     "vi": "Mở cửa giúp tôi, được không?"
+    },
+    {
+     "en": "He likes tea, doesn't he?",
+     "vi": "Anh ấy thích trà, phải không?"
+    }
+   ],
+   "quiz": {
+    "question": "You are a student, ___?",
+    "prompt": "Chọn đuôi hỏi đúng.",
+    "options": [
+     "aren't you",
+     "don't you",
+     "isn't you"
+    ],
+    "answer": 0,
+    "explanation": "Đuôi hỏi đảo dấu: khẳng định thì đuôi phủ định, aren't you là đáp án đúng."
+   },
+   "practice": [
+    {
+     "prompt": "Điền đuôi hỏi đúng: They are happy, ___?",
+     "options": [
+      "aren't they",
+      "are they",
+      "don't they"
+     ],
+     "answer": 0,
+     "explanation": "Câu khẳng định thì đuôi phủ định, are thì đuôi là aren't they."
+    },
+    {
+     "prompt": "Điền đuôi hỏi đúng: It rains a lot, ___?",
+     "options": [
+      "doesn't it",
+      "does it",
+      "isn't it"
+     ],
+     "answer": 0,
+     "explanation": "Câu khẳng định thì đuôi phủ định, rains thì đuôi là doesn't it."
+    },
+    {
+     "prompt": "Điền đuôi hỏi đúng: You don't like coffee, ___?",
+     "options": [
+      "do you",
+      "don't you",
+      "are you"
+     ],
+     "answer": 0,
+     "explanation": "Câu phủ định thì đuôi khẳng định, don't thì đuôi là do you."
+    }
+   ],
+   "remember": "Khẳng định đuôi phủ định, phủ định đuôi khẳng định, đuôi dùng trợ động từ của câu chính.",
+   "ipa": [],
+   "dict_links": [],
+   "fb": "https://www.facebook.com/61596506009854/posts/122112605805550200/",
+   "image_src": "ngay-19/Tong-hop-002-slide-1.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
