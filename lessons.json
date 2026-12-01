@@ -12500,6 +12500,93 @@
    "wrong_note": "Tôi đã đến Đà Lạt 3 lần.",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "code": "Lỗi nhanh #009",
+   "compare": [
+    {
+     "a": "Can I ask a leave on Friday?",
+     "b": "Can I take a day off on Friday?",
+     "note": "xin nghỉ một ngày nói take a day off."
+    },
+    {
+     "a": "She asked a leave yesterday.",
+     "b": "She took a day off yesterday.",
+     "note": "nghỉ phép hôm qua nói took a day off."
+    }
+   ],
+   "core": "take a day off là cụm cố định để xin nghỉ một ngày.",
+   "date": "2026-12-01",
+   "dict_links": [],
+   "examples": [
+    {
+     "en": "I will take a day off on Friday.",
+     "vi": "Thứ Sáu tôi sẽ nghỉ một ngày."
+    },
+    {
+     "en": "She took a day off to visit her family.",
+     "vi": "Cô ấy nghỉ một ngày để thăm gia đình."
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122113066287550200",
+   "image_src": "ngay-13/Loi-nhanh-009-take-a-day-off.png",
+   "ipa": [],
+   "mistakes": [
+    {
+     "right": "I want to take a day off next Monday.",
+     "wrong": "I want to ask a leave next Monday."
+    },
+    {
+     "right": "He took a day off last week.",
+     "wrong": "He asked a leave last week."
+    }
+   ],
+   "practice": [
+    {
+     "answer": 1,
+     "explanation": "xin nghỉ phép nói take a day off.",
+     "kind": "fill_blank",
+     "options": [
+      "ask a leave",
+      "take a day off"
+     ],
+     "prompt": "I want to ___ tomorrow."
+    },
+    {
+     "answer": 1,
+     "explanation": "nghỉ phép nói took a day off.",
+     "options": [
+      "She asked a leave on Monday.",
+      "She took a day off on Monday."
+     ],
+     "prompt": "Chọn câu đúng:"
+    },
+    {
+     "answer": 1,
+     "explanation": "nghỉ phép hôm qua nói took a day off.",
+     "kind": "fill_blank",
+     "options": [
+      "asked a leave",
+      "took a day off"
+     ],
+     "prompt": "He ___ yesterday because he was sick."
+    }
+   ],
+   "problem": "Muốn xin nghỉ một ngày, bạn viết I want to ask a leave, sếp đọc xong hỏi xin nghỉ là xin ai.",
+   "quiz": null,
+   "reel": null,
+   "remember": "nhớ nhé: xin nghỉ phép nói take a day off.",
+   "right": "I want to take a day off tomorrow.",
+   "right_note": "Tôi muốn nghỉ một ngày vào ngày mai.",
+   "show_in_ui": true,
+   "slug": "loi-nhanh-009",
+   "tip": "Dùng khi xin nghỉ phép, nhắn sếp.",
+   "title": "take a day off",
+   "topic": "công sở",
+   "type": "Lỗi",
+   "why": "xin nghỉ phép nói take a day off, không nói ask a leave.",
+   "wrong": "I want to ask a leave tomorrow.",
+   "wrong_note": "Tôi muốn nghỉ một ngày vào ngày mai."
   }
  ],
  "site": {

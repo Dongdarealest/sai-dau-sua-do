@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "loi-nhanh-009",
+    "code": "Lỗi nhanh #009",
+    "type": "Lỗi",
+    "topic": "công sở",
+    "title": "take a day off",
+    "date": "2026-12-01",
+    "wrong": "I want to ask a leave tomorrow.",
+    "wrong_note": "Tôi muốn nghỉ một ngày vào ngày mai.",
+    "right": "I want to take a day off tomorrow.",
+    "right_note": "Tôi muốn nghỉ một ngày vào ngày mai.",
+    "why": "xin nghỉ phép nói take a day off, không nói ask a leave.",
+    "problem": "Muốn xin nghỉ một ngày, bạn viết I want to ask a leave, sếp đọc xong hỏi xin nghỉ là xin ai.",
+    "core": "take a day off là cụm cố định để xin nghỉ một ngày.",
+    "compare": [
+      {
+        "a": "Can I ask a leave on Friday?",
+        "b": "Can I take a day off on Friday?",
+        "note": "xin nghỉ một ngày nói take a day off."
+      },
+      {
+        "a": "She asked a leave yesterday.",
+        "b": "She took a day off yesterday.",
+        "note": "nghỉ phép hôm qua nói took a day off."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "I want to take a day off next Monday.",
+        "wrong": "I want to ask a leave next Monday."
+      },
+      {
+        "right": "He took a day off last week.",
+        "wrong": "He asked a leave last week."
+      }
+    ],
+    "remember": "nhớ nhé: xin nghỉ phép nói take a day off.",
+    "examples": [
+      {
+        "en": "I will take a day off on Friday.",
+        "vi": "Thứ Sáu tôi sẽ nghỉ một ngày."
+      },
+      {
+        "en": "She took a day off to visit her family.",
+        "vi": "Cô ấy nghỉ một ngày để thăm gia đình."
+      }
+    ],
+    "practice": [
+      {
+        "answer": 1,
+        "explanation": "xin nghỉ phép nói take a day off.",
+        "kind": "fill_blank",
+        "options": [
+          "ask a leave",
+          "take a day off"
+        ],
+        "prompt": "I want to ___ tomorrow."
+      },
+      {
+        "answer": 1,
+        "explanation": "nghỉ phép nói took a day off.",
+        "options": [
+          "She asked a leave on Monday.",
+          "She took a day off on Monday."
+        ],
+        "prompt": "Chọn câu đúng:"
+      },
+      {
+        "answer": 1,
+        "explanation": "nghỉ phép hôm qua nói took a day off.",
+        "kind": "fill_blank",
+        "options": [
+          "asked a leave",
+          "took a day off"
+        ],
+        "prompt": "He ___ yesterday because he was sick."
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": "Dùng khi xin nghỉ phép, nhắn sếp.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [],
+    "image": "ngay-13/Loi-nhanh-009-take-a-day-off.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122113066287550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-nhanh-009/",
+    "show_in_ui": true
+  }
+}

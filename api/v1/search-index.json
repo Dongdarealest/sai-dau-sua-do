@@ -3473,5 +3473,31 @@
     "type": "Lỗi",
     "date": "2026-11-30",
     "paths": []
+  },
+  {
+    "slug": "loi-nhanh-009",
+    "code": "Lỗi nhanh #009",
+    "title": "take a day off",
+    "wrong": "I want to ask a leave tomorrow.",
+    "right": "I want to take a day off tomorrow.",
+    "remember": "nhớ nhé: xin nghỉ phép nói take a day off.",
+    "why": "xin nghỉ phép nói take a day off, không nói ask a leave.",
+    "examples": [
+      "I will take a day off on Friday. Thứ Sáu tôi sẽ nghỉ một ngày.",
+      "She took a day off to visit her family. Cô ấy nghỉ một ngày để thăm gia đình."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "I want to ___ tomorrow. ask a leave take a day off",
+      "Chọn câu đúng: She asked a leave on Monday. She took a day off on Monday.",
+      "He ___ yesterday because he was sick. asked a leave took a day off"
+    ],
+    "topic": "công sở",
+    "type": "Lỗi",
+    "date": "2026-12-01",
+    "paths": []
   }
 ]

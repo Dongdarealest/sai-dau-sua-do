@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 131,
-    "visible_lessons": 122,
+    "total_lessons": 132,
+    "visible_lessons": 123,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -1976,6 +1976,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/hoi-thoai-011/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122112769521550200",
       "image": "ngay-14/Hoi-thoai-011-3-times.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "loi-nhanh-009",
+      "code": "Lỗi nhanh #009",
+      "type": "Lỗi",
+      "topic": "công sở",
+      "title": "take a day off",
+      "date": "2026-12-01",
+      "wrong": "I want to ask a leave tomorrow.",
+      "right": "I want to take a day off tomorrow.",
+      "remember": "nhớ nhé: xin nghỉ phép nói take a day off.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-nhanh-009/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122113066287550200",
+      "image": "ngay-13/Loi-nhanh-009-take-a-day-off.png",
       "show_in_ui": true
     }
   ]

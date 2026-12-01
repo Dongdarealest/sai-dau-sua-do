@@ -387,7 +387,8 @@
         }
       ],
       "mistakes": [
-        "mau-cau-001"
+        "mau-cau-001",
+        "loi-nhanh-009"
       ]
     },
     "asked": {
@@ -3894,7 +3895,8 @@
         }
       ],
       "mistakes": [
-        "mau-cau-001"
+        "mau-cau-001",
+        "loi-nhanh-009"
       ]
     },
     "left": {
@@ -4975,7 +4977,8 @@
         }
       ],
       "mistakes": [
-        "mau-cau-001"
+        "mau-cau-001",
+        "loi-nhanh-009"
       ]
     },
     "often": {
@@ -6956,7 +6959,8 @@
         }
       ],
       "mistakes": [
-        "mau-cau-001"
+        "mau-cau-001",
+        "loi-nhanh-009"
       ]
     },
     "tall": {
@@ -7490,7 +7494,8 @@
       "mistakes": [
         "mau-cau-001",
         "do-009",
-        "tinh-huong-001"
+        "tinh-huong-001",
+        "loi-nhanh-009"
       ]
     },
     "tonight": {
@@ -7988,7 +7993,8 @@
         "mau-cau-001",
         "quiz-007",
         "loi-009",
-        "reel-006"
+        "reel-006",
+        "loi-nhanh-009"
       ]
     },
     "wanted": {
