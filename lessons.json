@@ -12695,6 +12695,64 @@
    "image_src": "ngay-20/Dang-C-002-mo-dau-hop-slide-1.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "code": "Reel 8 từ #002",
+   "core": "subject, inbox, outbox, draft, reply, forward, CC, spam.",
+   "date": "2026-12-01",
+   "dict_links": [],
+   "examples": [
+    {
+     "en": "Subject",
+     "vi": "tiêu đề"
+    },
+    {
+     "en": "Inbox",
+     "vi": "hộp thư đến"
+    },
+    {
+     "en": "Outbox",
+     "vi": "hộp thư đi"
+    },
+    {
+     "en": "Draft",
+     "vi": "thư nháp"
+    },
+    {
+     "en": "Reply",
+     "vi": "trả lời"
+    },
+    {
+     "en": "Forward",
+     "vi": "chuyển tiếp"
+    },
+    {
+     "en": "CC",
+     "vi": "gửi bản sao"
+    },
+    {
+     "en": "Spam",
+     "vi": "thư rác"
+    }
+   ],
+   "fb": "https://www.facebook.com/reel/2616348688885172",
+   "image_src": "reels/frames/reel-a-002-f1.png",
+   "ipa": [],
+   "practice": [],
+   "problem": "8 từ trong email, bạn biết mấy từ?",
+   "quiz": null,
+   "reel": null,
+   "remember": "subject là tiêu đề email, inbox là hộp thư đến, spam là thư rác.",
+   "right": "The subject of this email is the meeting time.",
+   "right_note": "Tiêu đề của email này là giờ họp.",
+   "show_in_ui": false,
+   "slug": "reel-a-002",
+   "title": "8 từ trong email",
+   "topic": "công sở",
+   "type": "Reels",
+   "why": "subject là tiêu đề của một email.",
+   "wrong": "What is the title of this email in English?",
+   "wrong_note": "Tiêu đề của email này tiếng Anh là gì?"
   }
  ],
  "site": {

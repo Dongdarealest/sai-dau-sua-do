@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 133,
+    "total_lessons": 134,
     "visible_lessons": 124,
     "source": {
       "name": "Sai Đâu Sửa Đó",
@@ -2007,6 +2007,21 @@
       "fb": "https://www.facebook.com/1374376739101577/posts/122113155765550200",
       "image": "ngay-20/Dang-C-002-mo-dau-hop-slide-1.png",
       "show_in_ui": true
+    },
+    {
+      "slug": "reel-a-002",
+      "code": "Reel 8 từ #002",
+      "type": "Reels",
+      "topic": "công sở",
+      "title": "8 từ trong email",
+      "date": "2026-12-01",
+      "wrong": "What is the title of this email in English?",
+      "right": "The subject of this email is the meeting time.",
+      "remember": "subject là tiêu đề email, inbox là hộp thư đến, spam là thư rác.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/reel-a-002/",
+      "fb": "https://www.facebook.com/reel/2616348688885172",
+      "image": "reels/frames/reel-a-002-f1.png",
+      "show_in_ui": false
     }
   ]
 }

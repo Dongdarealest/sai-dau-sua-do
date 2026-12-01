@@ -4397,7 +4397,8 @@
       "mistakes": [
         "loi-nhanh-001",
         "quiz-017",
-        "dang-c-002"
+        "dang-c-002",
+        "reel-a-002"
       ]
     },
     "melt": {
@@ -4970,7 +4971,8 @@
         "mau-cau-005",
         "mau-cau-008",
         "do-007",
-        "reel-a-001"
+        "reel-a-001",
+        "reel-a-002"
       ]
     },
     "off": {
@@ -7298,7 +7300,8 @@
       ],
       "mistakes": [
         "dang-c-001",
-        "reel-a-001"
+        "reel-a-001",
+        "reel-a-002"
       ]
     },
     "those": {
@@ -7415,7 +7418,9 @@
           "example_vi": "Mấy giờ rồi?"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "reel-a-002"
+      ]
     },
     "tired": {
       "senses": [
@@ -8203,7 +8208,8 @@
       ],
       "mistakes": [
         "hoi-thoai-001",
-        "cham-diem-cau-002"
+        "cham-diem-cau-002",
+        "reel-a-002"
       ]
     },
     "when": {

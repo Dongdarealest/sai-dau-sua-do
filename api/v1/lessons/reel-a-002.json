@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "reel-a-002",
+    "code": "Reel 8 từ #002",
+    "type": "Reels",
+    "topic": "công sở",
+    "title": "8 từ trong email",
+    "date": "2026-12-01",
+    "wrong": "What is the title of this email in English?",
+    "wrong_note": "Tiêu đề của email này tiếng Anh là gì?",
+    "right": "The subject of this email is the meeting time.",
+    "right_note": "Tiêu đề của email này là giờ họp.",
+    "why": "subject là tiêu đề của một email.",
+    "problem": "8 từ trong email, bạn biết mấy từ?",
+    "core": "subject, inbox, outbox, draft, reply, forward, CC, spam.",
+    "compare": [],
+    "mistakes": [],
+    "remember": "subject là tiêu đề email, inbox là hộp thư đến, spam là thư rác.",
+    "examples": [
+      {
+        "en": "Subject",
+        "vi": "tiêu đề"
+      },
+      {
+        "en": "Inbox",
+        "vi": "hộp thư đến"
+      },
+      {
+        "en": "Outbox",
+        "vi": "hộp thư đi"
+      },
+      {
+        "en": "Draft",
+        "vi": "thư nháp"
+      },
+      {
+        "en": "Reply",
+        "vi": "trả lời"
+      },
+      {
+        "en": "Forward",
+        "vi": "chuyển tiếp"
+      },
+      {
+        "en": "CC",
+        "vi": "gửi bản sao"
+      },
+      {
+        "en": "Spam",
+        "vi": "thư rác"
+      }
+    ],
+    "practice": [],
+    "quiz": null,
+    "reel": null,
+    "tip": null,
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [],
+    "image": "reels/frames/reel-a-002-f1.png",
+    "fb": "https://www.facebook.com/reel/2616348688885172",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/reel-a-002/",
+    "show_in_ui": false
+  }
+}

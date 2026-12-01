@@ -1,7 +1,7 @@
 {
   "api_version": "1.0.0",
   "api_base": "https://dongdarealest.github.io/sai-dau-sua-do/api/v1/",
-  "total_lessons": 133,
+  "total_lessons": 134,
   "visible_lessons": 124,
   "total_words": 852,
   "words_with_example": 112,
