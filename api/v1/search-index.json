@@ -3532,5 +3532,36 @@
     "paths": [
       "tieng-anh-di-lam"
     ]
+  },
+  {
+    "slug": "cham-diem-cau-003",
+    "code": "Chấm điểm câu của bạn #003",
+    "title": "follow up on",
+    "wrong": "I will follow the email tomorrow.",
+    "right": "I will follow up on the email tomorrow.",
+    "remember": "Việc thì follow up on, người thì follow up with.",
+    "why": "Câu này sai 1 chỗ: theo dõi tiếp một việc đã bắt đầu thì dùng cụm follow up on, thiếu up on nên câu nghe như đi theo cái email.",
+    "examples": [
+      "We need to follow up on the payment this week. Tuần này mình cần theo dõi tiếp khoản thanh toán.",
+      "He followed up with the supplier by email. Anh ấy đã liên hệ tiếp với nhà cung cấp qua email."
+    ],
+    "quiz": [
+      "Câu này được mấy điểm?",
+      "I will follow the email tomorrow.",
+      "10 điểm",
+      "5 điểm",
+      "0 điểm"
+    ],
+    "practice": [
+      "Điền từ đúng: I will follow up ___ the email tomorrow. on with at",
+      "Chọn câu đúng. I will follow the client tomorrow. I will follow up with the client tomorrow. I will follow up the client tomorrow.",
+      "Điền từ đúng: She followed up ___ her manager after the meeting. with on for"
+    ],
+    "topic": "ngữ pháp",
+    "type": "Lỗi",
+    "date": "2026-12-01",
+    "paths": [
+      "tieng-anh-di-lam"
+    ]
   }
 ]

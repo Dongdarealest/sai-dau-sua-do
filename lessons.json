@@ -12753,6 +12753,109 @@
    "why": "subject là tiêu đề của một email.",
    "wrong": "What is the title of this email in English?",
    "wrong_note": "Tiêu đề của email này tiếng Anh là gì?"
+  },
+  {
+   "slug": "cham-diem-cau-003",
+   "code": "Chấm điểm câu của bạn #003",
+   "type": "Lỗi",
+   "topic": "ngữ pháp",
+   "date": "2026-12-01",
+   "title": "follow up on",
+   "wrong": "I will follow the email tomorrow.",
+   "wrong_note": "",
+   "right": "I will follow up on the email tomorrow.",
+   "right_note": "Ngày mai tôi sẽ theo dõi email đó.",
+   "why": "Câu này sai 1 chỗ: theo dõi tiếp một việc đã bắt đầu thì dùng cụm follow up on, thiếu up on nên câu nghe như đi theo cái email.",
+   "problem": "Sếp gửi email báo giá, bạn hứa mai theo dõi tiếp mà viết thiếu up on thì người đọc hiểu khác hẳn.",
+   "core": "follow up on + việc, follow up with + người.",
+   "compare": [
+    {
+     "a": "I will follow up on the report tomorrow.",
+     "b": "I will follow up with the client tomorrow.",
+     "note": "Việc thì dùng on, người thì dùng with."
+    },
+    {
+     "a": "She followed up on my request.",
+     "b": "She followed up with me by phone.",
+     "note": "Cùng là theo dõi tiếp, đổi giới từ theo đối tượng là việc hay người."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "Please follow up on this ticket.",
+     "wrong": "Please follow this ticket."
+    },
+    {
+     "right": "She followed up with the client yesterday.",
+     "wrong": "She followed up the client yesterday."
+    }
+   ],
+   "examples": [
+    {
+     "en": "We need to follow up on the payment this week.",
+     "vi": "Tuần này mình cần theo dõi tiếp khoản thanh toán."
+    },
+    {
+     "en": "He followed up with the supplier by email.",
+     "vi": "Anh ấy đã liên hệ tiếp với nhà cung cấp qua email."
+    }
+   ],
+   "ipa": [],
+   "dict_links": [
+    {
+     "label": "Oxford, follow up",
+     "url": "https://www.oxfordlearnersdictionaries.com/definition/english/follow-up_1"
+    }
+   ],
+   "quiz": {
+    "question": "Câu này được mấy điểm?",
+    "prompt": "I will follow the email tomorrow.",
+    "options": [
+     "10 điểm",
+     "5 điểm",
+     "0 điểm"
+    ],
+    "answer": 1,
+    "explanation": "Câu này 5 điểm vì sai 1 chỗ: theo dõi tiếp một việc thì dùng follow up on, câu đúng thêm up on sau follow."
+   },
+   "practice": [
+    {
+     "prompt": "Điền từ đúng: I will follow up ___ the email tomorrow.",
+     "options": [
+      "on",
+      "with",
+      "at"
+     ],
+     "answer": 0,
+     "explanation": "Việc là email nên dùng on: follow up on + việc."
+    },
+    {
+     "prompt": "Chọn câu đúng.",
+     "options": [
+      "I will follow the client tomorrow.",
+      "I will follow up with the client tomorrow.",
+      "I will follow up the client tomorrow."
+     ],
+     "answer": 1,
+     "explanation": "Người là client nên dùng with: follow up with + người."
+    },
+    {
+     "prompt": "Điền từ đúng: She followed up ___ her manager after the meeting.",
+     "options": [
+      "with",
+      "on",
+      "for"
+     ],
+     "answer": 0,
+     "explanation": "Đối tượng là người nên dùng with."
+    }
+   ],
+   "remember": "Việc thì follow up on, người thì follow up with.",
+   "tip": "Nhớ nhanh: on đi với việc cần theo dõi, with đi với người cần liên hệ tiếp.",
+   "fb": "https://www.facebook.com/1374376739101577/posts/122113338057550200",
+   "image_src": "ngay-20/Cham-diem-cau-003-follow-up.png",
+   "show_in_ui": true,
+   "reel": null
   }
  ],
  "site": {
@@ -12793,7 +12896,8 @@
      "mau-cau-010",
      "loi-nhanh-008",
      "quiz-011",
-     "dang-c-002"
+     "dang-c-002",
+     "cham-diem-cau-003"
     ],
     "icon": "💼"
    },

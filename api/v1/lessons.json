@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 134,
-    "visible_lessons": 124,
+    "total_lessons": 135,
+    "visible_lessons": 125,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2022,6 +2022,21 @@
       "fb": "https://www.facebook.com/reel/2616348688885172",
       "image": "reels/frames/reel-a-002-f1.png",
       "show_in_ui": false
+    },
+    {
+      "slug": "cham-diem-cau-003",
+      "code": "Chấm điểm câu của bạn #003",
+      "type": "Lỗi",
+      "topic": "ngữ pháp",
+      "title": "follow up on",
+      "date": "2026-12-01",
+      "wrong": "I will follow the email tomorrow.",
+      "right": "I will follow up on the email tomorrow.",
+      "remember": "Việc thì follow up on, người thì follow up with.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/cham-diem-cau-003/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122113338057550200",
+      "image": "ngay-20/Cham-diem-cau-003-follow-up.png",
+      "show_in_ui": true
     }
   ]
 }

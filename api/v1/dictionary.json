@@ -2448,7 +2448,9 @@
           "meaning": "đi theo"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "cham-diem-cau-003"
+      ]
     },
     "food": {
       "senses": [
@@ -7506,7 +7508,8 @@
         "mau-cau-001",
         "do-009",
         "tinh-huong-001",
-        "loi-nhanh-009"
+        "loi-nhanh-009",
+        "cham-diem-cau-003"
       ]
     },
     "tonight": {
@@ -7774,7 +7777,8 @@
       ],
       "mistakes": [
         "loi-nhanh-000",
-        "do-5-giay-002"
+        "do-5-giay-002",
+        "cham-diem-cau-003"
       ]
     },
     "us": {

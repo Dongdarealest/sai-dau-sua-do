@@ -2,7 +2,7 @@
 
 Học tiếng Anh từ lỗi người Việt hay mắc. Mỗi ngày sửa một lỗi nhỏ.
 
-- **124 bài học** hiển thị trên web • **134 bài** trong API • **852 từ** trong từ điển • **3 lộ trình** • **10 Reel** đính kèm trong bài
+- **125 bài học** hiển thị trên web • **135 bài** trong API • **852 từ** trong từ điển • **3 lộ trình** • **10 Reel** đính kèm trong bài
 - Trang mới: **Từ điển** (/tu-dien/), **Bảng lộ trình** (/bang-lo-trinh/), **Thư viện chủ đề** (/thu-vien-chu-de/), **Luyện nói** (/luyen-noi/), **Luyện nghe** (/luyen-nghe/), **Luyện viết** (/luyen-viet/), **Luyện đọc** (/luyen-doc/), **Cộng đồng** (/cong-dong/). Mỗi bài học có thêm chế độ Học từng cụm.
 - Trang Facebook: https://www.facebook.com/profile.php?id=61596506009854
 - Group: https://www.facebook.com/groups/4387154551501983
@@ -54,7 +54,7 @@ Báo lỗi dữ liệu bằng issue, đề xuất bài mới bằng pull request
 - [Mẫu câu #002: giới thiệu bản thân](mau-cau-002/)
 - [Ngữ pháp B1/B2 #002: câu điều kiện loại 2](ngu-phap-b1-b2-002/)
 
-### Tiếng Anh đi làm (11 bài)
+### Tiếng Anh đi làm (12 bài)
 
 - [Lỗi #001: borrow và lend](loi-001/)
 - [Lỗi #003: say và tell](loi-003/)
@@ -67,6 +67,7 @@ Báo lỗi dữ liệu bằng issue, đề xuất bài mới bằng pull request
 - [Lỗi nhanh #008: reply và reply to](loi-nhanh-008/)
 - [Quiz #011: make và do](quiz-011/)
 - [Dạng C #002: mở đầu buổi họp](dang-c-002/)
+- [Chấm điểm câu của bạn #003: follow up on](cham-diem-cau-003/)
 
 ### Sửa phát âm (7 bài)
 
