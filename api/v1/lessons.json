@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 132,
-    "visible_lessons": 123,
+    "total_lessons": 133,
+    "visible_lessons": 124,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -1991,6 +1991,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-nhanh-009/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122113066287550200",
       "image": "ngay-13/Loi-nhanh-009-take-a-day-off.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "dang-c-002",
+      "code": "Dạng C #002",
+      "type": "Mẫu câu",
+      "topic": "công sở",
+      "title": "mở đầu buổi họp",
+      "date": "2026-12-01",
+      "wrong": "We start the meeting now.",
+      "right": "Let's start the meeting.",
+      "remember": "Mở đầu buổi họp thì dùng Let's để rủ cả nhóm, hỏi cả nhóm thì dùng everyone.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/dang-c-002/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122113155765550200",
+      "image": "ngay-20/Dang-C-002-mo-dau-hop-slide-1.png",
       "show_in_ui": true
     }
   ]

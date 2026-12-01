@@ -12587,6 +12587,114 @@
    "why": "xin nghỉ phép nói take a day off, không nói ask a leave.",
    "wrong": "I want to ask a leave tomorrow.",
    "wrong_note": "Tôi muốn nghỉ một ngày vào ngày mai."
+  },
+  {
+   "slug": "dang-c-002",
+   "code": "Dạng C #002",
+   "type": "Mẫu câu",
+   "topic": "công sở",
+   "date": "2026-12-01",
+   "title": "mở đầu buổi họp",
+   "wrong": "We start the meeting now.",
+   "wrong_note": "",
+   "right": "Let's start the meeting.",
+   "right_note": "Chúng ta bắt đầu buổi họp nhé.",
+   "why": "Câu mở đầu buổi họp dùng Let's để rủ cả nhóm cùng bắt đầu, nghe tự nhiên hơn câu kể We start.",
+   "problem": "Bắt đầu buổi họp mà nói câu nào cũng lúng túng thì mất tự tin, nhất là khi họp với sếp hoặc khách hàng.",
+   "core": "Let's cộng động từ là mẫu mở đầu buổi họp tự nhiên nhất, rủ cả nhóm cùng bắt đầu.",
+   "compare": [
+    {
+     "a": "Let's begin the meeting, everyone.",
+     "b": "Start the meeting now.",
+     "note": "Let's rủ cả nhóm cùng bắt đầu, nghe mềm mại hơn câu ra lệnh."
+    },
+    {
+     "a": "Can everyone hear me clearly?",
+     "b": "Do you hear me?",
+     "note": "Hỏi cả nhóm thì dùng everyone, hỏi một người thì dùng you."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "Let's keep the meeting short.",
+     "wrong": "Let's keep the meeting shortly."
+    },
+    {
+     "right": "Thank you all for joining us today.",
+     "wrong": "Thank you all for join us today."
+    }
+   ],
+   "tip": "Nói chậm và nhìn cả nhóm khi mở đầu, mọi người sẽ tập trung hơn.",
+   "examples": [
+    {
+     "en": "Can everyone hear me?",
+     "vi": "Mọi người nghe rõ mình không?"
+    },
+    {
+     "en": "Today we will talk about the new plan.",
+     "vi": "Hôm nay chúng ta bàn về kế hoạch mới."
+    },
+    {
+     "en": "First, let's look at the agenda.",
+     "vi": "Trước tiên, mình xem qua chương trình họp."
+    },
+    {
+     "en": "Does everyone have the report?",
+     "vi": "Mọi người đã có báo cáo chưa?"
+    },
+    {
+     "en": "Please feel free to ask questions.",
+     "vi": "Mọi người cứ hỏi thoải mái nhé."
+    },
+    {
+     "en": "Let's keep this short.",
+     "vi": "Mình họp nhanh thôi nhé."
+    },
+    {
+     "en": "Thank you all for coming.",
+     "vi": "Cảm ơn mọi người đã tham dự."
+    }
+   ],
+   "practice": [
+    {
+     "prompt": "___ we look at the agenda first?",
+     "options": [
+      "Shall",
+      "First",
+      "Do"
+     ],
+     "answer": 0,
+     "explanation": "Shall we đi với động từ nguyên mẫu để đề xuất cùng làm."
+    },
+    {
+     "prompt": "Chọn câu đúng để bắt đầu buổi họp:",
+     "options": [
+      "Let's begin our meeting.",
+      "We begin our meeting.",
+      "Begin our meeting now."
+     ],
+     "answer": 0,
+     "explanation": "Let's begin rủ cả nhóm cùng bắt đầu, nghe tự nhiên nhất."
+    },
+    {
+     "prompt": "Dịch câu: Chúng ta bắt đầu nhé.",
+     "options": [
+      "Let's get started.",
+      "We start now.",
+      "Start now, please."
+     ],
+     "answer": 0,
+     "explanation": "Let's get started là cách nói gọn để bắt đầu một việc cùng nhau."
+    }
+   ],
+   "remember": "Mở đầu buổi họp thì dùng Let's để rủ cả nhóm, hỏi cả nhóm thì dùng everyone.",
+   "ipa": [],
+   "dict_links": [],
+   "quiz": null,
+   "fb": "https://www.facebook.com/1374376739101577/posts/122113155765550200",
+   "image_src": "ngay-20/Dang-C-002-mo-dau-hop-slide-1.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
@@ -12626,7 +12734,8 @@
      "cau-nay-ai-cung-tung-noi-sai",
      "mau-cau-010",
      "loi-nhanh-008",
-     "quiz-011"
+     "quiz-011",
+     "dang-c-002"
     ],
     "icon": "💼"
    },

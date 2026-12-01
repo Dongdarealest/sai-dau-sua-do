@@ -3499,5 +3499,38 @@
     "type": "Lỗi",
     "date": "2026-12-01",
     "paths": []
+  },
+  {
+    "slug": "dang-c-002",
+    "code": "Dạng C #002",
+    "title": "mở đầu buổi họp",
+    "wrong": "We start the meeting now.",
+    "right": "Let's start the meeting.",
+    "remember": "Mở đầu buổi họp thì dùng Let's để rủ cả nhóm, hỏi cả nhóm thì dùng everyone.",
+    "why": "Câu mở đầu buổi họp dùng Let's để rủ cả nhóm cùng bắt đầu, nghe tự nhiên hơn câu kể We start.",
+    "examples": [
+      "Can everyone hear me? Mọi người nghe rõ mình không?",
+      "Today we will talk about the new plan. Hôm nay chúng ta bàn về kế hoạch mới.",
+      "First, let's look at the agenda. Trước tiên, mình xem qua chương trình họp.",
+      "Does everyone have the report? Mọi người đã có báo cáo chưa?",
+      "Please feel free to ask questions. Mọi người cứ hỏi thoải mái nhé.",
+      "Let's keep this short. Mình họp nhanh thôi nhé.",
+      "Thank you all for coming. Cảm ơn mọi người đã tham dự."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "___ we look at the agenda first? Shall First Do",
+      "Chọn câu đúng để bắt đầu buổi họp: Let's begin our meeting. We begin our meeting. Begin our meeting now.",
+      "Dịch câu: Chúng ta bắt đầu nhé. Let's get started. We start now. Start now, please."
+    ],
+    "topic": "công sở",
+    "type": "Mẫu câu",
+    "date": "2026-12-01",
+    "paths": [
+      "tieng-anh-di-lam"
+    ]
   }
 ]

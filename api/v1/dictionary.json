@@ -3970,7 +3970,9 @@
           "meaning": "để cho"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "dang-c-002"
+      ]
     },
     "letter": {
       "senses": [
@@ -4394,7 +4396,8 @@
       ],
       "mistakes": [
         "loi-nhanh-001",
-        "quiz-017"
+        "quiz-017",
+        "dang-c-002"
       ]
     },
     "melt": {
@@ -4914,7 +4917,8 @@
       ],
       "mistakes": [
         "do-004",
-        "do-008"
+        "do-008",
+        "dang-c-002"
       ]
     },
     "number": {
@@ -6647,7 +6651,9 @@
           "example_vi": "Lớp bắt đầu lúc 7 giờ."
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "dang-c-002"
+      ]
     },
     "started": {
       "senses": [
@@ -8074,7 +8080,9 @@
           "meaning": "chúng tôi"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "dang-c-002"
+      ]
     },
     "weak": {
       "senses": [
