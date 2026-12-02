@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "tong-hop-003",
+    "code": "Tổng hợp #003",
+    "type": "Mẫu câu",
+    "topic": "ngữ pháp",
+    "title": "Tổng hợp mệnh đề quan hệ",
+    "date": "2026-12-02",
+    "wrong": "This is the house which I was born.",
+    "wrong_note": "",
+    "right": "This is the house where I was born.",
+    "right_note": "",
+    "why": "house là nơi chốn nên dùng where, dùng which thì câu thiếu giới từ và nghe sai.",
+    "problem": "Kể về quê nhà mà dùng nhầm which thay cho where thì người nghe khựng lại.",
+    "core": "who cho người, which và that cho vật, whose chỉ sở hữu, where cho nơi chốn, when cho thời gian.",
+    "compare": [
+      {
+        "a": "where I was born",
+        "b": "which I was born",
+        "note": "Nơi chốn thì dùng where."
+      },
+      {
+        "a": "who lives in Da Lat",
+        "b": "that lives in Da Lat",
+        "note": "Có dấu phẩy thì không dùng that."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "the place where",
+        "wrong": "the place which"
+      },
+      {
+        "right": "the day when",
+        "wrong": "the day where"
+      }
+    ],
+    "remember": "who người, which vật, where nơi chốn, when thời gian, có phẩy thì bỏ that.",
+    "examples": [
+      {
+        "en": "The man who I met is my teacher.",
+        "vi": "Người đàn ông tôi gặp là thầy tôi."
+      },
+      {
+        "en": "The girl whose car is red is Lan.",
+        "vi": "Cô gái có xe màu đỏ là Lan."
+      },
+      {
+        "en": "The book which I read is interesting.",
+        "vi": "Quyển sách tôi đọc rất thú vị."
+      },
+      {
+        "en": "The house that we bought is big.",
+        "vi": "Ngôi nhà chúng tôi mua rất lớn."
+      },
+      {
+        "en": "This is the place where I was born.",
+        "vi": "Đây là nơi tôi sinh ra."
+      },
+      {
+        "en": "I remember the day when we met.",
+        "vi": "Tôi nhớ ngày chúng ta gặp nhau."
+      },
+      {
+        "en": "My brother, who lives in Da Lat, is a teacher.",
+        "vi": "Anh trai tôi, người sống ở Đà Lạt, là giáo viên."
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Điền từ đúng: The woman ___ helped me is kind.",
+        "options": [
+          "who",
+          "which",
+          "where"
+        ],
+        "answer": 0,
+        "explanation": "woman là người nên dùng who."
+      },
+      {
+        "prompt": "Điền từ đúng: This is the city ___ I grew up.",
+        "options": [
+          "which",
+          "where",
+          "who"
+        ],
+        "answer": 1,
+        "explanation": "city là nơi chốn nên dùng where."
+      },
+      {
+        "prompt": "Chọn câu đúng:",
+        "options": [
+          "My sister, that lives in Hue, is a nurse.",
+          "My sister, who lives in Hue, is a nurse."
+        ],
+        "answer": 1,
+        "explanation": "Có dấu phẩy thì không dùng that, dùng who cho người."
+      }
+    ],
+    "quiz": {
+      "question": "This is the house ___ I was born.",
+      "prompt": "Chọn từ đúng.",
+      "options": [
+        "where",
+        "which",
+        "who"
+      ],
+      "answer": 0,
+      "explanation": "house là nơi chốn nên dùng where."
+    },
+    "reel": null,
+    "tip": "Gặp dấu phẩy tách mệnh đề thì chọn who hoặc which, bỏ that.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [],
+    "image": "ngay-21/Tong-hop-003-slide-1.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122113671165550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/tong-hop-003/",
+    "show_in_ui": true
+  }
+}

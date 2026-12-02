@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 136,
-    "visible_lessons": 126,
+    "total_lessons": 137,
+    "visible_lessons": 127,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2051,6 +2051,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/meme-010/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122113569621550200",
       "image": "ngay-12/Meme-009-some-advice.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "tong-hop-003",
+      "code": "Tổng hợp #003",
+      "type": "Mẫu câu",
+      "topic": "ngữ pháp",
+      "title": "Tổng hợp mệnh đề quan hệ",
+      "date": "2026-12-02",
+      "wrong": "This is the house which I was born.",
+      "right": "This is the house where I was born.",
+      "remember": "who người, which vật, where nơi chốn, when thời gian, có phẩy thì bỏ that.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/tong-hop-003/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122113671165550200",
+      "image": "ngay-21/Tong-hop-003-slide-1.png",
       "show_in_ui": true
     }
   ]

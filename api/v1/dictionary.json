@@ -803,7 +803,9 @@
           "meaning": "đã sinh ra"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "tong-hop-003"
+      ]
     },
     "borrow": {
       "senses": [
@@ -3343,7 +3345,9 @@
           "meaning": "ngôi nhà"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "tong-hop-003"
+      ]
     },
     "how": {
       "senses": [
@@ -7304,7 +7308,8 @@
       "mistakes": [
         "dang-c-001",
         "reel-a-001",
-        "reel-a-002"
+        "reel-a-002",
+        "tong-hop-003"
       ]
     },
     "those": {
@@ -8049,7 +8054,8 @@
       ],
       "mistakes": [
         "loi-003",
-        "quiz-002"
+        "quiz-002",
+        "tong-hop-003"
       ]
     },
     "watch": {
@@ -8238,7 +8244,8 @@
         }
       ],
       "mistakes": [
-        "do-010"
+        "do-010",
+        "tong-hop-003"
       ]
     },
     "which": {
@@ -8249,7 +8256,8 @@
         }
       ],
       "mistakes": [
-        "cau-nao-dung-003"
+        "cau-nao-dung-003",
+        "tong-hop-003"
       ]
     },
     "while": {

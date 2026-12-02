@@ -3589,5 +3589,39 @@
     "type": "Lỗi",
     "date": "2026-12-02",
     "paths": []
+  },
+  {
+    "slug": "tong-hop-003",
+    "code": "Tổng hợp #003",
+    "title": "Tổng hợp mệnh đề quan hệ",
+    "wrong": "This is the house which I was born.",
+    "right": "This is the house where I was born.",
+    "remember": "who người, which vật, where nơi chốn, when thời gian, có phẩy thì bỏ that.",
+    "why": "house là nơi chốn nên dùng where, dùng which thì câu thiếu giới từ và nghe sai.",
+    "examples": [
+      "The man who I met is my teacher. Người đàn ông tôi gặp là thầy tôi.",
+      "The girl whose car is red is Lan. Cô gái có xe màu đỏ là Lan.",
+      "The book which I read is interesting. Quyển sách tôi đọc rất thú vị.",
+      "The house that we bought is big. Ngôi nhà chúng tôi mua rất lớn.",
+      "This is the place where I was born. Đây là nơi tôi sinh ra.",
+      "I remember the day when we met. Tôi nhớ ngày chúng ta gặp nhau.",
+      "My brother, who lives in Da Lat, is a teacher. Anh trai tôi, người sống ở Đà Lạt, là giáo viên."
+    ],
+    "quiz": [
+      "This is the house ___ I was born.",
+      "Chọn từ đúng.",
+      "where",
+      "which",
+      "who"
+    ],
+    "practice": [
+      "Điền từ đúng: The woman ___ helped me is kind. who which where",
+      "Điền từ đúng: This is the city ___ I grew up. which where who",
+      "Chọn câu đúng: My sister, that lives in Hue, is a nurse. My sister, who lives in Hue, is a nurse."
+    ],
+    "topic": "ngữ pháp",
+    "type": "Mẫu câu",
+    "date": "2026-12-02",
+    "paths": []
   }
 ]

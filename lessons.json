@@ -12944,6 +12944,123 @@
    "image_src": "ngay-12/Meme-009-some-advice.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "tong-hop-003",
+   "code": "Tổng hợp #003",
+   "type": "Mẫu câu",
+   "topic": "ngữ pháp",
+   "date": "2026-12-02",
+   "title": "Tổng hợp mệnh đề quan hệ",
+   "wrong": "This is the house which I was born.",
+   "wrong_note": "",
+   "right": "This is the house where I was born.",
+   "right_note": "",
+   "why": "house là nơi chốn nên dùng where, dùng which thì câu thiếu giới từ và nghe sai.",
+   "problem": "Kể về quê nhà mà dùng nhầm which thay cho where thì người nghe khựng lại.",
+   "core": "who cho người, which và that cho vật, whose chỉ sở hữu, where cho nơi chốn, when cho thời gian.",
+   "compare": [
+    {
+     "a": "where I was born",
+     "b": "which I was born",
+     "note": "Nơi chốn thì dùng where."
+    },
+    {
+     "a": "who lives in Da Lat",
+     "b": "that lives in Da Lat",
+     "note": "Có dấu phẩy thì không dùng that."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "the place where",
+     "wrong": "the place which"
+    },
+    {
+     "right": "the day when",
+     "wrong": "the day where"
+    }
+   ],
+   "tip": "Gặp dấu phẩy tách mệnh đề thì chọn who hoặc which, bỏ that.",
+   "examples": [
+    {
+     "en": "The man who I met is my teacher.",
+     "vi": "Người đàn ông tôi gặp là thầy tôi."
+    },
+    {
+     "en": "The girl whose car is red is Lan.",
+     "vi": "Cô gái có xe màu đỏ là Lan."
+    },
+    {
+     "en": "The book which I read is interesting.",
+     "vi": "Quyển sách tôi đọc rất thú vị."
+    },
+    {
+     "en": "The house that we bought is big.",
+     "vi": "Ngôi nhà chúng tôi mua rất lớn."
+    },
+    {
+     "en": "This is the place where I was born.",
+     "vi": "Đây là nơi tôi sinh ra."
+    },
+    {
+     "en": "I remember the day when we met.",
+     "vi": "Tôi nhớ ngày chúng ta gặp nhau."
+    },
+    {
+     "en": "My brother, who lives in Da Lat, is a teacher.",
+     "vi": "Anh trai tôi, người sống ở Đà Lạt, là giáo viên."
+    }
+   ],
+   "quiz": {
+    "question": "This is the house ___ I was born.",
+    "prompt": "Chọn từ đúng.",
+    "options": [
+     "where",
+     "which",
+     "who"
+    ],
+    "answer": 0,
+    "explanation": "house là nơi chốn nên dùng where."
+   },
+   "practice": [
+    {
+     "prompt": "Điền từ đúng: The woman ___ helped me is kind.",
+     "options": [
+      "who",
+      "which",
+      "where"
+     ],
+     "answer": 0,
+     "explanation": "woman là người nên dùng who."
+    },
+    {
+     "prompt": "Điền từ đúng: This is the city ___ I grew up.",
+     "options": [
+      "which",
+      "where",
+      "who"
+     ],
+     "answer": 1,
+     "explanation": "city là nơi chốn nên dùng where."
+    },
+    {
+     "prompt": "Chọn câu đúng:",
+     "options": [
+      "My sister, that lives in Hue, is a nurse.",
+      "My sister, who lives in Hue, is a nurse."
+     ],
+     "answer": 1,
+     "explanation": "Có dấu phẩy thì không dùng that, dùng who cho người."
+    }
+   ],
+   "remember": "who người, which vật, where nơi chốn, when thời gian, có phẩy thì bỏ that.",
+   "ipa": [],
+   "dict_links": [],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122113671165550200",
+   "image_src": "ngay-21/Tong-hop-003-slide-1.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
