@@ -3563,5 +3563,31 @@
     "paths": [
       "tieng-anh-di-lam"
     ]
+  },
+  {
+    "slug": "meme-010",
+    "code": "Meme #010",
+    "title": "some advice",
+    "wrong": "She gives me a advice.",
+    "right": "She gives me some advice.",
+    "remember": "advice không đếm được: some advice, cần đếm thì a piece of advice.",
+    "why": "advice là danh từ không đếm được nên không đi với a.",
+    "examples": [
+      "Can you give me some advice? Bạn cho mình một lời khuyên được không?",
+      "Thank you for your advice. Cảm ơn lời khuyên của bạn."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Điền từ còn thiếu: She gives me ___ advice. a some an",
+      "Chọn câu đúng: I need a advice. I need some advice. I need an advice.",
+      "Điền từ còn thiếu: He gave me a ___ of advice. piece some advice"
+    ],
+    "topic": "giao tiếp",
+    "type": "Lỗi",
+    "date": "2026-12-02",
+    "paths": []
   }
 ]

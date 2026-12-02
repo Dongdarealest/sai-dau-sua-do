@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 135,
-    "visible_lessons": 125,
+    "total_lessons": 136,
+    "visible_lessons": 126,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2036,6 +2036,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/cham-diem-cau-003/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122113338057550200",
       "image": "ngay-20/Cham-diem-cau-003-follow-up.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "meme-010",
+      "code": "Meme #010",
+      "type": "Lỗi",
+      "topic": "giao tiếp",
+      "title": "some advice",
+      "date": "2026-12-02",
+      "wrong": "She gives me a advice.",
+      "right": "She gives me some advice.",
+      "remember": "advice không đếm được: some advice, cần đếm thì a piece of advice.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/meme-010/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122113569621550200",
+      "image": "ngay-12/Meme-009-some-advice.png",
       "show_in_ui": true
     }
   ]

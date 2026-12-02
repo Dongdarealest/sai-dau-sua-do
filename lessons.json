@@ -12856,6 +12856,94 @@
    "image_src": "ngay-20/Cham-diem-cau-003-follow-up.png",
    "show_in_ui": true,
    "reel": null
+  },
+  {
+   "slug": "meme-010",
+   "code": "Meme #010",
+   "type": "Lỗi",
+   "topic": "giao tiếp",
+   "date": "2026-12-02",
+   "title": "some advice",
+   "wrong": "She gives me a advice.",
+   "wrong_note": "",
+   "right": "She gives me some advice.",
+   "right_note": "",
+   "why": "advice là danh từ không đếm được nên không đi với a.",
+   "problem": "Nhiều bạn xin lời khuyên mà nói a advice như đếm từng lời khuyên một.",
+   "core": "advice không đếm được, muốn nói một lời khuyên thì dùng some advice hoặc a piece of advice.",
+   "compare": [
+    {
+     "a": "a advice",
+     "b": "some advice",
+     "note": "advice không đếm được nên bỏ a, dùng some."
+    },
+    {
+     "a": "an advice",
+     "b": "a piece of advice",
+     "note": "Muốn đếm một lời khuyên thì nói a piece of advice."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "some advice",
+     "wrong": "a advice"
+    },
+    {
+     "right": "a piece of advice",
+     "wrong": "an advice"
+    }
+   ],
+   "tip": "Nhớ advice đi cùng some, cần đếm thì thêm piece of.",
+   "examples": [
+    {
+     "en": "Can you give me some advice?",
+     "vi": "Bạn cho mình một lời khuyên được không?"
+    },
+    {
+     "en": "Thank you for your advice.",
+     "vi": "Cảm ơn lời khuyên của bạn."
+    }
+   ],
+   "ipa": [],
+   "dict_links": [],
+   "quiz": null,
+   "practice": [
+    {
+     "prompt": "Điền từ còn thiếu: She gives me ___ advice.",
+     "options": [
+      "a",
+      "some",
+      "an"
+     ],
+     "answer": 1,
+     "explanation": "advice không đếm được nên dùng some."
+    },
+    {
+     "prompt": "Chọn câu đúng:",
+     "options": [
+      "I need a advice.",
+      "I need some advice.",
+      "I need an advice."
+     ],
+     "answer": 1,
+     "explanation": "advice không đi với a hay an."
+    },
+    {
+     "prompt": "Điền từ còn thiếu: He gave me a ___ of advice.",
+     "options": [
+      "piece",
+      "some",
+      "advice"
+     ],
+     "answer": 0,
+     "explanation": "Muốn đếm một lời khuyên thì dùng a piece of advice."
+    }
+   ],
+   "remember": "advice không đếm được: some advice, cần đếm thì a piece of advice.",
+   "fb": "https://www.facebook.com/1374376739101577/posts/122113569621550200",
+   "image_src": "ngay-12/Meme-009-some-advice.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
