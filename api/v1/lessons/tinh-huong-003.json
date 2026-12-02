@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "tinh-huong-003",
+    "code": "Tình huống #003",
+    "type": "Lỗi",
+    "topic": "ngữ pháp",
+    "title": "Viết mail xin nghỉ sai thì",
+    "date": "2026-12-02",
+    "wrong": "I took a day off tomorrow.",
+    "wrong_note": "Ngày mai tôi đã xin nghỉ một ngày.",
+    "right": "I will take a day off tomorrow.",
+    "right_note": "Ngày mai tôi xin nghỉ một ngày.",
+    "why": "took là quá khứ, tomorrow là ngày mai. Hai mốc thời gian chỏi nhau nên câu sai thì.",
+    "problem": "Nhiều bạn viết mail xin nghỉ bằng I took a day off tomorrow.",
+    "core": "Ngày mai thì dùng will take, việc đã xong mới dùng took.",
+    "compare": [
+      {
+        "a": "I took a day off tomorrow.",
+        "b": "I will take a day off tomorrow.",
+        "note": "Sếp đọc xong tưởng bạn đã nghỉ rồi."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "I will take a day off tomorrow.",
+        "wrong": "I took a day off tomorrow."
+      },
+      {
+        "right": "She will come tomorrow.",
+        "wrong": "She came tomorrow."
+      }
+    ],
+    "remember": "tomorrow dùng will, yesterday dùng quá khứ.",
+    "examples": [
+      {
+        "en": "I will take a day off next Monday.",
+        "vi": "Thứ Hai tới tôi xin nghỉ một ngày."
+      },
+      {
+        "en": "He took a day off yesterday.",
+        "vi": "Hôm qua anh ấy đã nghỉ một ngày."
+      }
+    ],
+    "practice": [
+      {
+        "answer": 1,
+        "explanation": "tomorrow là ngày mai, dùng will take.",
+        "options": [
+          "took",
+          "will take",
+          "takes"
+        ],
+        "prompt": "I ___ a day off tomorrow."
+      },
+      {
+        "answer": 1,
+        "explanation": "yesterday là hôm qua, dùng took.",
+        "options": [
+          "will take",
+          "took",
+          "take"
+        ],
+        "prompt": "He ___ a day off yesterday."
+      },
+      {
+        "answer": 1,
+        "explanation": "tomorrow đi với will.",
+        "options": [
+          "moved",
+          "will move",
+          "move yesterday"
+        ],
+        "prompt": "We ___ the meeting tomorrow."
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": null,
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [
+      {
+        "label": "Cambridge, take",
+        "url": "https://dictionary.cambridge.org/dictionary/english/take"
+      }
+    ],
+    "image": "ngay-21/Tinh-huong-003-took-a-day-off.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122113735497550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/tinh-huong-003/",
+    "show_in_ui": true
+  }
+}

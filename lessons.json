@@ -13196,6 +13196,93 @@
    "wrong_note": "",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "code": "Tình huống #003",
+   "compare": [
+    {
+     "a": "I took a day off tomorrow.",
+     "b": "I will take a day off tomorrow.",
+     "note": "Sếp đọc xong tưởng bạn đã nghỉ rồi."
+    }
+   ],
+   "core": "Ngày mai thì dùng will take, việc đã xong mới dùng took.",
+   "date": "2026-12-02",
+   "dict_links": [
+    {
+     "label": "Cambridge, take",
+     "url": "https://dictionary.cambridge.org/dictionary/english/take"
+    }
+   ],
+   "examples": [
+    {
+     "en": "I will take a day off next Monday.",
+     "vi": "Thứ Hai tới tôi xin nghỉ một ngày."
+    },
+    {
+     "en": "He took a day off yesterday.",
+     "vi": "Hôm qua anh ấy đã nghỉ một ngày."
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122113735497550200",
+   "image_src": "ngay-21/Tinh-huong-003-took-a-day-off.png",
+   "ipa": [],
+   "mistakes": [
+    {
+     "right": "I will take a day off tomorrow.",
+     "wrong": "I took a day off tomorrow."
+    },
+    {
+     "right": "She will come tomorrow.",
+     "wrong": "She came tomorrow."
+    }
+   ],
+   "practice": [
+    {
+     "answer": 1,
+     "explanation": "tomorrow là ngày mai, dùng will take.",
+     "options": [
+      "took",
+      "will take",
+      "takes"
+     ],
+     "prompt": "I ___ a day off tomorrow."
+    },
+    {
+     "answer": 1,
+     "explanation": "yesterday là hôm qua, dùng took.",
+     "options": [
+      "will take",
+      "took",
+      "take"
+     ],
+     "prompt": "He ___ a day off yesterday."
+    },
+    {
+     "answer": 1,
+     "explanation": "tomorrow đi với will.",
+     "options": [
+      "moved",
+      "will move",
+      "move yesterday"
+     ],
+     "prompt": "We ___ the meeting tomorrow."
+    }
+   ],
+   "problem": "Nhiều bạn viết mail xin nghỉ bằng I took a day off tomorrow.",
+   "quiz": null,
+   "remember": "tomorrow dùng will, yesterday dùng quá khứ.",
+   "right": "I will take a day off tomorrow.",
+   "right_note": "Ngày mai tôi xin nghỉ một ngày.",
+   "slug": "tinh-huong-003",
+   "title": "Viết mail xin nghỉ sai thì",
+   "topic": "ngữ pháp",
+   "type": "Lỗi",
+   "why": "took là quá khứ, tomorrow là ngày mai. Hai mốc thời gian chỏi nhau nên câu sai thì.",
+   "wrong": "I took a day off tomorrow.",
+   "wrong_note": "Ngày mai tôi đã xin nghỉ một ngày.",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {

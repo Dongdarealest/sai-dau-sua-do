@@ -3657,5 +3657,31 @@
     "type": "Mẫu câu",
     "date": "2026-12-02",
     "paths": []
+  },
+  {
+    "slug": "tinh-huong-003",
+    "code": "Tình huống #003",
+    "title": "Viết mail xin nghỉ sai thì",
+    "wrong": "I took a day off tomorrow.",
+    "right": "I will take a day off tomorrow.",
+    "remember": "tomorrow dùng will, yesterday dùng quá khứ.",
+    "why": "took là quá khứ, tomorrow là ngày mai. Hai mốc thời gian chỏi nhau nên câu sai thì.",
+    "examples": [
+      "I will take a day off next Monday. Thứ Hai tới tôi xin nghỉ một ngày.",
+      "He took a day off yesterday. Hôm qua anh ấy đã nghỉ một ngày."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "I ___ a day off tomorrow. took will take takes",
+      "He ___ a day off yesterday. will take took take",
+      "We ___ the meeting tomorrow. moved will move move yesterday"
+    ],
+    "topic": "ngữ pháp",
+    "type": "Lỗi",
+    "date": "2026-12-02",
+    "paths": []
   }
 ]

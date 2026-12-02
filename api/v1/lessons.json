@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 138,
-    "visible_lessons": 128,
+    "total_lessons": 139,
+    "visible_lessons": 129,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2081,6 +2081,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/so-tay-lat-nhanh-002-email/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122113719879550200",
       "image": "ngay-21/So-tay-lat-nhanh-002-email-slide-1.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "tinh-huong-003",
+      "code": "Tình huống #003",
+      "type": "Lỗi",
+      "topic": "ngữ pháp",
+      "title": "Viết mail xin nghỉ sai thì",
+      "date": "2026-12-02",
+      "wrong": "I took a day off tomorrow.",
+      "right": "I will take a day off tomorrow.",
+      "remember": "tomorrow dùng will, yesterday dùng quá khứ.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/tinh-huong-003/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122113735497550200",
+      "image": "ngay-21/Tinh-huong-003-took-a-day-off.png",
       "show_in_ui": true
     }
   ]
