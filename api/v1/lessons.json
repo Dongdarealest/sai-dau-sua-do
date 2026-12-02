@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 137,
-    "visible_lessons": 127,
+    "total_lessons": 138,
+    "visible_lessons": 128,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2066,6 +2066,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/tong-hop-003/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122113671165550200",
       "image": "ngay-21/Tong-hop-003-slide-1.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "so-tay-lat-nhanh-002-email",
+      "code": "Sổ tay lật nhanh #002",
+      "type": "Mẫu câu",
+      "topic": "công sở",
+      "title": "10 câu email sếp hay dùng",
+      "date": "2026-12-02",
+      "wrong": "Could you please send me the file?",
+      "right": "Could you please send me the file by Friday?",
+      "remember": "Nhớ 10 câu theo việc: mở đầu, đính kèm, nhờ việc kèm hạn, cảm ơn, hỏi lại, hỏi thêm, hẹn họp, xin lỗi muộn, dời họp, kết mail.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/so-tay-lat-nhanh-002-email/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122113719879550200",
+      "image": "ngay-21/So-tay-lat-nhanh-002-email-slide-1.png",
       "show_in_ui": true
     }
   ]

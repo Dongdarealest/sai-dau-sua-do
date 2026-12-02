@@ -3623,5 +3623,39 @@
     "type": "Mẫu câu",
     "date": "2026-12-02",
     "paths": []
+  },
+  {
+    "slug": "so-tay-lat-nhanh-002-email",
+    "code": "Sổ tay lật nhanh #002",
+    "title": "10 câu email sếp hay dùng",
+    "wrong": "Could you please send me the file?",
+    "right": "Could you please send me the file by Friday?",
+    "remember": "Nhớ 10 câu theo việc: mở đầu, đính kèm, nhờ việc kèm hạn, cảm ơn, hỏi lại, hỏi thêm, hẹn họp, xin lỗi muộn, dời họp, kết mail.",
+    "why": "Câu email chuẩn có sẵn mẫu lịch sự cho từng việc: mở đầu, đính kèm, nhờ việc, cảm ơn, hỏi lại, hẹn họp và kết mail. Nhớ theo việc cần làm thì chép được ngay.",
+    "examples": [
+      "I hope you are doing well. Chúc bạn khỏe.",
+      "Please find the report attached. Báo cáo đính kèm trong mail này.",
+      "Thank you for your quick reply. Cảm ơn bạn đã trả lời nhanh.",
+      "I am writing to follow up on my last email. Mình viết mail này để hỏi lại về mail trước.",
+      "Please let me know if you have any questions. Bạn cứ hỏi mình nếu có gì chưa rõ.",
+      "I would like to schedule a meeting next week. Mình muốn hẹn họp vào tuần sau.",
+      "Sorry for the late reply. Xin lỗi vì trả lời muộn.",
+      "Could we move the meeting to Thursday? Mình dời buổi họp sang thứ Năm được không?",
+      "Looking forward to hearing from you. Mong nhận tin của bạn."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Điền từ đúng: Could you please send me the file ___ Friday? by until to",
+      "Điền cụm đúng: I am writing to ___ my last email. follow up on follow following",
+      "Điền từ đúng: Could we move the meeting ___ Thursday? to at on",
+      "Điền từ đúng: Looking forward to ___ from you. hearing hear heard"
+    ],
+    "topic": "công sở",
+    "type": "Mẫu câu",
+    "date": "2026-12-02",
+    "paths": []
   }
 ]

@@ -1037,7 +1037,8 @@
       ],
       "mistakes": [
         "hoi-thoai-003",
-        "quiz-nhanh-008"
+        "quiz-nhanh-008",
+        "so-tay-lat-nhanh-002-email"
       ]
     },
     "cafe": {
@@ -1430,7 +1431,8 @@
       ],
       "mistakes": [
         "dang-c-001",
-        "loi-give-me-the-pdf"
+        "loi-give-me-the-pdf",
+        "so-tay-lat-nhanh-002-email"
       ]
     },
     "country": {
@@ -2555,7 +2557,9 @@
           "meaning": "thứ sáu"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "so-tay-lat-nhanh-002-email"
+      ]
     },
     "friend": {
       "senses": [
@@ -6062,7 +6066,8 @@
       ],
       "mistakes": [
         "loi-nhanh-004",
-        "loi-give-me-the-pdf"
+        "loi-give-me-the-pdf",
+        "so-tay-lat-nhanh-002-email"
       ]
     },
     "sent": {

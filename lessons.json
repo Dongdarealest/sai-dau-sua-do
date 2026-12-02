@@ -13061,6 +13061,141 @@
    "image_src": "ngay-21/Tong-hop-003-slide-1.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "code": "Sổ tay lật nhanh #002",
+   "compare": [
+    {
+     "a": "send me the file by Friday",
+     "b": "send me the file",
+     "note": "Thêm hạn by Friday thì người nhận biết khi nào cần xong."
+    },
+    {
+     "a": "follow up on my last email",
+     "b": "follow my last email",
+     "note": "Hỏi lại mail trước thì dùng follow up on."
+    },
+    {
+     "a": "move the meeting to Thursday",
+     "b": "move the meeting Thursday",
+     "note": "Dời họp sang ngày khác thì move đi với to."
+    }
+   ],
+   "core": "Mỗi việc trong mail có một câu mẫu riêng: mở đầu, đính kèm, nhờ việc kèm hạn, cảm ơn, hỏi lại, hẹn họp, xin lỗi trả lời muộn, dời họp và kết mail.",
+   "date": "2026-12-02",
+   "dict_links": [],
+   "examples": [
+    {
+     "en": "I hope you are doing well.",
+     "vi": "Chúc bạn khỏe."
+    },
+    {
+     "en": "Please find the report attached.",
+     "vi": "Báo cáo đính kèm trong mail này."
+    },
+    {
+     "en": "Thank you for your quick reply.",
+     "vi": "Cảm ơn bạn đã trả lời nhanh."
+    },
+    {
+     "en": "I am writing to follow up on my last email.",
+     "vi": "Mình viết mail này để hỏi lại về mail trước."
+    },
+    {
+     "en": "Please let me know if you have any questions.",
+     "vi": "Bạn cứ hỏi mình nếu có gì chưa rõ."
+    },
+    {
+     "en": "I would like to schedule a meeting next week.",
+     "vi": "Mình muốn hẹn họp vào tuần sau."
+    },
+    {
+     "en": "Sorry for the late reply.",
+     "vi": "Xin lỗi vì trả lời muộn."
+    },
+    {
+     "en": "Could we move the meeting to Thursday?",
+     "vi": "Mình dời buổi họp sang thứ Năm được không?"
+    },
+    {
+     "en": "Looking forward to hearing from you.",
+     "vi": "Mong nhận tin của bạn."
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122113719879550200",
+   "image_src": "ngay-21/So-tay-lat-nhanh-002-email-slide-1.png",
+   "ipa": [],
+   "mistakes": [
+    {
+     "right": "looking forward to hearing",
+     "wrong": "looking forward to hear"
+    },
+    {
+     "right": "sorry for the late reply",
+     "wrong": "sorry for reply late"
+    },
+    {
+     "right": "schedule a meeting",
+     "wrong": "make a schedule meeting"
+    }
+   ],
+   "practice": [
+    {
+     "answer": 0,
+     "explanation": "Hạn việc dùng by, nghĩa là trước thứ Sáu.",
+     "options": [
+      "by",
+      "until",
+      "to"
+     ],
+     "prompt": "Điền từ đúng: Could you please send me the file ___ Friday?"
+    },
+    {
+     "answer": 0,
+     "explanation": "Hỏi lại mail trước thì dùng follow up on.",
+     "options": [
+      "follow up on",
+      "follow",
+      "following"
+     ],
+     "prompt": "Điền cụm đúng: I am writing to ___ my last email."
+    },
+    {
+     "answer": 0,
+     "explanation": "Dời họp sang ngày khác thì move đi với to.",
+     "options": [
+      "to",
+      "at",
+      "on"
+     ],
+     "prompt": "Điền từ đúng: Could we move the meeting ___ Thursday?"
+    },
+    {
+     "answer": 0,
+     "explanation": "Sau to trong cụm looking forward to thì dùng động từ thêm ing.",
+     "options": [
+      "hearing",
+      "hear",
+      "heard"
+     ],
+     "prompt": "Điền từ đúng: Looking forward to ___ from you."
+    }
+   ],
+   "problem": "Viết mail cho sếp mà câu nào cũng phải nghĩ thì mất cả buổi, mail cần gửi gấp lại càng rối.",
+   "quiz": null,
+   "remember": "Nhớ 10 câu theo việc: mở đầu, đính kèm, nhờ việc kèm hạn, cảm ơn, hỏi lại, hỏi thêm, hẹn họp, xin lỗi muộn, dời họp, kết mail.",
+   "right": "Could you please send me the file by Friday?",
+   "right_note": "Bạn gửi giúp mình file trước thứ Sáu được không?",
+   "slug": "so-tay-lat-nhanh-002-email",
+   "tip": "Trước khi bấm gửi, đọc lại một lượt xem mail đã có câu mở đầu, hạn việc rõ ràng và câu kết chưa.",
+   "title": "10 câu email sếp hay dùng",
+   "topic": "công sở",
+   "type": "Mẫu câu",
+   "why": "Câu email chuẩn có sẵn mẫu lịch sự cho từng việc: mở đầu, đính kèm, nhờ việc, cảm ơn, hỏi lại, hẹn họp và kết mail. Nhớ theo việc cần làm thì chép được ngay.",
+   "wrong": "Could you please send me the file?",
+   "wrong_note": "",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
