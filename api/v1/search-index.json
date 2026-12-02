@@ -3683,5 +3683,32 @@
     "type": "Lỗi",
     "date": "2026-12-02",
     "paths": []
+  },
+  {
+    "slug": "hoi-thoai-012",
+    "code": "Hội thoại #012",
+    "title": "fond of playing",
+    "wrong": "I am fond of play games.",
+    "right": "I am fond of playing games.",
+    "remember": "Thấy of là nhớ ing: fond of playing, fond of reading, fond of cooking.",
+    "why": "Sau giới từ of phải dùng động từ thêm ing, nên play phải thành playing.",
+    "examples": [
+      "My brother is fond of playing chess. Anh tôi thích chơi cờ.",
+      "We are fond of watching movies together. Chúng tôi thích xem phim cùng nhau."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "I am fond of ___ games. playing play",
+      "She is fond of ___ books. read reading",
+      "Chọn câu đúng: I am fond of play football. I am fond of playing football.",
+      "Sắp xếp thành câu đúng: 'I / am / fond / of / playing / games' playing I games am fond of"
+    ],
+    "topic": "giao tiếp",
+    "type": "Lỗi",
+    "date": "2026-12-02",
+    "paths": []
   }
 ]

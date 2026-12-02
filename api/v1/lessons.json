@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 139,
-    "visible_lessons": 129,
+    "total_lessons": 140,
+    "visible_lessons": 130,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2096,6 +2096,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/tinh-huong-003/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122113735497550200",
       "image": "ngay-21/Tinh-huong-003-took-a-day-off.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "hoi-thoai-012",
+      "code": "Hội thoại #012",
+      "type": "Lỗi",
+      "topic": "giao tiếp",
+      "title": "fond of playing",
+      "date": "2026-12-02",
+      "wrong": "I am fond of play games.",
+      "right": "I am fond of playing games.",
+      "remember": "Thấy of là nhớ ing: fond of playing, fond of reading, fond of cooking.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/hoi-thoai-012/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122113838187550200",
+      "image": "ngay-15/Hoi-thoai-012-fond-of-playing.png",
       "show_in_ui": true
     }
   ]

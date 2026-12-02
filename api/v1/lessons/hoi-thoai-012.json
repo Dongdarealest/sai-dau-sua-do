@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "hoi-thoai-012",
+    "code": "Hội thoại #012",
+    "type": "Lỗi",
+    "topic": "giao tiếp",
+    "title": "fond of playing",
+    "date": "2026-12-02",
+    "wrong": "I am fond of play games.",
+    "wrong_note": "Tôi thích chơi game.",
+    "right": "I am fond of playing games.",
+    "right_note": "Tôi thích chơi game.",
+    "why": "Sau giới từ of phải dùng động từ thêm ing, nên play phải thành playing.",
+    "problem": "Tán gẫu với bạn về sở thích, bạn nói mình thích chơi game. Câu của bạn thiếu mất ing sau of, nghe vẫn hiểu nhưng chưa đúng.",
+    "core": "be fond of + động từ thêm ing: thích làm việc gì.",
+    "compare": [
+      {
+        "a": "She is fond of read books.",
+        "b": "She is fond of reading books.",
+        "note": "Sau of, read phải thành reading."
+      },
+      {
+        "a": "They are fond of swim.",
+        "b": "They are fond of swimming.",
+        "note": "Sau of, swim phải thành swimming."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "I am fond of cooking.",
+        "wrong": "I am fond of cook."
+      },
+      {
+        "right": "He is fond of playing football.",
+        "wrong": "He is fond of play football."
+      }
+    ],
+    "remember": "Thấy of là nhớ ing: fond of playing, fond of reading, fond of cooking.",
+    "examples": [
+      {
+        "en": "My brother is fond of playing chess.",
+        "vi": "Anh tôi thích chơi cờ."
+      },
+      {
+        "en": "We are fond of watching movies together.",
+        "vi": "Chúng tôi thích xem phim cùng nhau."
+      }
+    ],
+    "practice": [
+      {
+        "answer": 0,
+        "explanation": "Sau of phải dùng động từ thêm ing.",
+        "kind": "fill_blank",
+        "options": [
+          "playing",
+          "play"
+        ],
+        "prompt": "I am fond of ___ games."
+      },
+      {
+        "answer": 1,
+        "explanation": "Sau of, read thành reading.",
+        "kind": "fill_blank",
+        "options": [
+          "read",
+          "reading"
+        ],
+        "prompt": "She is fond of ___ books."
+      },
+      {
+        "answer": 1,
+        "explanation": "Sau of phải dùng playing, không dùng play.",
+        "options": [
+          "I am fond of play football.",
+          "I am fond of playing football."
+        ],
+        "prompt": "Chọn câu đúng:"
+      },
+      {
+        "answer": [
+          1,
+          3,
+          4,
+          5,
+          0,
+          2
+        ],
+        "explanation": "Xếp đúng thứ tự: I, am, fond, of, playing, games.",
+        "kind": "word_order",
+        "options": [
+          "playing",
+          "I",
+          "games",
+          "am",
+          "fond",
+          "of"
+        ],
+        "prompt": "Sắp xếp thành câu đúng: 'I / am / fond / of / playing / games'"
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": "Dùng khi nói về sở thích với bạn bè, đồng nghiệp, người mới quen.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [],
+    "image": "ngay-15/Hoi-thoai-012-fond-of-playing.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122113838187550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/hoi-thoai-012/",
+    "show_in_ui": true
+  }
+}
