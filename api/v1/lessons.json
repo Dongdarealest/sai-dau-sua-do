@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 140,
-    "visible_lessons": 130,
+    "total_lessons": 141,
+    "visible_lessons": 131,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2111,6 +2111,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/hoi-thoai-012/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122113838187550200",
       "image": "ngay-15/Hoi-thoai-012-fond-of-playing.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "hoi-thoai-014",
+      "code": "Hội thoại #014",
+      "type": "Lỗi",
+      "topic": "giao tiếp",
+      "title": "sorry for being late",
+      "date": "2026-12-03",
+      "wrong": "I am sorry for late.",
+      "right": "I am sorry for being late.",
+      "remember": "Thấy for là nhớ ing: for being late, for helping, for coming.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/hoi-thoai-014/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122114063109550200",
+      "image": "ngay-17/Hoi-thoai-014-sorry-for-being-late.png",
       "show_in_ui": true
     }
   ]

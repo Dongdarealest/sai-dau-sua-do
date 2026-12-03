@@ -3843,7 +3843,8 @@
       ],
       "mistakes": [
         "cau-nao-dung-001",
-        "hoi-thoai-006"
+        "hoi-thoai-006",
+        "hoi-thoai-014"
       ]
     },
     "later": {
@@ -6570,7 +6571,8 @@
         }
       ],
       "mistakes": [
-        "hoi-thoai-006"
+        "hoi-thoai-006",
+        "hoi-thoai-014"
       ]
     },
     "south": {

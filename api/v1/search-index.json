@@ -3710,5 +3710,32 @@
     "type": "Lỗi",
     "date": "2026-12-02",
     "paths": []
+  },
+  {
+    "slug": "hoi-thoai-014",
+    "code": "Hội thoại #014",
+    "title": "sorry for being late",
+    "wrong": "I am sorry for late.",
+    "right": "I am sorry for being late.",
+    "remember": "Thấy for là nhớ ing: for being late, for helping, for coming.",
+    "why": "Sau giới từ for phải dùng danh từ hoặc động từ thêm ing, nên late phải thành being late.",
+    "examples": [
+      "Sorry for being late, the traffic was bad. Xin lỗi vì đến muộn, đường kẹt xe quá.",
+      "She said sorry for keeping us waiting. Cô ấy xin lỗi vì để chúng tôi chờ."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "I am sorry for ___ late. being be",
+      "Thanks for ___ me. help helping",
+      "Chọn câu đúng: I am sorry for make you wait. I am sorry for making you wait.",
+      "Sắp xếp thành câu đúng: 'I / am / sorry / for / being / late' late I for am being sorry"
+    ],
+    "topic": "giao tiếp",
+    "type": "Lỗi",
+    "date": "2026-12-03",
+    "paths": []
   }
 ]

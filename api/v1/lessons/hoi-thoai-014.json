@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "hoi-thoai-014",
+    "code": "Hội thoại #014",
+    "type": "Lỗi",
+    "topic": "giao tiếp",
+    "title": "sorry for being late",
+    "date": "2026-12-03",
+    "wrong": "I am sorry for late.",
+    "wrong_note": "Tôi xin lỗi vì đến muộn.",
+    "right": "I am sorry for being late.",
+    "right_note": "Tôi xin lỗi vì đến muộn.",
+    "why": "Sau giới từ for phải dùng danh từ hoặc động từ thêm ing, nên late phải thành being late.",
+    "problem": "Bạn tới trễ buổi hẹn với bạn bè, mở miệng xin lỗi ngay. Câu nói ra thiếu mất being sau for, nghe vẫn hiểu nhưng chưa đúng.",
+    "core": "sorry for + động từ thêm ing: xin lỗi vì đã làm việc gì.",
+    "compare": [
+      {
+        "a": "I am sorry for make you wait.",
+        "b": "I am sorry for making you wait.",
+        "note": "Sau for, make phải thành making."
+      },
+      {
+        "a": "Thanks for help me.",
+        "b": "Thanks for helping me.",
+        "note": "Sau for, help phải thành helping."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I am sorry for come late.",
+        "right": "I am sorry for coming late."
+      },
+      {
+        "wrong": "Thank you for come.",
+        "right": "Thank you for coming."
+      }
+    ],
+    "remember": "Thấy for là nhớ ing: for being late, for helping, for coming.",
+    "examples": [
+      {
+        "en": "Sorry for being late, the traffic was bad.",
+        "vi": "Xin lỗi vì đến muộn, đường kẹt xe quá."
+      },
+      {
+        "en": "She said sorry for keeping us waiting.",
+        "vi": "Cô ấy xin lỗi vì để chúng tôi chờ."
+      }
+    ],
+    "practice": [
+      {
+        "kind": "fill_blank",
+        "prompt": "I am sorry for ___ late.",
+        "options": [
+          "being",
+          "be"
+        ],
+        "answer": 0,
+        "explanation": "Sau for phải dùng being, động từ thêm ing."
+      },
+      {
+        "kind": "fill_blank",
+        "prompt": "Thanks for ___ me.",
+        "options": [
+          "help",
+          "helping"
+        ],
+        "answer": 1,
+        "explanation": "Sau for, help thành helping."
+      },
+      {
+        "prompt": "Chọn câu đúng:",
+        "options": [
+          "I am sorry for make you wait.",
+          "I am sorry for making you wait."
+        ],
+        "answer": 1,
+        "explanation": "Sau for phải dùng making, không dùng make."
+      },
+      {
+        "kind": "word_order",
+        "prompt": "Sắp xếp thành câu đúng: 'I / am / sorry / for / being / late'",
+        "options": [
+          "late",
+          "I",
+          "for",
+          "am",
+          "being",
+          "sorry"
+        ],
+        "answer": [
+          1,
+          3,
+          5,
+          2,
+          4,
+          0
+        ],
+        "explanation": "Xếp đúng thứ tự: I, am, sorry, for, being, late."
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": "Dùng khi xin lỗi bạn bè, đồng nghiệp lúc tới trễ buổi hẹn.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [],
+    "image": "ngay-17/Hoi-thoai-014-sorry-for-being-late.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122114063109550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/hoi-thoai-014/",
+    "show_in_ui": true
+  }
+}
