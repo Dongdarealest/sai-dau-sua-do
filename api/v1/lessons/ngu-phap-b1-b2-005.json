@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "ngu-phap-b1-b2-005",
+    "code": "Ngữ pháp B1/B2 #005",
+    "type": "Lỗi",
+    "topic": "ngữ pháp",
+    "title": "tường thuật gián tiếp",
+    "date": "2026-12-03",
+    "wrong": "He said that he is busy.",
+    "wrong_note": "Anh ấy nói là anh ấy bận.",
+    "right": "He said that he was busy.",
+    "right_note": "Anh ấy nói là anh ấy bận.",
+    "why": "said đã ở quá khứ nên động từ phía sau lùi một thì. is lùi thành was, will lùi thành would.",
+    "problem": "Bạn kể lại lời bạn mình cho cả nhóm nghe. Bạn giữ nguyên is sau said, nghe vẫn hiểu nhưng chưa đúng thì.",
+    "core": "Sau said, động từ lùi một thì: is thành was, can thành could, will thành would.",
+    "compare": [
+      {
+        "a": "She said that she can help us.",
+        "b": "She said that she could help us.",
+        "note": "Sau said, can lùi thành could."
+      },
+      {
+        "a": "They said that they will come tomorrow.",
+        "b": "They said that they would come tomorrow.",
+        "note": "Sau said, will lùi thành would."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Tom said that he is tired.",
+        "right": "Tom said that he was tired."
+      },
+      {
+        "wrong": "Mary said that she will call me.",
+        "right": "Mary said that she would call me."
+      }
+    ],
+    "remember": "said ở quá khứ thì phía sau dùng was, could hoặc would.",
+    "examples": [
+      {
+        "en": "My boss said that he was in a meeting.",
+        "vi": "Sếp tôi nói là sếp đang họp."
+      },
+      {
+        "en": "Lan said that she could bring the documents.",
+        "vi": "Lan nói là Lan có thể mang tài liệu tới."
+      }
+    ],
+    "practice": [
+      {
+        "kind": "fill_blank",
+        "prompt": "He said that he ___ busy.",
+        "options": [
+          "is",
+          "was"
+        ],
+        "answer": 1,
+        "explanation": "Sau said, is lùi thành was."
+      },
+      {
+        "kind": "fill_blank",
+        "prompt": "She said that she ___ help us.",
+        "options": [
+          "can",
+          "could"
+        ],
+        "answer": 1,
+        "explanation": "Sau said, can lùi thành could."
+      },
+      {
+        "kind": "fill_blank",
+        "prompt": "They said that they ___ come tomorrow.",
+        "options": [
+          "will",
+          "would"
+        ],
+        "answer": 1,
+        "explanation": "Sau said, will lùi thành would."
+      },
+      {
+        "kind": "word_order",
+        "prompt": "Sắp xếp thành câu đúng: 'He / said / that / he / was / busy'",
+        "options": [
+          "busy",
+          "He",
+          "that",
+          "said",
+          "was",
+          "he"
+        ],
+        "answer": [
+          1,
+          3,
+          2,
+          5,
+          4,
+          0
+        ],
+        "explanation": "Xếp đúng thứ tự: He, said, that, he, was, busy."
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": "Dùng khi kể lại lời sếp, lời bạn hoặc lời khách hàng cho người khác nghe.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [],
+    "image": "ngay-17/B1B2-005-reported-speech.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122114155371550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/ngu-phap-b1-b2-005/",
+    "show_in_ui": true
+  }
+}

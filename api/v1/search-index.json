@@ -3737,5 +3737,32 @@
     "type": "Lỗi",
     "date": "2026-12-03",
     "paths": []
+  },
+  {
+    "slug": "ngu-phap-b1-b2-005",
+    "code": "Ngữ pháp B1/B2 #005",
+    "title": "tường thuật gián tiếp",
+    "wrong": "He said that he is busy.",
+    "right": "He said that he was busy.",
+    "remember": "said ở quá khứ thì phía sau dùng was, could hoặc would.",
+    "why": "said đã ở quá khứ nên động từ phía sau lùi một thì. is lùi thành was, will lùi thành would.",
+    "examples": [
+      "My boss said that he was in a meeting. Sếp tôi nói là sếp đang họp.",
+      "Lan said that she could bring the documents. Lan nói là Lan có thể mang tài liệu tới."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "He said that he ___ busy. is was",
+      "She said that she ___ help us. can could",
+      "They said that they ___ come tomorrow. will would",
+      "Sắp xếp thành câu đúng: 'He / said / that / he / was / busy' busy He that said was he"
+    ],
+    "topic": "ngữ pháp",
+    "type": "Lỗi",
+    "date": "2026-12-03",
+    "paths": []
   }
 ]

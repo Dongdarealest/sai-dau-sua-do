@@ -1005,7 +1005,8 @@
         }
       ],
       "mistakes": [
-        "loi-003"
+        "loi-003",
+        "ngu-phap-b1-b2-005"
       ]
     },
     "but": {
@@ -5871,7 +5872,8 @@
       "mistakes": [
         "loi-003",
         "reel-005",
-        "cau-do-nguoc-002"
+        "cau-do-nguoc-002",
+        "ngu-phap-b1-b2-005"
       ]
     },
     "salary": {
@@ -7165,7 +7167,8 @@
       ],
       "mistakes": [
         "loi-003",
-        "do-5-giay-001"
+        "do-5-giay-001",
+        "ngu-phap-b1-b2-005"
       ]
     },
     "the": {
@@ -8065,7 +8068,8 @@
       "mistakes": [
         "loi-003",
         "quiz-002",
-        "tong-hop-003"
+        "tong-hop-003",
+        "ngu-phap-b1-b2-005"
       ]
     },
     "watch": {

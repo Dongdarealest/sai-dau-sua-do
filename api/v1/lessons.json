@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 141,
-    "visible_lessons": 131,
+    "total_lessons": 142,
+    "visible_lessons": 132,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2126,6 +2126,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/hoi-thoai-014/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122114063109550200",
       "image": "ngay-17/Hoi-thoai-014-sorry-for-being-late.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "ngu-phap-b1-b2-005",
+      "code": "Ngữ pháp B1/B2 #005",
+      "type": "Lỗi",
+      "topic": "ngữ pháp",
+      "title": "tường thuật gián tiếp",
+      "date": "2026-12-03",
+      "wrong": "He said that he is busy.",
+      "right": "He said that he was busy.",
+      "remember": "said ở quá khứ thì phía sau dùng was, could hoặc would.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/ngu-phap-b1-b2-005/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122114155371550200",
+      "image": "ngay-17/B1B2-005-reported-speech.png",
       "show_in_ui": true
     }
   ]
