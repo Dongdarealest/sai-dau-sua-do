@@ -3764,5 +3764,32 @@
     "type": "Lỗi",
     "date": "2026-12-03",
     "paths": []
+  },
+  {
+    "slug": "trend-2027-birthday",
+    "code": "Bài trend",
+    "title": "sinh nhật nói on hay in",
+    "wrong": "My birthday is in 15 May.",
+    "right": "My birthday is on 15 May.",
+    "remember": "Có số ngày thì on, chỉ tháng hoặc năm thì in.",
+    "why": "Ngày cụ thể có số ngày thì dùng on. Chỉ khi nói tháng hoặc năm riêng mới dùng in.",
+    "examples": [
+      "My son was born on 2 September. Con trai tôi sinh ngày 2 tháng 9.",
+      "She moved to Da Lat in 2023. Cô ấy chuyển tới Đà Lạt năm 2023."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "My birthday is ___ 15 May. in on",
+      "She was born ___ 2005. on in",
+      "Chọn câu đúng: His birthday is in 3 June. His birthday is on 3 June.",
+      "Sắp xếp thành câu đúng: 'My / birthday / is / on / 15 / May' May My on is 15 birthday"
+    ],
+    "topic": "ngữ pháp",
+    "type": "Lỗi",
+    "date": "2026-12-03",
+    "paths": []
   }
 ]

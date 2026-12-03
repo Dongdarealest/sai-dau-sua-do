@@ -13608,6 +13608,114 @@
    "image_src": "ngay-17/B1B2-005-reported-speech.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "trend-2027-birthday",
+   "code": "Bài trend",
+   "type": "Lỗi",
+   "topic": "ngữ pháp",
+   "date": "2026-12-03",
+   "title": "sinh nhật nói on hay in",
+   "wrong": "My birthday is in 15 May.",
+   "wrong_note": "Sinh nhật tôi vào ngày 15 tháng 5.",
+   "right": "My birthday is on 15 May.",
+   "right_note": "Sinh nhật tôi vào ngày 15 tháng 5.",
+   "why": "Ngày cụ thể có số ngày thì dùng on. Chỉ khi nói tháng hoặc năm riêng mới dùng in.",
+   "problem": "Bảng xếp hạng may mắn 2027 theo ngày sinh đang được chia sẻ nhiều. Bạn viết ngày sinh của mình bằng tiếng Anh, tới giới từ thì dễ nhầm in với on.",
+   "core": "on đi với ngày cụ thể: on 15 May. in đi với tháng hoặc năm riêng: in May, in 2005.",
+   "compare": [
+    {
+     "a": "I was born in 15 May 2005.",
+     "b": "I was born on 15 May 2005.",
+     "note": "Có số ngày 15 nên dùng on."
+    },
+    {
+     "a": "Her birthday is on May.",
+     "b": "Her birthday is in May.",
+     "note": "Chỉ nói tháng May, không có số ngày, nên dùng in."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "The party is in 20 December.",
+     "right": "The party is on 20 December."
+    },
+    {
+     "wrong": "We met on 2024.",
+     "right": "We met in 2024."
+    }
+   ],
+   "examples": [
+    {
+     "en": "My son was born on 2 September.",
+     "vi": "Con trai tôi sinh ngày 2 tháng 9."
+    },
+    {
+     "en": "She moved to Da Lat in 2023.",
+     "vi": "Cô ấy chuyển tới Đà Lạt năm 2023."
+    }
+   ],
+   "remember": "Có số ngày thì on, chỉ tháng hoặc năm thì in.",
+   "tip": "Dùng khi nói ngày sinh, ngày hẹn hoặc ngày lễ có ngày cụ thể.",
+   "practice": [
+    {
+     "kind": "fill_blank",
+     "prompt": "My birthday is ___ 15 May.",
+     "options": [
+      "in",
+      "on"
+     ],
+     "answer": 1,
+     "explanation": "Ngày 15 tháng 5 là ngày cụ thể nên dùng on."
+    },
+    {
+     "kind": "fill_blank",
+     "prompt": "She was born ___ 2005.",
+     "options": [
+      "on",
+      "in"
+     ],
+     "answer": 1,
+     "explanation": "Chỉ nói năm 2005 nên dùng in."
+    },
+    {
+     "prompt": "Chọn câu đúng:",
+     "options": [
+      "His birthday is in 3 June.",
+      "His birthday is on 3 June."
+     ],
+     "answer": 1,
+     "explanation": "Có số ngày 3 nên dùng on."
+    },
+    {
+     "kind": "word_order",
+     "prompt": "Sắp xếp thành câu đúng: 'My / birthday / is / on / 15 / May'",
+     "options": [
+      "May",
+      "My",
+      "on",
+      "is",
+      "15",
+      "birthday"
+     ],
+     "answer": [
+      1,
+      5,
+      3,
+      2,
+      4,
+      0
+     ],
+     "explanation": "Xếp đúng thứ tự: My, birthday, is, on, 15, May."
+    }
+   ],
+   "quiz": null,
+   "reel": null,
+   "ipa": [],
+   "dict_links": [],
+   "show_in_ui": true,
+   "fb": "https://www.facebook.com/1374376739101577/posts/122114218899550200",
+   "image_src": "ngay-22/Trend-2027-birthday-on.png"
   }
  ],
  "site": {

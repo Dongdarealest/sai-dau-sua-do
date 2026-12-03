@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 142,
-    "visible_lessons": 132,
+    "total_lessons": 143,
+    "visible_lessons": 133,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2141,6 +2141,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/ngu-phap-b1-b2-005/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122114155371550200",
       "image": "ngay-17/B1B2-005-reported-speech.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "trend-2027-birthday",
+      "code": "Bài trend",
+      "type": "Lỗi",
+      "topic": "ngữ pháp",
+      "title": "sinh nhật nói on hay in",
+      "date": "2026-12-03",
+      "wrong": "My birthday is in 15 May.",
+      "right": "My birthday is on 15 May.",
+      "remember": "Có số ngày thì on, chỉ tháng hoặc năm thì in.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/trend-2027-birthday/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122114218899550200",
+      "image": "ngay-22/Trend-2027-birthday-on.png",
       "show_in_ui": true
     }
   ]

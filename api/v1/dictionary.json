@@ -724,7 +724,9 @@
           "example_vi": "Chúc mừng sinh nhật!"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "trend-2027-birthday"
+      ]
     },
     "black": {
       "senses": [
@@ -4326,7 +4328,9 @@
           "meaning": "có thể"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "trend-2027-birthday"
+      ]
     },
     "maybe": {
       "senses": [
