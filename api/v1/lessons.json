@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 143,
-    "visible_lessons": 133,
+    "total_lessons": 144,
+    "visible_lessons": 134,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2156,6 +2156,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/trend-2027-birthday/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122114218899550200",
       "image": "ngay-22/Trend-2027-birthday-on.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "meo-013",
+      "code": "Mẹo #013",
+      "type": "Lỗi",
+      "topic": "từ vựng",
+      "title": "advice và advise",
+      "date": "2026-12-03",
+      "wrong": "Please give me an advice.",
+      "right": "Please advise me.",
+      "remember": "advice là danh từ không đếm được, advise là động từ khuyên.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/meo-013/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122114333961550200",
+      "image": "ngay-17/Meo-013-advice-advise.png",
       "show_in_ui": true
     }
   ]

@@ -3791,5 +3791,31 @@
     "type": "Lỗi",
     "date": "2026-12-03",
     "paths": []
+  },
+  {
+    "slug": "meo-013",
+    "code": "Mẹo #013",
+    "title": "advice và advise",
+    "wrong": "Please give me an advice.",
+    "right": "Please advise me.",
+    "remember": "advice là danh từ không đếm được, advise là động từ khuyên.",
+    "why": "advice là danh từ không đếm được nên không đi với an. advise là động từ khuyên.",
+    "examples": [
+      "Please advise me on this plan. Làm ơn cho tôi lời khuyên về kế hoạch này.",
+      "My mother gave me a piece of advice I still remember. Mẹ cho tôi một lời khuyên mà tôi vẫn nhớ."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Please ___ me. advice advise",
+      "Chọn câu đúng: Thank you for your advise. Thank you for your advice.",
+      "She gave me a piece of ___. advise advice"
+    ],
+    "topic": "từ vựng",
+    "type": "Lỗi",
+    "date": "2026-12-03",
+    "paths": []
   }
 ]

@@ -237,7 +237,8 @@
       ],
       "mistakes": [
         "loi-005",
-        "hoi-thoai-007"
+        "hoi-thoai-007",
+        "meo-013"
       ]
     },
     "and": {
@@ -2693,7 +2694,8 @@
         }
       ],
       "mistakes": [
-        "loi-give-me-the-pdf"
+        "loi-give-me-the-pdf",
+        "meo-013"
       ]
     },
     "glass": {

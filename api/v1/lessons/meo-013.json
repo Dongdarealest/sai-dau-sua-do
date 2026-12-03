@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "meo-013",
+    "code": "Mẹo #013",
+    "type": "Lỗi",
+    "topic": "từ vựng",
+    "title": "advice và advise",
+    "date": "2026-12-03",
+    "wrong": "Please give me an advice.",
+    "wrong_note": "Làm ơn cho tôi một lời khuyên.",
+    "right": "Please advise me.",
+    "right_note": "Làm ơn cho tôi lời khuyên.",
+    "why": "advice là danh từ không đếm được nên không đi với an. advise là động từ khuyên.",
+    "problem": "Nhờ bạn tư vấn, nhiều bạn viết an advice như đếm từng lời khuyên một. Hai từ chỉ khác một chữ cái nên advice và advise cũng dễ lẫn nhau.",
+    "core": "advice là lời khuyên, advise là khuyên. Muốn đếm một lời khuyên thì dùng a piece of advice.",
+    "compare": [
+      {
+        "a": "advice",
+        "b": "advise",
+        "note": "advice là danh từ, đọc tận cùng s. advise là động từ, đọc tận cùng z."
+      },
+      {
+        "a": "an advice",
+        "b": "a piece of advice",
+        "note": "advice không đếm được nên không đi với an."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "Please advise me.",
+        "wrong": "Please give me an advice."
+      },
+      {
+        "right": "Can you advise me?",
+        "wrong": "Can you advice me?"
+      }
+    ],
+    "remember": "advice là danh từ không đếm được, advise là động từ khuyên.",
+    "examples": [
+      {
+        "en": "Please advise me on this plan.",
+        "vi": "Làm ơn cho tôi lời khuyên về kế hoạch này."
+      },
+      {
+        "en": "My mother gave me a piece of advice I still remember.",
+        "vi": "Mẹ cho tôi một lời khuyên mà tôi vẫn nhớ."
+      }
+    ],
+    "practice": [
+      {
+        "answer": 1,
+        "explanation": "Sau Please cần động từ khuyên nên dùng advise.",
+        "kind": "fill_blank",
+        "options": [
+          "advice",
+          "advise"
+        ],
+        "prompt": "Please ___ me."
+      },
+      {
+        "answer": 1,
+        "explanation": "Sau your cần danh từ lời khuyên nên dùng advice.",
+        "options": [
+          "Thank you for your advise.",
+          "Thank you for your advice."
+        ],
+        "prompt": "Chọn câu đúng:"
+      },
+      {
+        "answer": 1,
+        "explanation": "a piece of đi với danh từ advice.",
+        "kind": "fill_blank",
+        "options": [
+          "advise",
+          "advice"
+        ],
+        "prompt": "She gave me a piece of ___."
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": "advice tận cùng s là danh từ, advise tận cùng z là động từ.",
+    "articulation": null,
+    "ipa": [
+      {
+        "note": "advice, danh từ, tận cùng s",
+        "source": "Cambridge Grammar, giọng Anh",
+        "text": "/ədˈvɑɪs/"
+      },
+      {
+        "note": "advise, động từ, tận cùng z",
+        "source": "Cambridge Grammar, giọng Anh",
+        "text": "/ədˈvɑɪz/"
+      }
+    ],
+    "dict_links": [
+      {
+        "label": "Cambridge, advice or advise",
+        "url": "https://dictionary.cambridge.org/grammar/british-grammar/advice-or"
+      }
+    ],
+    "image": "ngay-17/Meo-013-advice-advise.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122114333961550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/meo-013/",
+    "show_in_ui": true
+  }
+}
