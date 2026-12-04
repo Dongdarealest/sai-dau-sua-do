@@ -1,7 +1,7 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 145,
+    "total_lessons": 146,
     "visible_lessons": 135,
     "source": {
       "name": "Sai Đâu Sửa Đó",
@@ -2187,6 +2187,21 @@
       "fb": "https://www.facebook.com/1374376739101577/posts/122114613165550200",
       "image": "ngay-23/Trend-tam-lang-half-a-kilo.png",
       "show_in_ui": true
+    },
+    {
+      "slug": "reel-a-003",
+      "code": "Reel 8 từ #003",
+      "type": "Reels",
+      "topic": "công sở",
+      "title": "8 từ trong buổi họp",
+      "date": "2026-12-04",
+      "wrong": "We discuss about the agenda.",
+      "right": "We discuss the agenda.",
+      "remember": "agenda là chương trình họp, minutes là biên bản họp, deadline là hạn chót.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/reel-a-003/",
+      "fb": "https://www.facebook.com/reel/2213653183370523",
+      "image": "reels/frames/reel-a-003-f1.png",
+      "show_in_ui": false
     }
   ]
 }

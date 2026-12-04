@@ -13929,6 +13929,64 @@
    "why": "half a kilo là cụm lượng từ chỉ nửa cân, trong cụm này phải có mạo từ a đứng trước kilo. Bỏ chữ a là lỗi bỏ mạo từ rất hay gặp khi dịch từ tiếng Việt sang.",
    "wrong": "I bought half kilo of pork.",
    "wrong_note": "Tôi mua nửa cân thịt lợn."
+  },
+  {
+   "slug": "reel-a-003",
+   "code": "Reel 8 từ #003",
+   "type": "Reels",
+   "topic": "công sở",
+   "date": "2026-12-04",
+   "title": "8 từ trong buổi họp",
+   "problem": "8 từ trong buổi họp, bạn biết mấy từ?",
+   "wrong": "We discuss about the agenda.",
+   "wrong_note": "Chúng ta thảo luận chương trình họp.",
+   "right": "We discuss the agenda.",
+   "right_note": "Chúng ta thảo luận chương trình họp.",
+   "why": "discuss đi thẳng với tân ngữ nên nói discuss the agenda, không thêm about ở giữa.",
+   "core": "agenda, minutes, deadline, discuss, decide, report, schedule, present.",
+   "examples": [
+    {
+     "en": "Agenda",
+     "vi": "chương trình họp"
+    },
+    {
+     "en": "Minutes",
+     "vi": "biên bản họp"
+    },
+    {
+     "en": "Deadline",
+     "vi": "hạn chót"
+    },
+    {
+     "en": "Discuss",
+     "vi": "thảo luận"
+    },
+    {
+     "en": "Decide",
+     "vi": "quyết định"
+    },
+    {
+     "en": "Report",
+     "vi": "báo cáo"
+    },
+    {
+     "en": "Schedule",
+     "vi": "lịch trình"
+    },
+    {
+     "en": "Present",
+     "vi": "trình bày"
+    }
+   ],
+   "remember": "agenda là chương trình họp, minutes là biên bản họp, deadline là hạn chót.",
+   "ipa": [],
+   "dict_links": [],
+   "quiz": null,
+   "practice": [],
+   "reel": null,
+   "show_in_ui": false,
+   "fb": "https://www.facebook.com/reel/2213653183370523",
+   "image_src": "reels/frames/reel-a-003-f1.png"
   }
  ],
  "site": {

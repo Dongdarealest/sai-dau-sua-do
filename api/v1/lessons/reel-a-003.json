@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "reel-a-003",
+    "code": "Reel 8 từ #003",
+    "type": "Reels",
+    "topic": "công sở",
+    "title": "8 từ trong buổi họp",
+    "date": "2026-12-04",
+    "wrong": "We discuss about the agenda.",
+    "wrong_note": "Chúng ta thảo luận chương trình họp.",
+    "right": "We discuss the agenda.",
+    "right_note": "Chúng ta thảo luận chương trình họp.",
+    "why": "discuss đi thẳng với tân ngữ nên nói discuss the agenda, không thêm about ở giữa.",
+    "problem": "8 từ trong buổi họp, bạn biết mấy từ?",
+    "core": "agenda, minutes, deadline, discuss, decide, report, schedule, present.",
+    "compare": [],
+    "mistakes": [],
+    "remember": "agenda là chương trình họp, minutes là biên bản họp, deadline là hạn chót.",
+    "examples": [
+      {
+        "en": "Agenda",
+        "vi": "chương trình họp"
+      },
+      {
+        "en": "Minutes",
+        "vi": "biên bản họp"
+      },
+      {
+        "en": "Deadline",
+        "vi": "hạn chót"
+      },
+      {
+        "en": "Discuss",
+        "vi": "thảo luận"
+      },
+      {
+        "en": "Decide",
+        "vi": "quyết định"
+      },
+      {
+        "en": "Report",
+        "vi": "báo cáo"
+      },
+      {
+        "en": "Schedule",
+        "vi": "lịch trình"
+      },
+      {
+        "en": "Present",
+        "vi": "trình bày"
+      }
+    ],
+    "practice": [],
+    "quiz": null,
+    "reel": null,
+    "tip": null,
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [],
+    "image": "reels/frames/reel-a-003-f1.png",
+    "fb": "https://www.facebook.com/reel/2213653183370523",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/reel-a-003/",
+    "show_in_ui": false
+  }
+}
