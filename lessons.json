@@ -13987,6 +13987,100 @@
    "show_in_ui": false,
    "fb": "https://www.facebook.com/reel/2213653183370523",
    "image_src": "reels/frames/reel-a-003-f1.png"
+  },
+  {
+   "code": "Câu nào đúng? #007",
+   "compare": [
+    {
+     "a": "I am going to call you tonight.",
+     "b": "I will call you tonight.",
+     "note": "Cả hai đều nói tương lai, nhưng mỗi câu chỉ dùng một cách."
+    },
+    {
+     "a": "She is going to travel next week.",
+     "b": "They are going to travel next week.",
+     "note": "Chủ ngữ đổi thì be cũng đổi theo, she đi với is, they đi với are."
+    }
+   ],
+   "core": "be going to cần am, is hoặc are đứng trước.",
+   "date": "2026-12-04",
+   "dict_links": [],
+   "examples": [
+    {
+     "en": "I am going to study English this evening.",
+     "vi": "Tối nay tôi sẽ học tiếng Anh."
+    },
+    {
+     "en": "She is going to visit her friend on Sunday.",
+     "vi": "Chủ nhật cô ấy sẽ thăm bạn của mình."
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122114733855550200",
+   "image_src": "ngay-18/Cau-nao-dung-007-going-to.png",
+   "ipa": [],
+   "mistakes": [
+    {
+     "right": "We are going to meet at school.",
+     "wrong": "We will going to meet at school."
+    },
+    {
+     "right": "He is going to buy a new bag.",
+     "wrong": "He going to buy a new bag."
+    }
+   ],
+   "practice": [
+    {
+     "answer": 0,
+     "explanation": "be going to cần am đứng trước, không dùng thêm will.",
+     "options": [
+      "I am going to call my mother tonight.",
+      "I will going to call my mother tonight."
+     ],
+     "prompt": "Bạn định gọi cho mẹ tối nay, chọn câu đúng:"
+    },
+    {
+     "answer": 0,
+     "explanation": "Sau she dùng is trước going to.",
+     "options": [
+      "is",
+      "will"
+     ],
+     "prompt": "Điền từ đúng: 'She ___ going to travel next week.'"
+    },
+    {
+     "answer": 1,
+     "explanation": "They đi với are trước going to, không dùng thêm will.",
+     "options": [
+      "They will going to play football tomorrow.",
+      "They are going to play football tomorrow."
+     ],
+     "prompt": "Bạn kể kế hoạch chơi bóng ngày mai của nhóm, chọn câu đúng:"
+    }
+   ],
+   "problem": "Nhiều bạn viết I will going to visit my grandma tomorrow vì trộn hai cách nói tương lai vào một câu. Thật ra chỉ chọn một cách, hoặc will, hoặc be going to.",
+   "quiz": {
+    "answer": 1,
+    "explanation": "will và be going to là hai cách nói tương lai khác nhau, không dùng cả hai trong một câu. be going to cần am, is hoặc are đứng trước. Nguồn: British Council LearnEnglish, be going to.",
+    "options": [
+     "I will going to visit my grandma tomorrow.",
+     "I am going to visit my grandma tomorrow."
+    ],
+    "prompt": "Chọn câu đúng:",
+    "question": "Ngày mai đi thăm bà, bạn khoe với bạn mình, câu nào đúng?"
+   },
+   "reel": null,
+   "remember": "be going to cần am, is hoặc are, không dùng chung với will.",
+   "right": "I am going to visit my grandma tomorrow.",
+   "right_note": "be going to cần am, is hoặc are đứng trước.",
+   "show_in_ui": true,
+   "slug": "cau-nao-dung-007",
+   "tip": "Nhớ nhanh: thấy going to thì kiểm tra ngay phía trước đã có am, is hoặc are chưa.",
+   "title": "be going to",
+   "topic": "ngữ pháp",
+   "type": "Quiz",
+   "why": "will và be going to là hai cách nói tương lai khác nhau nên không dùng cả hai trong một câu. Với be going to, bạn cần am, is hoặc are đứng trước going to.",
+   "wrong": "I will going to visit my grandma tomorrow.",
+   "wrong_note": "Dùng cả will và going to trong cùng một câu."
   }
  ],
  "site": {

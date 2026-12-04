@@ -7936,7 +7936,9 @@
           "example_vi": "Tôi thăm bà ngoại."
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "cau-nao-dung-007"
+      ]
     },
     "visited": {
       "senses": [

@@ -3844,5 +3844,33 @@
     "type": "Lỗi",
     "date": "2026-12-04",
     "paths": []
+  },
+  {
+    "slug": "cau-nao-dung-007",
+    "code": "Câu nào đúng? #007",
+    "title": "be going to",
+    "wrong": "I will going to visit my grandma tomorrow.",
+    "right": "I am going to visit my grandma tomorrow.",
+    "remember": "be going to cần am, is hoặc are, không dùng chung với will.",
+    "why": "will và be going to là hai cách nói tương lai khác nhau nên không dùng cả hai trong một câu. Với be going to, bạn cần am, is hoặc are đứng trước going to.",
+    "examples": [
+      "I am going to study English this evening. Tối nay tôi sẽ học tiếng Anh.",
+      "She is going to visit her friend on Sunday. Chủ nhật cô ấy sẽ thăm bạn của mình."
+    ],
+    "quiz": [
+      "Ngày mai đi thăm bà, bạn khoe với bạn mình, câu nào đúng?",
+      "Chọn câu đúng:",
+      "I will going to visit my grandma tomorrow.",
+      "I am going to visit my grandma tomorrow."
+    ],
+    "practice": [
+      "Bạn định gọi cho mẹ tối nay, chọn câu đúng: I am going to call my mother tonight. I will going to call my mother tonight.",
+      "Điền từ đúng: 'She ___ going to travel next week.' is will",
+      "Bạn kể kế hoạch chơi bóng ngày mai của nhóm, chọn câu đúng: They will going to play football tomorrow. They are going to play football tomorrow."
+    ],
+    "topic": "ngữ pháp",
+    "type": "Quiz",
+    "date": "2026-12-04",
+    "paths": []
   }
 ]

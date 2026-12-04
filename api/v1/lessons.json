@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 146,
-    "visible_lessons": 135,
+    "total_lessons": 147,
+    "visible_lessons": 136,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2202,6 +2202,21 @@
       "fb": "https://www.facebook.com/reel/2213653183370523",
       "image": "reels/frames/reel-a-003-f1.png",
       "show_in_ui": false
+    },
+    {
+      "slug": "cau-nao-dung-007",
+      "code": "Câu nào đúng? #007",
+      "type": "Quiz",
+      "topic": "ngữ pháp",
+      "title": "be going to",
+      "date": "2026-12-04",
+      "wrong": "I will going to visit my grandma tomorrow.",
+      "right": "I am going to visit my grandma tomorrow.",
+      "remember": "be going to cần am, is hoặc are, không dùng chung với will.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/cau-nao-dung-007/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122114733855550200",
+      "image": "ngay-18/Cau-nao-dung-007-going-to.png",
+      "show_in_ui": true
     }
   ]
 }
