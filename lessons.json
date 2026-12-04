@@ -14081,6 +14081,102 @@
    "why": "will và be going to là hai cách nói tương lai khác nhau nên không dùng cả hai trong một câu. Với be going to, bạn cần am, is hoặc are đứng trước going to.",
    "wrong": "I will going to visit my grandma tomorrow.",
    "wrong_note": "Dùng cả will và going to trong cùng một câu."
+  },
+  {
+   "code": "Hội thoại #015",
+   "compare": [
+    {
+     "a": "We go to cinema on Sundays.",
+     "b": "We go to the cinema on Sundays.",
+     "note": "Đi xem phim vào Chủ nhật cũng dùng the cinema."
+    },
+    {
+     "a": "She went to cinema yesterday.",
+     "b": "She went to the cinema yesterday.",
+     "note": "Kể chuyện hôm qua vẫn giữ the trước cinema."
+    }
+   ],
+   "core": "go to the cinema: đi xem phim ở rạp.",
+   "date": "2026-12-04",
+   "dict_links": [],
+   "examples": [
+    {
+     "en": "We are going to the cinema on Saturday.",
+     "vi": "Thứ Bảy này chúng tôi đi xem phim ở rạp."
+    },
+    {
+     "en": "She bought two tickets at the cinema.",
+     "vi": "Cô ấy mua hai vé ở rạp chiếu phim."
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122114827059550200",
+   "image_src": "ngay-18/Hoi-thoai-015-to-the-cinema.png",
+   "ipa": [],
+   "mistakes": [
+    {
+     "right": "They are at the cinema now.",
+     "wrong": "They are at cinema now."
+    },
+    {
+     "right": "I met him at the cinema.",
+     "wrong": "I met him at cinema."
+    }
+   ],
+   "practice": [
+    {
+     "answer": 0,
+     "explanation": "Rạp chiếu phim là nơi cụ thể nên dùng the cinema.",
+     "kind": "fill_blank",
+     "options": [
+      "the",
+      "an"
+     ],
+     "prompt": "We are going to ___ cinema on Saturday."
+    },
+    {
+     "answer": 0,
+     "explanation": "Ở rạp chiếu phim thì nói at the cinema.",
+     "kind": "fill_blank",
+     "options": [
+      "the",
+      "to"
+     ],
+     "prompt": "She bought tickets at ___ cinema."
+    },
+    {
+     "answer": 1,
+     "explanation": "Câu đúng có the trước cinema.",
+     "options": [
+      "They are at cinema now.",
+      "They are at the cinema now."
+     ],
+     "prompt": "Chọn câu đúng:"
+    },
+    {
+     "answer": 1,
+     "explanation": "Đi xem phim mỗi thứ Sáu vẫn dùng go to the cinema.",
+     "options": [
+      "He goes to cinema every Friday.",
+      "He goes to the cinema every Friday."
+     ],
+     "prompt": "Chọn câu đúng:"
+    }
+   ],
+   "problem": "Tối nay rủ bạn đi xem phim, bạn nói nhanh câu mời. Câu nói ra thiếu mất the trước cinema, người nghe hiểu ý nhưng câu chưa đúng.",
+   "quiz": null,
+   "remember": "Đi xem phim ở rạp thì nói go to the cinema, nhớ chữ the.",
+   "right": "I want to go to the cinema with you tonight.",
+   "right_note": "Tối nay tôi muốn đi xem phim với bạn.",
+   "slug": "hoi-thoai-015",
+   "tip": "Rủ bạn đi xem phim, đặt vé, hẹn gặp ở rạp đều dùng the cinema.",
+   "title": "to the cinema",
+   "topic": "giao tiếp",
+   "type": "Lỗi",
+   "why": "Rạp chiếu phim là nơi cụ thể mà cả hai cùng hiểu nên dùng the trước cinema. Thiếu chữ the, câu nghe chưa tự nhiên.",
+   "wrong": "I want to go to cinema with you tonight.",
+   "wrong_note": "Tối nay tôi muốn đi xem phim với bạn.",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {

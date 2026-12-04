@@ -3872,5 +3872,32 @@
     "type": "Quiz",
     "date": "2026-12-04",
     "paths": []
+  },
+  {
+    "slug": "hoi-thoai-015",
+    "code": "Hội thoại #015",
+    "title": "to the cinema",
+    "wrong": "I want to go to cinema with you tonight.",
+    "right": "I want to go to the cinema with you tonight.",
+    "remember": "Đi xem phim ở rạp thì nói go to the cinema, nhớ chữ the.",
+    "why": "Rạp chiếu phim là nơi cụ thể mà cả hai cùng hiểu nên dùng the trước cinema. Thiếu chữ the, câu nghe chưa tự nhiên.",
+    "examples": [
+      "We are going to the cinema on Saturday. Thứ Bảy này chúng tôi đi xem phim ở rạp.",
+      "She bought two tickets at the cinema. Cô ấy mua hai vé ở rạp chiếu phim."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "We are going to ___ cinema on Saturday. the an",
+      "She bought tickets at ___ cinema. the to",
+      "Chọn câu đúng: They are at cinema now. They are at the cinema now.",
+      "Chọn câu đúng: He goes to cinema every Friday. He goes to the cinema every Friday."
+    ],
+    "topic": "giao tiếp",
+    "type": "Lỗi",
+    "date": "2026-12-04",
+    "paths": []
   }
 ]

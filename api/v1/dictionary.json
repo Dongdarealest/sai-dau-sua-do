@@ -7551,7 +7551,9 @@
           "example_vi": "Tối nay bạn làm gì?"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "hoi-thoai-015"
+      ]
     },
     "too": {
       "senses": [

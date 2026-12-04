@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 147,
-    "visible_lessons": 136,
+    "total_lessons": 148,
+    "visible_lessons": 137,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2216,6 +2216,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/cau-nao-dung-007/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122114733855550200",
       "image": "ngay-18/Cau-nao-dung-007-going-to.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "hoi-thoai-015",
+      "code": "Hội thoại #015",
+      "type": "Lỗi",
+      "topic": "giao tiếp",
+      "title": "to the cinema",
+      "date": "2026-12-04",
+      "wrong": "I want to go to cinema with you tonight.",
+      "right": "I want to go to the cinema with you tonight.",
+      "remember": "Đi xem phim ở rạp thì nói go to the cinema, nhớ chữ the.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/hoi-thoai-015/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122114827059550200",
+      "image": "ngay-18/Hoi-thoai-015-to-the-cinema.png",
       "show_in_ui": true
     }
   ]
