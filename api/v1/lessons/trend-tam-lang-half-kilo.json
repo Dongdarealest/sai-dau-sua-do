@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "trend-tam-lang-half-kilo",
+    "code": "Bài trend",
+    "type": "Lỗi",
+    "topic": "từ vựng",
+    "title": "half a kilo",
+    "date": "2026-12-04",
+    "wrong": "I bought half kilo of pork.",
+    "wrong_note": "Tôi mua nửa cân thịt lợn.",
+    "right": "I bought half a kilo of pork.",
+    "right_note": "Tôi mua nửa cân thịt lợn.",
+    "why": "half a kilo là cụm lượng từ chỉ nửa cân, trong cụm này phải có mạo từ a đứng trước kilo. Bỏ chữ a là lỗi bỏ mạo từ rất hay gặp khi dịch từ tiếng Việt sang.",
+    "problem": "Cặp chó làng Tám Lạng và Nửa Cân đang được chia sẻ nhiều trên mạng. Bạn đi chợ mua nửa cân thịt, viết câu tiếng Anh thì dễ thiếu mất chữ a trong cụm half a kilo.",
+    "core": "Nói nửa cân thì dùng cụm half a kilo, giữ đủ chữ a ở giữa. Mua nửa cân thịt lợn là half a kilo of pork.",
+    "compare": [
+      {
+        "a": "I need half kilo of rice.",
+        "b": "I need half a kilo of rice.",
+        "note": "Mua gạo cũng dùng half a kilo, không bỏ chữ a."
+      },
+      {
+        "a": "She bought half kilo of chicken.",
+        "b": "She bought half a kilo of chicken.",
+        "note": "Mua thịt gà cũng giữ đủ chữ a trong half a kilo."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "We ate half a kilo of grapes.",
+        "wrong": "We ate half kilo of grapes."
+      },
+      {
+        "right": "He ordered half a kilo of beef.",
+        "wrong": "He ordered half kilo of beef."
+      }
+    ],
+    "remember": "Nửa cân là half a kilo, nhớ giữ chữ a ở giữa.",
+    "examples": [
+      {
+        "en": "My mother bought half a kilo of tomatoes this morning.",
+        "vi": "Sáng nay mẹ tôi mua nửa cân cà chua."
+      },
+      {
+        "en": "Please give me half a kilo of oranges.",
+        "vi": "Cho tôi nửa cân cam nhé."
+      }
+    ],
+    "practice": [
+      {
+        "answer": 0,
+        "explanation": "Cụm đúng là half a kilo, dùng a trước kilo.",
+        "kind": "fill_blank",
+        "options": [
+          "a",
+          "an"
+        ],
+        "prompt": "I bought half ___ kilo of pork."
+      },
+      {
+        "answer": 0,
+        "explanation": "Lượng kèm theo dùng of: half a kilo of rice.",
+        "kind": "fill_blank",
+        "options": [
+          "of",
+          "for"
+        ],
+        "prompt": "She needs half a kilo ___ rice."
+      },
+      {
+        "answer": 1,
+        "explanation": "Câu đúng giữ đủ chữ a trong half a kilo.",
+        "options": [
+          "We bought half kilo of fish.",
+          "We bought half a kilo of fish."
+        ],
+        "prompt": "Chọn câu đúng:"
+      },
+      {
+        "answer": [
+          2,
+          4,
+          6,
+          1,
+          3,
+          5,
+          0
+        ],
+        "explanation": "Xếp đúng thứ tự: I, bought, half, a, kilo, of, pork.",
+        "kind": "word_order",
+        "options": [
+          "pork",
+          "a",
+          "I",
+          "kilo",
+          "bought",
+          "of",
+          "half"
+        ],
+        "prompt": "Sắp xếp thành câu đúng: 'I / bought / half / a / kilo / of / pork'"
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": "Tám lạng là 400 grams, nửa cân là 500 grams. Đi chợ mua bao nhiêu cũng bắt đầu bằng cụm lượng từ cho đúng.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [],
+    "image": "ngay-23/Trend-tam-lang-half-a-kilo.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122114613165550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/trend-tam-lang-half-kilo/",
+    "show_in_ui": true
+  }
+}

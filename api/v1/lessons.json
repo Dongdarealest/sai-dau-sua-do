@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 144,
-    "visible_lessons": 134,
+    "total_lessons": 145,
+    "visible_lessons": 135,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2171,6 +2171,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/meo-013/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122114333961550200",
       "image": "ngay-17/Meo-013-advice-advise.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "trend-tam-lang-half-kilo",
+      "code": "Bài trend",
+      "type": "Lỗi",
+      "topic": "từ vựng",
+      "title": "half a kilo",
+      "date": "2026-12-04",
+      "wrong": "I bought half kilo of pork.",
+      "right": "I bought half a kilo of pork.",
+      "remember": "Nửa cân là half a kilo, nhớ giữ chữ a ở giữa.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/trend-tam-lang-half-kilo/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122114613165550200",
+      "image": "ngay-23/Trend-tam-lang-half-a-kilo.png",
       "show_in_ui": true
     }
   ]

@@ -3817,5 +3817,32 @@
     "type": "Lỗi",
     "date": "2026-12-03",
     "paths": []
+  },
+  {
+    "slug": "trend-tam-lang-half-kilo",
+    "code": "Bài trend",
+    "title": "half a kilo",
+    "wrong": "I bought half kilo of pork.",
+    "right": "I bought half a kilo of pork.",
+    "remember": "Nửa cân là half a kilo, nhớ giữ chữ a ở giữa.",
+    "why": "half a kilo là cụm lượng từ chỉ nửa cân, trong cụm này phải có mạo từ a đứng trước kilo. Bỏ chữ a là lỗi bỏ mạo từ rất hay gặp khi dịch từ tiếng Việt sang.",
+    "examples": [
+      "My mother bought half a kilo of tomatoes this morning. Sáng nay mẹ tôi mua nửa cân cà chua.",
+      "Please give me half a kilo of oranges. Cho tôi nửa cân cam nhé."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "I bought half ___ kilo of pork. a an",
+      "She needs half a kilo ___ rice. of for",
+      "Chọn câu đúng: We bought half kilo of fish. We bought half a kilo of fish.",
+      "Sắp xếp thành câu đúng: 'I / bought / half / a / kilo / of / pork' pork a I kilo bought of half"
+    ],
+    "topic": "từ vựng",
+    "type": "Lỗi",
+    "date": "2026-12-04",
+    "paths": []
   }
 ]
