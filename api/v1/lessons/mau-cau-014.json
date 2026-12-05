@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "mau-cau-014",
+    "code": "Mẫu câu #014",
+    "type": "Mẫu câu",
+    "topic": "giao tiếp",
+    "title": "4 cách trả lời How are you?",
+    "date": "2026-12-05",
+    "wrong": "I'm fine, thank you. And you?",
+    "wrong_note": "Tôi khỏe, cảm ơn. Còn bạn?",
+    "right": "I'm good, thanks.",
+    "right_note": "Mình khỏe, cảm ơn nhé.",
+    "why": "Người bản ngữ ít dùng I'm fine, thank you khi chào nhau hằng ngày, câu đó nghe như trong sách giáo khoa.",
+    "problem": "Đồng nghiệp hỏi How are you buổi sáng mà bạn đáp như đọc sách thì cuộc chào hỏi nghe cứng ngay.",
+    "core": "Chào nhau hằng ngày thì đáp ngắn gọn và tự nhiên, không cần câu đầy đủ kiểu sách giáo khoa.",
+    "compare": [
+      {
+        "a": "Pretty good, thanks.",
+        "b": "I'm fine, thank you. And you?",
+        "note": "Pretty good ngắn và tự nhiên hơn khi chào nhau."
+      },
+      {
+        "a": "Not bad, thanks.",
+        "b": "I am fine, thank you very much.",
+        "note": "Not bad dùng khi mọi thứ bình thường, không tệ."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "Doing well, thanks.",
+        "wrong": "I am fine, thank you."
+      },
+      {
+        "right": "Pretty good, thanks.",
+        "wrong": "I am very fine, thank you."
+      }
+    ],
+    "remember": "How are you thì đáp I'm good, thanks. hoặc Pretty good.",
+    "examples": [
+      {
+        "en": "I'm good, thanks. How about you?",
+        "vi": "Mình khỏe, cảm ơn nhé. Còn bạn thì sao?"
+      },
+      {
+        "en": "Pretty good.",
+        "vi": "Khá tốt."
+      },
+      {
+        "en": "Not bad, thanks.",
+        "vi": "Không tệ, cảm ơn."
+      },
+      {
+        "en": "I'm doing well.",
+        "vi": "Mình đang ổn."
+      }
+    ],
+    "practice": [
+      {
+        "answer": 0,
+        "explanation": "I'm good, thanks là cách đáp tự nhiên khi chào nhau.",
+        "kind": "fill_blank",
+        "options": [
+          "good",
+          "very fine"
+        ],
+        "prompt": "A: How are you? B: I'm ___, thanks."
+      },
+      {
+        "answer": 1,
+        "explanation": "Pretty good ngắn gọn và tự nhiên, câu kia nghe như sách giáo khoa.",
+        "kind": "distinguish",
+        "options": [
+          "I'm fine, thank you. And you?",
+          "Pretty good."
+        ],
+        "prompt": "Chọn câu tự nhiên hơn khi đồng nghiệp chào buổi sáng:"
+      },
+      {
+        "answer": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "explanation": "I'm doing well nghĩa là mình đang ổn.",
+        "kind": "word_order",
+        "options": [
+          "I'm",
+          "doing",
+          "well",
+          "."
+        ],
+        "prompt": "Sắp xếp thành câu đúng: 'I'm / doing / well / .'"
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": "Muốn hỏi lại thì thêm How about you? ở cuối câu.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [
+      {
+        "label": "Cambridge, good",
+        "url": "https://dictionary.cambridge.org/dictionary/english/good"
+      }
+    ],
+    "image": "ngay-24/Mau-cau-014-slide-1.png",
+    "fb": "https://www.facebook.com/61596506009854/posts/122115102543550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/mau-cau-014/",
+    "show_in_ui": true
+  }
+}

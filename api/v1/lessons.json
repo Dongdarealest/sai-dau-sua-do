@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 149,
-    "visible_lessons": 138,
+    "total_lessons": 150,
+    "visible_lessons": 139,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2246,6 +2246,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-018/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122115041847550200",
       "image": "ngay-24/Quiz-018-tong-hop-tuan.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "mau-cau-014",
+      "code": "Mẫu câu #014",
+      "type": "Mẫu câu",
+      "topic": "giao tiếp",
+      "title": "4 cách trả lời How are you?",
+      "date": "2026-12-05",
+      "wrong": "I'm fine, thank you. And you?",
+      "right": "I'm good, thanks.",
+      "remember": "How are you thì đáp I'm good, thanks. hoặc Pretty good.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/mau-cau-014/",
+      "fb": "https://www.facebook.com/61596506009854/posts/122115102543550200",
+      "image": "ngay-24/Mau-cau-014-slide-1.png",
       "show_in_ui": true
     }
   ]

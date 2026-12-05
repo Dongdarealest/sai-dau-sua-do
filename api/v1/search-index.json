@@ -3930,5 +3930,35 @@
     "paths": [
       "tieng-anh-di-lam"
     ]
+  },
+  {
+    "slug": "mau-cau-014",
+    "code": "Mẫu câu #014",
+    "title": "4 cách trả lời How are you?",
+    "wrong": "I'm fine, thank you. And you?",
+    "right": "I'm good, thanks.",
+    "remember": "How are you thì đáp I'm good, thanks. hoặc Pretty good.",
+    "why": "Người bản ngữ ít dùng I'm fine, thank you khi chào nhau hằng ngày, câu đó nghe như trong sách giáo khoa.",
+    "examples": [
+      "I'm good, thanks. How about you? Mình khỏe, cảm ơn nhé. Còn bạn thì sao?",
+      "Pretty good. Khá tốt.",
+      "Not bad, thanks. Không tệ, cảm ơn.",
+      "I'm doing well. Mình đang ổn."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "A: How are you? B: I'm ___, thanks. good very fine",
+      "Chọn câu tự nhiên hơn khi đồng nghiệp chào buổi sáng: I'm fine, thank you. And you? Pretty good.",
+      "Sắp xếp thành câu đúng: 'I'm / doing / well / .' I'm doing well ."
+    ],
+    "topic": "giao tiếp",
+    "type": "Mẫu câu",
+    "date": "2026-12-05",
+    "paths": [
+      "hoc-lai-tu-dau"
+    ]
   }
 ]

@@ -249,7 +249,9 @@
           "meaning": "và"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "mau-cau-014"
+      ]
     },
     "angry": {
       "senses": [
@@ -2372,7 +2374,9 @@
           "meaning": "tốt, khỏe"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "mau-cau-014"
+      ]
     },
     "finish": {
       "senses": [
@@ -7158,7 +7162,8 @@
       "mistakes": [
         "quiz-007",
         "loi-009",
-        "reel-006"
+        "reel-006",
+        "mau-cau-014"
       ]
     },
     "thanks": {
@@ -7168,7 +7173,9 @@
           "meaning": "cảm ơn"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "mau-cau-014"
+      ]
     },
     "that": {
       "senses": [
