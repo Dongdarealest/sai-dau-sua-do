@@ -14382,6 +14382,94 @@
    "wrong_note": "Tôi khỏe, cảm ơn. Còn bạn?",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "code": "TOEIC #526",
+   "compare": [
+    {
+     "a": "ETS 2026",
+     "b": "Collection",
+     "note": "ETS 2026 sát đề thi nhất nên ôn trước, Collection luyện thêm sau khi chữa kỹ ETS."
+    },
+    {
+     "a": "Mục tiêu 700+",
+     "b": "Mục tiêu 800+",
+     "note": "700+ vừa sức trong 3 tuần, 800+ để dành cho chặng ôn tiếp theo."
+    }
+   ],
+   "core": "Ưu tiên ETS 2026, mỗi ngày 1 đề, chữa kỹ từng câu sai rồi mới làm đề mới.",
+   "date": "2026-12-05",
+   "dict_links": [],
+   "examples": [
+    {
+     "en": "I want to raise my TOEIC score to 700.",
+     "vi": "Mình muốn nâng điểm TOEIC lên 700."
+    },
+    {
+     "en": "I review every wrong answer after each test.",
+     "vi": "Mình chữa kỹ từng câu sai sau mỗi đề."
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122115165759550200",
+   "image_src": "ngay-24/TOEIC-526-800-trong-3-tuan.png",
+   "ipa": [],
+   "mistakes": [
+    {
+     "right": "Mục tiêu 700+ trong 3 tuần",
+     "wrong": "Nhảy thẳng lên 800+ trong 3 tuần"
+    },
+    {
+     "right": "Chữa xong đề cũ mới làm đề mới",
+     "wrong": "Làm đề mới khi chưa chữa đề cũ"
+    }
+   ],
+   "practice": [
+    {
+     "answer": 0,
+     "explanation": "Mỗi 100 điểm cuối cần nhiều thời gian hơn nên mốc 700+ vừa sức hơn trong 3 tuần.",
+     "options": [
+      "700+ trước",
+      "800+ ngay",
+      "900+ ngay"
+     ],
+     "prompt": "Đang 600 đến 700, còn 3 tuần nữa thi, mục tiêu nào vừa sức hơn?"
+    },
+    {
+     "answer": 0,
+     "explanation": "Chữa kỹ câu sai giúp bạn không lặp lại lỗi cũ ở đề sau.",
+     "options": [
+      "Chữa kỹ từng câu sai",
+      "Làm ngay đề mới",
+      "Bỏ qua câu sai"
+     ],
+     "prompt": "Làm xong 1 đề ETS 2026, bước tiếp theo nên là gì?"
+    },
+    {
+     "answer": 0,
+     "explanation": "review nghĩa là xem lại cẩn thận, skip là bỏ qua, forget là quên.",
+     "options": [
+      "review",
+      "skip",
+      "forget"
+     ],
+     "prompt": "Từ nào nghĩa là xem lại và chữa kỹ?"
+    }
+   ],
+   "problem": "Bạn đang ở mức 600 đến 700, chỉ còn 3 tuần trước ngày thi và bạn phân vân nên ôn ETS 2023, ETS 2026 hay Collection.",
+   "quiz": null,
+   "reel": null,
+   "remember": "3 tuần thì đặt mốc 700+ trước, ôn ETS 2026 mỗi ngày 1 đề và chữa kỹ câu sai.",
+   "right": "Mục tiêu vừa sức: 700+, ôn ETS 2026, mỗi ngày 1 đề, chữa kỹ.",
+   "right_note": "Đặt mốc 700+ trước rồi ôn tiếp lên 800+ sau.",
+   "show_in_ui": true,
+   "slug": "toeic-526",
+   "tip": "Tối nay làm 1 đề, ghi lại câu sai và chữa hết trước khi ngủ, xong mới chuyển đề mới.",
+   "title": "600 đến 700 lên 800+ trong 3 tuần có khả thi không",
+   "topic": "mục tiêu điểm",
+   "type": "Lỗi",
+   "why": "Mỗi 100 điểm cuối cần nhiều thời gian hơn 100 điểm đầu nên nhảy thẳng lên 800+ trong 3 tuần rất khó. Mốc 700+ vừa sức hơn và vẫn mở đường đi tiếp lên 800+ sau khi thi.",
+   "wrong": "Đang 600 đến 700, 3 tuần nữa thi, lên 800+ được không.",
+   "wrong_note": "Mục tiêu nhảy thẳng lên 800+ trong 3 tuần."
   }
  ],
  "site": {
@@ -14425,7 +14513,8 @@
      "quiz-011",
      "dang-c-002",
      "cham-diem-cau-003",
-     "quiz-018"
+     "quiz-018",
+     "toeic-526"
     ],
     "icon": "💼"
    },

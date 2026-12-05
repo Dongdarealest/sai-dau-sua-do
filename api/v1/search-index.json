@@ -3960,5 +3960,33 @@
     "paths": [
       "hoc-lai-tu-dau"
     ]
+  },
+  {
+    "slug": "toeic-526",
+    "code": "TOEIC #526",
+    "title": "600 đến 700 lên 800+ trong 3 tuần có khả thi không",
+    "wrong": "Đang 600 đến 700, 3 tuần nữa thi, lên 800+ được không.",
+    "right": "Mục tiêu vừa sức: 700+, ôn ETS 2026, mỗi ngày 1 đề, chữa kỹ.",
+    "remember": "3 tuần thì đặt mốc 700+ trước, ôn ETS 2026 mỗi ngày 1 đề và chữa kỹ câu sai.",
+    "why": "Mỗi 100 điểm cuối cần nhiều thời gian hơn 100 điểm đầu nên nhảy thẳng lên 800+ trong 3 tuần rất khó. Mốc 700+ vừa sức hơn và vẫn mở đường đi tiếp lên 800+ sau khi thi.",
+    "examples": [
+      "I want to raise my TOEIC score to 700. Mình muốn nâng điểm TOEIC lên 700.",
+      "I review every wrong answer after each test. Mình chữa kỹ từng câu sai sau mỗi đề."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Đang 600 đến 700, còn 3 tuần nữa thi, mục tiêu nào vừa sức hơn? 700+ trước 800+ ngay 900+ ngay",
+      "Làm xong 1 đề ETS 2026, bước tiếp theo nên là gì? Chữa kỹ từng câu sai Làm ngay đề mới Bỏ qua câu sai",
+      "Từ nào nghĩa là xem lại và chữa kỹ? review skip forget"
+    ],
+    "topic": "mục tiêu điểm",
+    "type": "Lỗi",
+    "date": "2026-12-05",
+    "paths": [
+      "tieng-anh-di-lam"
+    ]
   }
 ]
