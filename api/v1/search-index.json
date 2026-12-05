@@ -3988,5 +3988,31 @@
     "paths": [
       "tieng-anh-di-lam"
     ]
+  },
+  {
+    "slug": "toeic-527",
+    "code": "TOEIC #527",
+    "title": "Aim 600+, thi 29/12, test 510 đến 560, mỗi ngày ôn gì",
+    "wrong": "Aim 600+, test 510 đến 560, thi 29/12",
+    "right": "Ôn đều mỗi ngày: nghe Part 1, 2, làm Part 5, đề ETS 2026.",
+    "remember": "1 tháng lên 600+ thì ôn đều Part 1, 2 và Part 5, chữa kỹ đề ETS 2026.",
+    "why": "Còn 1 tháng, từ mức 510 đến 560 lên 600+ là vừa sức nếu ôn đều mỗi ngày. Tập trung vào Part 1, 2 và Part 5 giúp lấy điểm chắc hơn là ôn lan man cả 7 phần cùng lúc.",
+    "examples": [
+      "I listen to Part 2 questions every evening. Mình nghe câu hỏi Part 2 mỗi tối.",
+      "I do twenty Part 5 questions and review my mistakes. Mình làm 20 câu Part 5 và chữa lỗi của mình."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Còn 1 tháng, test 510 đến 560, aim 600+, cách ôn nào vừa sức hơn? Ôn đều Part 1, 2 và Part 5 mỗi ngày Ôn lan man cả 7 phần cùng lúc Chỉ làm đề mới, không chữa",
+      "Làm xong 1 đề ETS 2026, bước tiếp theo nên là gì? Chữa kỹ từng câu sai Bỏ qua câu sai Đổi sang tài liệu khác ngay",
+      "Từ nào nghĩa là chữa lại và xem lại cẩn thận? review skip forget"
+    ],
+    "topic": "mục tiêu điểm",
+    "type": "Lỗi",
+    "date": "2026-12-05",
+    "paths": []
   }
 ]

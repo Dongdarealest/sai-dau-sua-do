@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "toeic-527",
+    "code": "TOEIC #527",
+    "type": "Lỗi",
+    "topic": "mục tiêu điểm",
+    "title": "Aim 600+, thi 29/12, test 510 đến 560, mỗi ngày ôn gì",
+    "date": "2026-12-05",
+    "wrong": "Aim 600+, test 510 đến 560, thi 29/12",
+    "wrong_note": "Mục tiêu 600+ với điểm test ở nhà 510 đến 560.",
+    "right": "Ôn đều mỗi ngày: nghe Part 1, 2, làm Part 5, đề ETS 2026.",
+    "right_note": "Xoay 3 phần này cho chắc, chữa kỹ từng câu sai.",
+    "why": "Còn 1 tháng, từ mức 510 đến 560 lên 600+ là vừa sức nếu ôn đều mỗi ngày. Tập trung vào Part 1, 2 và Part 5 giúp lấy điểm chắc hơn là ôn lan man cả 7 phần cùng lúc.",
+    "problem": "Bạn aim 600+, thi ngày 29/12, test ở nhà được 510 đến 560 và bạn chưa biết mỗi ngày nên ôn gì.",
+    "core": "Nghe Part 1 và 2, làm Part 5, 2 đến 3 ngày 1 đề ETS 2026 rồi chữa kỹ từng câu sai.",
+    "compare": [
+      {
+        "a": "Xoay Part 1, 2 và Part 5",
+        "b": "Ôn lan man cả 7 phần",
+        "note": "Xoay 3 phần cho chắc giúp bạn sửa được lỗi lặp lại."
+      },
+      {
+        "a": "Chữa kỹ đề ETS 2026",
+        "b": "Làm đề mới liên tục",
+        "note": "Chữa kỹ giúp bạn không lặp lại câu sai ở đề sau."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "Ôn đều mỗi ngày trong 1 tháng",
+        "wrong": "Học dồn vài ngày cuối"
+      },
+      {
+        "right": "Chữa xong câu sai mới làm đề mới",
+        "wrong": "Bỏ qua câu sai rồi làm tiếp"
+      }
+    ],
+    "remember": "1 tháng lên 600+ thì ôn đều Part 1, 2 và Part 5, chữa kỹ đề ETS 2026.",
+    "examples": [
+      {
+        "en": "I listen to Part 2 questions every evening.",
+        "vi": "Mình nghe câu hỏi Part 2 mỗi tối."
+      },
+      {
+        "en": "I do twenty Part 5 questions and review my mistakes.",
+        "vi": "Mình làm 20 câu Part 5 và chữa lỗi của mình."
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Còn 1 tháng, test 510 đến 560, aim 600+, cách ôn nào vừa sức hơn?",
+        "options": [
+          "Ôn đều Part 1, 2 và Part 5 mỗi ngày",
+          "Ôn lan man cả 7 phần cùng lúc",
+          "Chỉ làm đề mới, không chữa"
+        ],
+        "answer": 0,
+        "explanation": "Tập trung 3 phần cho chắc giúp bạn tiến đều trong 1 tháng."
+      },
+      {
+        "prompt": "Làm xong 1 đề ETS 2026, bước tiếp theo nên là gì?",
+        "options": [
+          "Chữa kỹ từng câu sai",
+          "Bỏ qua câu sai",
+          "Đổi sang tài liệu khác ngay"
+        ],
+        "answer": 0,
+        "explanation": "Chữa kỹ câu sai giúp bạn không lặp lại lỗi cũ."
+      },
+      {
+        "prompt": "Từ nào nghĩa là chữa lại và xem lại cẩn thận?",
+        "options": [
+          "review",
+          "skip",
+          "forget"
+        ],
+        "answer": 0,
+        "explanation": "review nghĩa là xem lại cẩn thận, skip là bỏ qua, forget là quên."
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": "Tối nay nghe 10 câu Part 2, làm 20 câu Part 5, chữa hết câu sai trước khi ngủ.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [],
+    "image": "ngay-24/TOEIC-527-600-thi-29-12.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122115253401550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/toeic-527/",
+    "show_in_ui": true
+  }
+}
