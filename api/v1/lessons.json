@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 148,
-    "visible_lessons": 137,
+    "total_lessons": 149,
+    "visible_lessons": 138,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2231,6 +2231,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/hoi-thoai-015/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122114827059550200",
       "image": "ngay-18/Hoi-thoai-015-to-the-cinema.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "quiz-018",
+      "code": "Quiz #018",
+      "type": "Quiz",
+      "topic": "quiz tổng hợp",
+      "title": "3 câu ôn lại tuần này",
+      "date": "2026-12-05",
+      "wrong": "Please inform to me when you are free.",
+      "right": "Please inform me when you are free.",
+      "remember": "inform me, take a day off, advise là động từ.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-018/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122115041847550200",
+      "image": "ngay-24/Quiz-018-tong-hop-tuan.png",
       "show_in_ui": true
     }
   ]

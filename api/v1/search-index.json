@@ -3899,5 +3899,36 @@
     "type": "Lỗi",
     "date": "2026-12-04",
     "paths": []
+  },
+  {
+    "slug": "quiz-018",
+    "code": "Quiz #018",
+    "title": "3 câu ôn lại tuần này",
+    "wrong": "Please inform to me when you are free.",
+    "right": "Please inform me when you are free.",
+    "remember": "inform me, take a day off, advise là động từ.",
+    "why": "inform không đi với to trước người nhận tin, xin nghỉ phép nói take a day off. advice là danh từ không đếm được, advise mới là động từ.",
+    "examples": [
+      "Please inform me when the meeting starts. Vui lòng báo cho tôi khi cuộc họp bắt đầu.",
+      "I need to take a day off on Friday. Tôi cần xin nghỉ một ngày vào thứ Sáu."
+    ],
+    "quiz": [
+      "Please inform ___ when you are free.",
+      "Chọn đáp án đúng để điền vào chỗ trống.",
+      "to me",
+      "me",
+      "for me"
+    ],
+    "practice": [
+      "Please inform ___ when you are free. to me me for me",
+      "I want to ___ tomorrow. ask a leave take a day off take a leave",
+      "Please ___ me. give an advice advise advices"
+    ],
+    "topic": "quiz tổng hợp",
+    "type": "Quiz",
+    "date": "2026-12-05",
+    "paths": [
+      "tieng-anh-di-lam"
+    ]
   }
 ]

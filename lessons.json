@@ -14177,6 +14177,103 @@
    "wrong_note": "Tối nay tôi muốn đi xem phim với bạn.",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "quiz-018",
+   "code": "Quiz #018",
+   "type": "Quiz",
+   "topic": "quiz tổng hợp",
+   "date": "2026-12-05",
+   "title": "3 câu ôn lại tuần này",
+   "wrong": "Please inform to me when you are free.",
+   "wrong_note": "Vui lòng báo cho tôi khi bạn rảnh.",
+   "right": "Please inform me when you are free.",
+   "right_note": "Vui lòng báo cho tôi khi bạn rảnh.",
+   "why": "inform không đi với to trước người nhận tin, xin nghỉ phép nói take a day off. advice là danh từ không đếm được, advise mới là động từ.",
+   "problem": "Cuối tuần ôn lại 3 lỗi hay gặp trong tuần này, từ báo tin, xin nghỉ tới xin lời khuyên.",
+   "core": "inform đi thẳng với người, xin nghỉ nói take a day off, advice là danh từ còn advise là động từ.",
+   "compare": [
+    {
+     "a": "Please inform me when the report is ready.",
+     "b": "Please inform to me when the report is ready.",
+     "note": "inform đi thẳng với người nhận tin, không thêm to."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "Please inform me when you are free.",
+     "wrong": "Please inform to me when you are free."
+    },
+    {
+     "right": "I want to take a day off tomorrow.",
+     "wrong": "I want to ask a leave tomorrow."
+    },
+    {
+     "right": "Please advise me.",
+     "wrong": "Please give me an advice."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Please inform me when the meeting starts.",
+     "vi": "Vui lòng báo cho tôi khi cuộc họp bắt đầu."
+    },
+    {
+     "en": "I need to take a day off on Friday.",
+     "vi": "Tôi cần xin nghỉ một ngày vào thứ Sáu."
+    }
+   ],
+   "ipa": [],
+   "dict_links": [],
+   "quiz": {
+    "question": "Please inform ___ when you are free.",
+    "prompt": "Chọn đáp án đúng để điền vào chỗ trống.",
+    "options": [
+     "to me",
+     "me",
+     "for me"
+    ],
+    "answer": 1,
+    "explanation": "inform đi thẳng với người, không có to."
+   },
+   "practice": [
+    {
+     "prompt": "Please inform ___ when you are free.",
+     "options": [
+      "to me",
+      "me",
+      "for me"
+     ],
+     "answer": 1,
+     "explanation": "inform đi thẳng với người, không có to."
+    },
+    {
+     "prompt": "I want to ___ tomorrow.",
+     "options": [
+      "ask a leave",
+      "take a day off",
+      "take a leave"
+     ],
+     "answer": 1,
+     "explanation": "Xin nghỉ phép nói take a day off, không nói ask a leave."
+    },
+    {
+     "prompt": "Please ___ me.",
+     "options": [
+      "give an advice",
+      "advise",
+      "advices"
+     ],
+     "answer": 1,
+     "explanation": "advice là danh từ không đếm được, advise mới là động từ."
+    }
+   ],
+   "remember": "inform me, take a day off, advise là động từ.",
+   "tip": "Nhớ nhanh: inform ai thì nói thẳng tên người, xin nghỉ thì take a day off.",
+   "fb": "https://www.facebook.com/1374376739101577/posts/122115041847550200",
+   "image_src": "ngay-24/Quiz-018-tong-hop-tuan.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
@@ -14218,7 +14315,8 @@
      "loi-nhanh-008",
      "quiz-011",
      "dang-c-002",
-     "cham-diem-cau-003"
+     "cham-diem-cau-003",
+     "quiz-018"
     ],
     "icon": "💼"
    },
