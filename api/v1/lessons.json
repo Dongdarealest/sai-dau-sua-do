@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 153,
-    "visible_lessons": 142,
+    "total_lessons": 154,
+    "visible_lessons": 143,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2306,6 +2306,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/on-tap-004-some-any/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122115495531550200",
       "image": "ngay-15/Loi-011-some-any.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "toeic-529",
+      "code": "TOEIC #529",
+      "type": "Lỗi",
+      "topic": "mục tiêu điểm",
+      "title": "440 lên 500 trong 2 đến 3 tuần được không",
+      "date": "2026-12-06",
+      "wrong": "440 lên 500 trong 2 đến 3 tuần",
+      "right": "Được, vừa sức: nghe Part 1, 2, làm Part 5, đề ETS 2026.",
+      "remember": "440 lên 500 trong 2 đến 3 tuần thì xoay Part 1, 2 và Part 5, chữa kỹ đề ETS 2026.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/toeic-529/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122115557337550200",
+      "image": "ngay-25/TOEIC-529-440-len-500.png",
       "show_in_ui": true
     }
   ]

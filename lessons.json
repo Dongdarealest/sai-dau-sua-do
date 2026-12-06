@@ -14639,6 +14639,94 @@
    "wrong_note": "",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "code": "TOEIC #529",
+   "compare": [
+    {
+     "a": "Xoay Part 1, 2 và Part 5",
+     "b": "Ôn lan man cả 7 phần",
+     "note": "Xoay 3 phần cho chắc giúp bạn sửa được lỗi lặp lại trong 2 đến 3 tuần."
+    },
+    {
+     "a": "Chữa kỹ đề ETS 2026",
+     "b": "Làm đề mới liên tục",
+     "note": "Chữa kỹ giúp bạn không lặp lại câu sai ở đề sau."
+    }
+   ],
+   "core": "Nghe Part 1 và 2, làm Part 5, ôn từ vựng cũ, 2 đến 3 ngày 1 đề ETS 2026 rồi chữa kỹ từng câu sai.",
+   "date": "2026-12-06",
+   "dict_links": [],
+   "examples": [
+    {
+     "en": "I listen to Part 1 photos every morning.",
+     "vi": "Mình nghe phần mô tả tranh Part 1 mỗi sáng."
+    },
+    {
+     "en": "I review my wrong answers before I sleep.",
+     "vi": "Mình chữa lại các câu sai trước khi ngủ."
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122115557337550200",
+   "image_src": "ngay-25/TOEIC-529-440-len-500.png",
+   "ipa": [],
+   "mistakes": [
+    {
+     "right": "Ôn đều mỗi ngày trong 2 đến 3 tuần",
+     "wrong": "Học dồn vài ngày cuối"
+    },
+    {
+     "right": "Chữa xong câu sai mới làm đề mới",
+     "wrong": "Bỏ qua câu sai rồi làm tiếp"
+    }
+   ],
+   "practice": [
+    {
+     "answer": 0,
+     "explanation": "Phần nghe dễ lấy điểm nhất nên xoay 3 phần này cho chắc.",
+     "options": [
+      "Nghe Part 1, 2 và làm Part 5 mỗi ngày",
+      "Ôn lan man cả 7 phần cùng lúc",
+      "Chỉ làm đề mới, không chữa"
+     ],
+     "prompt": "Đang 440, còn 2 đến 3 tuần nữa thi, cách ôn nào vừa sức hơn?"
+    },
+    {
+     "answer": 0,
+     "explanation": "Chữa kỹ câu sai giúp bạn không lặp lại lỗi cũ.",
+     "options": [
+      "Chữa kỹ từng câu sai",
+      "Bỏ qua câu sai",
+      "Đổi sang tài liệu khác ngay"
+     ],
+     "prompt": "Làm xong 1 đề ETS 2026, bước tiếp theo nên là gì?"
+    },
+    {
+     "answer": 0,
+     "explanation": "review nghĩa là xem lại cẩn thận, skip là bỏ qua, forget là quên.",
+     "options": [
+      "review",
+      "skip",
+      "forget"
+     ],
+     "prompt": "Từ nào nghĩa là chữa lại và xem lại cẩn thận?"
+    }
+   ],
+   "problem": "Bạn đang ở mức 440, chỉ còn 2 đến 3 tuần nữa là thi và bạn phân vân liệu lên 500 có kịp không, mỗi ngày nên ôn gì.",
+   "quiz": null,
+   "remember": "440 lên 500 trong 2 đến 3 tuần thì xoay Part 1, 2 và Part 5, chữa kỹ đề ETS 2026.",
+   "right": "Được, vừa sức: nghe Part 1, 2, làm Part 5, đề ETS 2026.",
+   "right_note": "Phần nghe dễ lấy điểm nhất, chữa kỹ từng câu sai.",
+   "slug": "toeic-529",
+   "tip": "Tối nay nghe 10 câu Part 2, làm 20 câu Part 5, chữa hết câu sai trước khi ngủ.",
+   "title": "440 lên 500 trong 2 đến 3 tuần được không",
+   "topic": "mục tiêu điểm",
+   "type": "Lỗi",
+   "why": "Từ 440 lên 500 là thêm 60 điểm ở chặng đầu, phần nghe Part 1 và 2 dễ lấy điểm nhất nên mục tiêu này vừa sức trong 2 đến 3 tuần. Xoay đều Part 1, 2 và Part 5, chữa kỹ đề ETS 2026 giúp bạn không lặp lại lỗi cũ.",
+   "wrong": "440 lên 500 trong 2 đến 3 tuần",
+   "wrong_note": "Mục tiêu lên 500 trong 2 đến 3 tuần từ mức 440.",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
