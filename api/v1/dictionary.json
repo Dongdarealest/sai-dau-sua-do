@@ -1003,7 +1003,8 @@
       ],
       "mistakes": [
         "do-006",
-        "quiz-nhanh-008"
+        "quiz-nhanh-008",
+        "chuyen-mot-cau-001"
       ]
     },
     "busy": {
@@ -4179,7 +4180,9 @@
           "meaning": "đã mất, đã thua"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "chuyen-mot-cau-001"
+      ]
     },
     "lot": {
       "senses": [
@@ -4586,7 +4589,9 @@
           "example_vi": "Buổi sáng tôi uống cà phê."
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "chuyen-mot-cau-001"
+      ]
     },
     "most": {
       "senses": [
@@ -7347,7 +7352,8 @@
         "dang-c-001",
         "reel-a-001",
         "reel-a-002",
-        "tong-hop-003"
+        "tong-hop-003",
+        "chuyen-mot-cau-001"
       ]
     },
     "those": {

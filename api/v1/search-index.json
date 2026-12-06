@@ -4066,5 +4066,31 @@
     "type": "Lỗi",
     "date": "2026-12-06",
     "paths": []
+  },
+  {
+    "slug": "chuyen-mot-cau-001",
+    "code": "Chuyện một câu #001",
+    "title": "I missed the bus this morning",
+    "wrong": "I lost the bus this morning.",
+    "right": "I missed the bus this morning.",
+    "remember": "Lỡ xe, lỡ tàu, lỡ hẹn thì nói miss. Mất đồ thì nói lose.",
+    "why": "Lỡ một chuyến xe hay một cuộc hẹn thì nói miss. lose là làm mất đồ, như mất chìa khóa hay mất điện thoại.",
+    "examples": [
+      "I missed the bus, so I took a taxi. Tôi lỡ xe buýt nên tôi đi taxi.",
+      "He missed the last train home. Anh ấy lỡ chuyến tàu cuối về nhà."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Sáng nay bạn lỡ xe buýt, bạn nói câu nào? I lost the bus this morning. I missed the bus this morning. I lose the bus this morning.",
+      "Điền từ còn thiếu: She ___ the train to Da Lat. lost missed lose",
+      "Câu nào nói về làm mất đồ? I missed my keys. I lost my keys. I missed the bus."
+    ],
+    "topic": "giao tiếp",
+    "type": "Lỗi",
+    "date": "2026-12-06",
+    "paths": []
   }
 ]

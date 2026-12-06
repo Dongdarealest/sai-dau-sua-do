@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "chuyen-mot-cau-001",
+    "code": "Chuyện một câu #001",
+    "type": "Lỗi",
+    "topic": "giao tiếp",
+    "title": "I missed the bus this morning",
+    "date": "2026-12-06",
+    "wrong": "I lost the bus this morning.",
+    "wrong_note": "Nói vậy nghe như làm mất chiếc xe buýt.",
+    "right": "I missed the bus this morning.",
+    "right_note": "Lỡ chuyến xe thì nói miss.",
+    "why": "Lỡ một chuyến xe hay một cuộc hẹn thì nói miss. lose là làm mất đồ, như mất chìa khóa hay mất điện thoại.",
+    "problem": "Chạy ra trạm thì xe buýt vừa rời đi, bạn muốn kể lại mà nói I lost the bus this morning, người nghe sẽ hiểu là bạn làm mất chiếc xe.",
+    "core": "miss là lỡ, bỏ lỡ. lose là làm mất đồ.",
+    "compare": [
+      {
+        "a": "She missed the train to Da Lat.",
+        "b": "She lost her ticket on the train.",
+        "note": "Lỡ tàu dùng miss, mất vé dùng lose."
+      },
+      {
+        "a": "We missed the last bus home.",
+        "b": "We lost the house key at the station.",
+        "note": "Lỡ chuyến xe cuối dùng miss, mất chìa khóa dùng lose."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "I missed my flight.",
+        "wrong": "I lost my flight."
+      },
+      {
+        "right": "Do not miss the last bus.",
+        "wrong": "Do not lose the last bus."
+      }
+    ],
+    "remember": "Lỡ xe, lỡ tàu, lỡ hẹn thì nói miss. Mất đồ thì nói lose.",
+    "examples": [
+      {
+        "en": "I missed the bus, so I took a taxi.",
+        "vi": "Tôi lỡ xe buýt nên tôi đi taxi."
+      },
+      {
+        "en": "He missed the last train home.",
+        "vi": "Anh ấy lỡ chuyến tàu cuối về nhà."
+      }
+    ],
+    "practice": [
+      {
+        "answer": 1,
+        "explanation": "Lỡ chuyến xe thì nói miss, lose là làm mất đồ.",
+        "options": [
+          "I lost the bus this morning.",
+          "I missed the bus this morning.",
+          "I lose the bus this morning."
+        ],
+        "prompt": "Sáng nay bạn lỡ xe buýt, bạn nói câu nào?"
+      },
+      {
+        "answer": 1,
+        "explanation": "Lỡ tàu dùng miss.",
+        "options": [
+          "lost",
+          "missed",
+          "lose"
+        ],
+        "prompt": "Điền từ còn thiếu: She ___ the train to Da Lat."
+      },
+      {
+        "answer": 1,
+        "explanation": "Mất chìa khóa dùng lose, lỡ xe dùng miss.",
+        "options": [
+          "I missed my keys.",
+          "I lost my keys.",
+          "I missed the bus."
+        ],
+        "prompt": "Câu nào nói về làm mất đồ?"
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": "Thấy xe vừa rời đi thì nghĩ miss, thấy đồ không còn trong tay thì nghĩ lose.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [
+      {
+        "label": "Cambridge, miss",
+        "url": "https://dictionary.cambridge.org/dictionary/english/miss"
+      }
+    ],
+    "image": "ngay-25/Chuyen-mot-cau-001-missed-the-bus.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122115608709550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/chuyen-mot-cau-001/",
+    "show_in_ui": true
+  }
+}

@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 154,
-    "visible_lessons": 143,
+    "total_lessons": 155,
+    "visible_lessons": 144,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2321,6 +2321,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/toeic-529/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122115557337550200",
       "image": "ngay-25/TOEIC-529-440-len-500.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "chuyen-mot-cau-001",
+      "code": "Chuyện một câu #001",
+      "type": "Lỗi",
+      "topic": "giao tiếp",
+      "title": "I missed the bus this morning",
+      "date": "2026-12-06",
+      "wrong": "I lost the bus this morning.",
+      "right": "I missed the bus this morning.",
+      "remember": "Lỡ xe, lỡ tàu, lỡ hẹn thì nói miss. Mất đồ thì nói lose.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/chuyen-mot-cau-001/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122115608709550200",
+      "image": "ngay-25/Chuyen-mot-cau-001-missed-the-bus.png",
       "show_in_ui": true
     }
   ]
