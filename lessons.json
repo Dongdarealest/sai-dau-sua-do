@@ -14558,6 +14558,87 @@
    "image_src": "ngay-24/TOEIC-527-600-thi-29-12.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "code": "Ôn tập #004",
+   "compare": [
+    {
+     "a": "Do you have any questions about the price?",
+     "b": "Would you like some tea?",
+     "note": "Câu hỏi thông thường dùng any, câu mời dùng some."
+    }
+   ],
+   "core": "Câu hỏi bình thường dùng any, some dành cho lời mời hoặc đề nghị.",
+   "date": "2026-12-06",
+   "dict_links": [
+    {
+     "label": "Cambridge, some",
+     "url": "https://dictionary.cambridge.org/dictionary/english/some"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Do you have any questions about the price?",
+     "vi": "Bạn có câu hỏi nào về giá không?"
+    },
+    {
+     "en": "Would you like some tea while you wait?",
+     "vi": "Bạn dùng trà trong lúc chờ nhé?"
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122115495531550200",
+   "image_src": "ngay-15/Loi-011-some-any.png",
+   "ipa": [],
+   "mistakes": [
+    {
+     "right": "Are there any seats left?",
+     "wrong": "Are there some seats left?"
+    }
+   ],
+   "practice": [
+    {
+     "answer": 1,
+     "explanation": "Câu hỏi bình thường dùng any.",
+     "options": [
+      "Do you have some questions?",
+      "Do you have any questions?"
+     ],
+     "prompt": "Chọn câu đúng khi kết thúc buổi họp:"
+    },
+    {
+     "answer": 1,
+     "explanation": "Câu hỏi bình thường dùng any.",
+     "options": [
+      "some",
+      "any"
+     ],
+     "prompt": "Điền từ còn thiếu: Are there ___ seats left?"
+    },
+    {
+     "answer": 1,
+     "explanation": "Câu mời dùng some.",
+     "options": [
+      "Would you like any tea?",
+      "Would you like some tea?"
+     ],
+     "prompt": "Chọn câu đúng khi mời khách:"
+    }
+   ],
+   "problem": "Cuối buổi họp hỏi cả lớp còn thắc mắc không mà nói Do you have some questions, người nghe vẫn hiểu nhưng câu chưa đúng.",
+   "quiz": null,
+   "remember": "Nhớ: câu hỏi bình thường dùng any, some chỉ dùng khi mời hoặc đề nghị.",
+   "right": "Do you have any questions?",
+   "right_note": "",
+   "slug": "on-tap-004-some-any",
+   "tip": "Nghe Would you like thì nghĩ tới some, hỏi thông tin thì nghĩ tới any.",
+   "title": "some và any trong câu hỏi",
+   "topic": "nhắc lại",
+   "type": "Lỗi",
+   "why": "Câu hỏi bình thường dùng any. some chỉ dùng khi mời hoặc đề nghị và chờ câu trả lời có.",
+   "wrong": "Do you have some questions?",
+   "wrong_note": "",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {

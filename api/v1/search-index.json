@@ -4014,5 +4014,31 @@
     "type": "Lỗi",
     "date": "2026-12-05",
     "paths": []
+  },
+  {
+    "slug": "on-tap-004-some-any",
+    "code": "Ôn tập #004",
+    "title": "some và any trong câu hỏi",
+    "wrong": "Do you have some questions?",
+    "right": "Do you have any questions?",
+    "remember": "Nhớ: câu hỏi bình thường dùng any, some chỉ dùng khi mời hoặc đề nghị.",
+    "why": "Câu hỏi bình thường dùng any. some chỉ dùng khi mời hoặc đề nghị và chờ câu trả lời có.",
+    "examples": [
+      "Do you have any questions about the price? Bạn có câu hỏi nào về giá không?",
+      "Would you like some tea while you wait? Bạn dùng trà trong lúc chờ nhé?"
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Chọn câu đúng khi kết thúc buổi họp: Do you have some questions? Do you have any questions?",
+      "Điền từ còn thiếu: Are there ___ seats left? some any",
+      "Chọn câu đúng khi mời khách: Would you like any tea? Would you like some tea?"
+    ],
+    "topic": "nhắc lại",
+    "type": "Lỗi",
+    "date": "2026-12-06",
+    "paths": []
   }
 ]

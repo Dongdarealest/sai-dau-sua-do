@@ -1,12 +1,12 @@
 {
   "api_version": "1.0.0",
   "api_base": "https://dongdarealest.github.io/sai-dau-sua-do/api/v1/",
-  "total_lessons": 152,
-  "visible_lessons": 141,
+  "total_lessons": 153,
+  "visible_lessons": 142,
   "total_words": 852,
   "words_with_example": 112,
   "learning_paths": 3,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "source": {
     "name": "Sai Đâu Sửa Đó",
     "site": "https://dongdarealest.github.io/sai-dau-sua-do",

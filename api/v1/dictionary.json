@@ -294,7 +294,8 @@
         }
       ],
       "mistakes": [
-        "loi-011"
+        "loi-011",
+        "on-tap-004-some-any"
       ]
     },
     "anything": {
@@ -1703,7 +1704,8 @@
         "hoi-thoai-004",
         "mau-cau-010",
         "quiz-011",
-        "loi-011"
+        "loi-011",
+        "on-tap-004-some-any"
       ]
     },
     "doctor": {
@@ -6517,7 +6519,8 @@
       ],
       "mistakes": [
         "loi-011",
-        "meme-010"
+        "meme-010",
+        "on-tap-004-some-any"
       ]
     },
     "somebody": {

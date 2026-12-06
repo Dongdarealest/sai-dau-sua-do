@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 152,
-    "visible_lessons": 141,
+    "total_lessons": 153,
+    "visible_lessons": 142,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2291,6 +2291,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/toeic-527/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122115253401550200",
       "image": "ngay-24/TOEIC-527-600-thi-29-12.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "on-tap-004-some-any",
+      "code": "Ôn tập #004",
+      "type": "Lỗi",
+      "topic": "nhắc lại",
+      "title": "some và any trong câu hỏi",
+      "date": "2026-12-06",
+      "wrong": "Do you have some questions?",
+      "right": "Do you have any questions?",
+      "remember": "Nhớ: câu hỏi bình thường dùng any, some chỉ dùng khi mời hoặc đề nghị.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/on-tap-004-some-any/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122115495531550200",
+      "image": "ngay-15/Loi-011-some-any.png",
       "show_in_ui": true
     }
   ]
