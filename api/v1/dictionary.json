@@ -2103,7 +2103,8 @@
       ],
       "mistakes": [
         "meme-002",
-        "tu-002"
+        "tu-002",
+        "cau-nao-dung-008"
       ]
     },
     "everybody": {
@@ -3358,7 +3359,9 @@
           "example_vi": "Chờ một giờ nhé."
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "cau-nao-dung-008"
+      ]
     },
     "house": {
       "senses": [
@@ -3894,7 +3897,9 @@
           "example_vi": "Ngày nào tôi cũng học tiếng Anh."
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "cau-nao-dung-008"
+      ]
     },
     "learned": {
       "senses": [

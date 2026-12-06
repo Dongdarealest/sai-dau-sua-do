@@ -14820,6 +14820,105 @@
    "wrong_note": "Nói vậy nghe như làm mất chiếc xe buýt.",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "cau-nao-dung-008",
+   "code": "Câu nào đúng? #008",
+   "type": "Quiz",
+   "topic": "từ vựng",
+   "date": "2026-12-06",
+   "title": "everyday và every day",
+   "wrong": "I learn English 1 hour everyday.",
+   "wrong_note": "Viết everyday dính liền khi ý là mỗi ngày.",
+   "right": "I learn English 1 hour every day.",
+   "right_note": "every day viết hai từ khi bổ nghĩa cho động từ.",
+   "why": "everyday là tính từ, thường đứng trước danh từ. every day là cụm hai từ, nghĩa là mỗi ngày, dùng để bổ nghĩa cho động từ.",
+   "problem": "Nhiều bạn viết dính hai từ thành một khi muốn nói mỗi ngày. Chỉ cần nhớ khoảng trắng nhỏ này giúp câu đúng nghĩa.",
+   "core": "everyday là tính từ, every day là mỗi ngày.",
+   "compare": [
+    {
+     "a": "These are my everyday shoes.",
+     "b": "I walk to work every day.",
+     "note": "Câu đầu nói đôi giày dùng hằng ngày, câu sau nói việc đi bộ mỗi ngày."
+    },
+    {
+     "a": "She wears everyday clothes at home.",
+     "b": "She cooks dinner every day.",
+     "note": "everyday đứng trước danh từ clothes, every day bổ nghĩa cho cooks."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "He drinks coffee every morning.",
+     "wrong": "He drinks coffee everyday morning."
+    },
+    {
+     "right": "We study together every week.",
+     "wrong": "We study together everyweek."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I drink water every day.",
+     "vi": "Tôi uống nước mỗi ngày."
+    },
+    {
+     "en": "This is my everyday bag.",
+     "vi": "Đây là chiếc túi tôi dùng hằng ngày."
+    }
+   ],
+   "ipa": [],
+   "dict_links": [
+    {
+     "label": "Cambridge, everyday",
+     "url": "https://dictionary.cambridge.org/dictionary/english/everyday"
+    }
+   ],
+   "quiz": {
+    "question": "Mỗi ngày học tiếng Anh 1 giờ, câu nào đúng?",
+    "prompt": "Chọn câu đúng:",
+    "options": [
+     "I learn English 1 hour everyday.",
+     "I learn English 1 hour every day."
+    ],
+    "answer": 1,
+    "explanation": "everyday là tính từ, như my everyday shoes. every day là cụm hai từ, nghĩa là mỗi ngày, bổ nghĩa cho động từ. Nguồn: Cambridge Dictionary, everyday."
+   },
+   "practice": [
+    {
+     "prompt": "Bạn nói mình chạy bộ mỗi ngày, chọn câu đúng:",
+     "options": [
+      "I run every day.",
+      "I run everyday."
+     ],
+     "answer": 0,
+     "explanation": "Ý là mỗi ngày nên viết every day hai từ."
+    },
+    {
+     "prompt": "Điền từ đúng: 'This is my ___ coat.'",
+     "options": [
+      "everyday",
+      "every day"
+     ],
+     "answer": 0,
+     "explanation": "Trước danh từ coat dùng tính từ everyday."
+    },
+    {
+     "prompt": "Bạn kể mình đọc sách mỗi tối, chọn câu đúng:",
+     "options": [
+      "She reads books everyday.",
+      "She reads books every day."
+     ],
+     "answer": 1,
+     "explanation": "every day bổ nghĩa cho động từ reads."
+    }
+   ],
+   "remember": "everyday là tính từ, every day là mỗi ngày.",
+   "tip": "Nhớ nhanh: có thể thay bằng each day thì viết every day hai từ.",
+   "fb": "https://www.facebook.com/1374376739101577/posts/122115706131550200",
+   "image_src": "ngay-25/Cau-nao-dung-008-everyday.png",
+   "show_in_ui": true,
+   "reel": null
   }
  ],
  "site": {

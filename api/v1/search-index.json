@@ -4092,5 +4092,33 @@
     "type": "Lỗi",
     "date": "2026-12-06",
     "paths": []
+  },
+  {
+    "slug": "cau-nao-dung-008",
+    "code": "Câu nào đúng? #008",
+    "title": "everyday và every day",
+    "wrong": "I learn English 1 hour everyday.",
+    "right": "I learn English 1 hour every day.",
+    "remember": "everyday là tính từ, every day là mỗi ngày.",
+    "why": "everyday là tính từ, thường đứng trước danh từ. every day là cụm hai từ, nghĩa là mỗi ngày, dùng để bổ nghĩa cho động từ.",
+    "examples": [
+      "I drink water every day. Tôi uống nước mỗi ngày.",
+      "This is my everyday bag. Đây là chiếc túi tôi dùng hằng ngày."
+    ],
+    "quiz": [
+      "Mỗi ngày học tiếng Anh 1 giờ, câu nào đúng?",
+      "Chọn câu đúng:",
+      "I learn English 1 hour everyday.",
+      "I learn English 1 hour every day."
+    ],
+    "practice": [
+      "Bạn nói mình chạy bộ mỗi ngày, chọn câu đúng: I run every day. I run everyday.",
+      "Điền từ đúng: 'This is my ___ coat.' everyday every day",
+      "Bạn kể mình đọc sách mỗi tối, chọn câu đúng: She reads books everyday. She reads books every day."
+    ],
+    "topic": "từ vựng",
+    "type": "Quiz",
+    "date": "2026-12-06",
+    "paths": []
   }
 ]

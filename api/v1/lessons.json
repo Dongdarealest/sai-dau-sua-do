@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 155,
-    "visible_lessons": 144,
+    "total_lessons": 156,
+    "visible_lessons": 145,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2336,6 +2336,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/chuyen-mot-cau-001/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122115608709550200",
       "image": "ngay-25/Chuyen-mot-cau-001-missed-the-bus.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "cau-nao-dung-008",
+      "code": "Câu nào đúng? #008",
+      "type": "Quiz",
+      "topic": "từ vựng",
+      "title": "everyday và every day",
+      "date": "2026-12-06",
+      "wrong": "I learn English 1 hour everyday.",
+      "right": "I learn English 1 hour every day.",
+      "remember": "everyday là tính từ, every day là mỗi ngày.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/cau-nao-dung-008/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122115706131550200",
+      "image": "ngay-25/Cau-nao-dung-008-everyday.png",
       "show_in_ui": true
     }
   ]
