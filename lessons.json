@@ -15226,6 +15226,104 @@
    "wrong_note": "Hiểu vậy là ngược ý của câu vần.",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "quiz-019-attach",
+   "code": "Quiz #019",
+   "type": "Quiz",
+   "topic": "công sở",
+   "date": "2026-12-07",
+   "title": "attach đi với giới từ nào",
+   "wrong": "Please attach the report in the email.",
+   "wrong_note": "Vui lòng đính kèm báo cáo trong email.",
+   "right": "Please attach the report to the email.",
+   "right_note": "Vui lòng đính kèm báo cáo vào email.",
+   "why": "attach đi với to theo mẫu attach something to something. File được gắn vào email nên dùng to, không dùng in hay on.",
+   "problem": "Gửi báo cáo cho sếp mà chọn sai giới từ sau attach thì câu sai ngay ở một từ nhỏ.",
+   "core": "Đính kèm cái gì vào cái gì thì dùng to sau attach.",
+   "compare": [
+    {
+     "a": "Attach the file to your reply.",
+     "b": "The file is in your reply.",
+     "note": "attach dùng to khi gắn file vào, in chỉ vị trí đã ở trong."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "Please attach the photo to the message.",
+     "wrong": "Please attach the photo in the message."
+    },
+    {
+     "right": "He attached his CV to the application.",
+     "wrong": "He attached his CV on the application."
+    }
+   ],
+   "examples": [
+    {
+     "en": "She attached the contract to her reply.",
+     "vi": "Cô ấy đã đính kèm hợp đồng vào thư trả lời."
+    },
+    {
+     "en": "Attach the map to the invitation, please.",
+     "vi": "Vui lòng đính kèm bản đồ vào thư mời."
+    }
+   ],
+   "tip": "Thấy attach thì nhớ ngay to ở phía sau, attach to.",
+   "quiz": {
+    "question": "Please attach the report ___ the email.",
+    "prompt": "Chọn đáp án đúng để điền vào chỗ trống.",
+    "options": [
+     "in",
+     "to",
+     "on"
+    ],
+    "answer": 1,
+    "explanation": "attach đi với to, đính kèm cái gì vào cái gì. Nguồn: Cambridge Dictionary, attach."
+   },
+   "practice": [
+    {
+     "prompt": "Please attach the report ___ the email.",
+     "options": [
+      "in",
+      "to",
+      "on"
+     ],
+     "answer": 1,
+     "explanation": "attach đi với to nên đáp án là to."
+    },
+    {
+     "prompt": "She attached the contract ___ her reply.",
+     "options": [
+      "in",
+      "to",
+      "on"
+     ],
+     "answer": 1,
+     "explanation": "Đính kèm hợp đồng vào thư trả lời thì dùng to."
+    },
+    {
+     "prompt": "Attach the map ___ the invitation, please.",
+     "options": [
+      "on",
+      "in",
+      "to"
+     ],
+     "answer": 2,
+     "explanation": "Gắn bản đồ vào thư mời thì dùng to sau attach."
+    }
+   ],
+   "remember": "attach đi với to: attach something to something.",
+   "ipa": [],
+   "dict_links": [
+    {
+     "label": "Cambridge, attach",
+     "url": "https://dictionary.cambridge.org/dictionary/english/attach"
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122116109385550200",
+   "image_src": "ngay-26/Quiz-019-attach.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
