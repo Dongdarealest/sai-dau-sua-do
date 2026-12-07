@@ -15001,6 +15001,113 @@
    "image_src": "ngay-26/Loi-013-attach-slide-1.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "code": "Đoán một từ #001",
+   "compare": [
+    {
+     "a": "The printer is on the desk near the door.",
+     "b": "Please print the report before the meeting.",
+     "note": "Câu đầu nói cái máy, câu sau nói hành động in."
+    },
+    {
+     "a": "She scanned the signed page this morning.",
+     "b": "He printed the signed page this morning.",
+     "note": "scan là quét vào máy tính, print là in ra giấy."
+    }
+   ],
+   "core": "printer là máy in. print là in. scanner là máy quét.",
+   "date": "2026-12-07",
+   "dict_links": [
+    {
+     "label": "Cambridge, printer",
+     "url": "https://dictionary.cambridge.org/us/dictionary/english/printer"
+    }
+   ],
+   "examples": [
+    {
+     "en": "The printer is out of paper.",
+     "vi": "Máy in hết giấy."
+    },
+    {
+     "en": "Please print two copies of the timetable.",
+     "vi": "Vui lòng in hai bản lịch trình."
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122115967485550200",
+   "image_src": "ngay-26/Doan-tu-001-printer.png",
+   "ipa": [
+    {
+     "note": "Giọng Anh đọc là /ˈprɪn.tər/ theo Cambridge.",
+     "source": "Cambridge, Anh Mỹ",
+     "text": "/ˈprɪn.t̬ɚ/"
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "The printer needs more ink today.",
+     "wrong": "The print needs more ink today."
+    },
+    {
+     "right": "Can you scan this page for me?",
+     "wrong": "Can you printer this page for me?"
+    }
+   ],
+   "practice": [
+    {
+     "answer": 0,
+     "explanation": "Cái máy hết mực là printer, print là hành động in.",
+     "options": [
+      "printer",
+      "print",
+      "paper"
+     ],
+     "prompt": "Điền từ đúng: The ___ is out of ink."
+    },
+    {
+     "answer": 1,
+     "explanation": "Nhờ ai in thì dùng động từ print, printer là cái máy.",
+     "options": [
+      "Please printer the report for me.",
+      "Please print the report for me."
+     ],
+     "prompt": "Bạn muốn nhờ đồng nghiệp in báo cáo, chọn câu đúng:"
+    },
+    {
+     "answer": 0,
+     "explanation": "scanner là máy quét, printer là máy in ra giấy.",
+     "options": [
+      "scanner",
+      "printer"
+     ],
+     "prompt": "Máy quét tài liệu vào máy tính gọi là gì?"
+    }
+   ],
+   "problem": "Văn phòng hết giấy, bạn muốn nhờ đồng nghiệp thêm giấy vào máy in mà khựng lại vì chưa nhớ từ tiếng Anh của cái máy này.",
+   "quiz": {
+    "answer": 0,
+    "explanation": "printer là máy in, cái máy in chữ lên giấy. scanner là máy quét, computer là máy tính. Nguồn: Cambridge Dictionary, printer.",
+    "options": [
+     "printer",
+     "scanner",
+     "computer"
+    ],
+    "prompt": "Chọn từ đúng:",
+    "question": "Hình máy in trong văn phòng, từ tiếng Anh nào chỉ cái máy này?"
+   },
+   "reel": null,
+   "remember": "Thấy giấy chạy ra từ máy thì gọi printer.",
+   "right": "Please put more paper in the printer.",
+   "right_note": "Máy chứa giấy và in ra giấy gọi là printer.",
+   "show_in_ui": true,
+   "slug": "doan-tu-001-printer",
+   "tip": "Nhớ đuôi er chỉ cái máy làm việc đó, print thêm er thành printer.",
+   "title": "máy in trong văn phòng",
+   "topic": "công sở",
+   "type": "Quiz",
+   "why": "printer là danh từ chỉ cái máy in. print là động từ chỉ hành động in, còn scanner là máy quét tài liệu vào máy tính.",
+   "wrong": "Please put more paper in the computer.",
+   "wrong_note": "Máy tính không chứa giấy để in ra."
   }
  ],
  "site": {

@@ -4148,5 +4148,34 @@
     "paths": [
       "tieng-anh-di-lam"
     ]
+  },
+  {
+    "slug": "doan-tu-001-printer",
+    "code": "Đoán một từ #001",
+    "title": "máy in trong văn phòng",
+    "wrong": "Please put more paper in the computer.",
+    "right": "Please put more paper in the printer.",
+    "remember": "Thấy giấy chạy ra từ máy thì gọi printer.",
+    "why": "printer là danh từ chỉ cái máy in. print là động từ chỉ hành động in, còn scanner là máy quét tài liệu vào máy tính.",
+    "examples": [
+      "The printer is out of paper. Máy in hết giấy.",
+      "Please print two copies of the timetable. Vui lòng in hai bản lịch trình."
+    ],
+    "quiz": [
+      "Hình máy in trong văn phòng, từ tiếng Anh nào chỉ cái máy này?",
+      "Chọn từ đúng:",
+      "printer",
+      "scanner",
+      "computer"
+    ],
+    "practice": [
+      "Điền từ đúng: The ___ is out of ink. printer print paper",
+      "Bạn muốn nhờ đồng nghiệp in báo cáo, chọn câu đúng: Please printer the report for me. Please print the report for me.",
+      "Máy quét tài liệu vào máy tính gọi là gì? scanner printer"
+    ],
+    "topic": "công sở",
+    "type": "Quiz",
+    "date": "2026-12-07",
+    "paths": []
   }
 ]

@@ -1409,7 +1409,9 @@
           "meaning": "máy tính"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "doan-tu-001-printer"
+      ]
     },
     "cook": {
       "senses": [
@@ -4582,7 +4584,8 @@
         }
       ],
       "mistakes": [
-        "do-005"
+        "do-005",
+        "doan-tu-001-printer"
       ]
     },
     "morning": {
@@ -5214,7 +5217,9 @@
           "meaning": "giấy"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "doan-tu-001-printer"
+      ]
     },
     "parents": {
       "senses": [
@@ -5567,7 +5572,9 @@
           "meaning": "đã đặt"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "doan-tu-001-printer"
+      ]
     },
     "question": {
       "senses": [

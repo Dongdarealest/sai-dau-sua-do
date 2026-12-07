@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 157,
-    "visible_lessons": 146,
+    "total_lessons": 158,
+    "visible_lessons": 147,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2366,6 +2366,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-013-attach-to-email/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122115915903550200",
       "image": "ngay-26/Loi-013-attach-slide-1.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "doan-tu-001-printer",
+      "code": "Đoán một từ #001",
+      "type": "Quiz",
+      "topic": "công sở",
+      "title": "máy in trong văn phòng",
+      "date": "2026-12-07",
+      "wrong": "Please put more paper in the computer.",
+      "right": "Please put more paper in the printer.",
+      "remember": "Thấy giấy chạy ra từ máy thì gọi printer.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/doan-tu-001-printer/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122115967485550200",
+      "image": "ngay-26/Doan-tu-001-printer.png",
       "show_in_ui": true
     }
   ]
