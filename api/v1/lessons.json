@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 158,
-    "visible_lessons": 147,
+    "total_lessons": 159,
+    "visible_lessons": 148,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2381,6 +2381,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/doan-tu-001-printer/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122115967485550200",
       "image": "ngay-26/Doan-tu-001-printer.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "van-dieu-001-haste-makes-waste",
+      "code": "Vần điệu đời thường #001",
+      "type": "Quiz",
+      "topic": "công sở",
+      "title": "Haste makes waste",
+      "date": "2026-12-07",
+      "wrong": "Haste makes waste nghĩa là làm nhanh thì xong sớm.",
+      "right": "Haste makes waste nghĩa là vội vàng thì hỏng việc.",
+      "remember": "Haste makes waste: vội thì dễ hỏng việc.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/van-dieu-001-haste-makes-waste/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122116011549550200",
+      "image": "ngay-26/Van-dieu-001-haste-makes-waste.png",
       "show_in_ui": true
     }
   ]

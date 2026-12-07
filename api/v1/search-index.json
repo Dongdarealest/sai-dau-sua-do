@@ -4177,5 +4177,36 @@
     "type": "Quiz",
     "date": "2026-12-07",
     "paths": []
+  },
+  {
+    "slug": "van-dieu-001-haste-makes-waste",
+    "code": "Vần điệu đời thường #001",
+    "title": "Haste makes waste",
+    "wrong": "Haste makes waste nghĩa là làm nhanh thì xong sớm.",
+    "right": "Haste makes waste nghĩa là vội vàng thì hỏng việc.",
+    "remember": "Haste makes waste: vội thì dễ hỏng việc.",
+    "why": "haste là sự vội vàng. waste trong câu này là lãng phí và hỏng việc, nên cả câu nhắc làm vội thì dễ phải làm lại.",
+    "examples": [
+      "He sent the email in haste and forgot the file. Anh ấy gửi email vội và quên mất file đính kèm.",
+      "Take your time with the report and check it twice. Hãy làm báo cáo thong thả và kiểm tra lại hai lần."
+    ],
+    "quiz": [
+      "Câu vần Haste makes waste nghĩa là gì?",
+      "Chọn nghĩa đúng:",
+      "Vội vàng thì hỏng việc",
+      "Làm nhanh thì xong sớm",
+      "Chậm chạp thì tốn thời gian"
+    ],
+    "practice": [
+      "Từ haste trong câu vần nghĩa là gì? Sự vội vàng Sự chậm rãi Sự cẩn thận",
+      "Điền từ còn thiếu: Haste makes ___. waste time money",
+      "Đồng nghiệp gửi file vội và gửi nhầm bản cũ, bạn nhắc câu nào? Haste makes waste. Time is money. Practice makes perfect."
+    ],
+    "topic": "công sở",
+    "type": "Quiz",
+    "date": "2026-12-07",
+    "paths": [
+      "tieng-anh-di-lam"
+    ]
   }
 ]

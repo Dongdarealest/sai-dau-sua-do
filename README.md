@@ -2,7 +2,7 @@
 
 Học tiếng Anh từ lỗi người Việt hay mắc. Mỗi ngày sửa một lỗi nhỏ.
 
-- **147 bài học** hiển thị trên web • **158 bài** trong API • **852 từ** trong từ điển • **3 lộ trình** • **11 Reel** đính kèm trong bài
+- **148 bài học** hiển thị trên web • **159 bài** trong API • **852 từ** trong từ điển • **3 lộ trình** • **11 Reel** đính kèm trong bài
 - Trang mới: **Từ điển** (/tu-dien/), **Bảng lộ trình** (/bang-lo-trinh/), **Thư viện chủ đề** (/thu-vien-chu-de/), **Luyện nói** (/luyen-noi/), **Luyện nghe** (/luyen-nghe/), **Luyện viết** (/luyen-viet/), **Luyện đọc** (/luyen-doc/), **Cộng đồng** (/cong-dong/). Mỗi bài học có thêm chế độ Học từng cụm.
 - Trang Facebook: https://www.facebook.com/profile.php?id=61596506009854
 - Group: https://www.facebook.com/groups/4387154551501983
@@ -55,7 +55,7 @@ Báo lỗi dữ liệu bằng issue, đề xuất bài mới bằng pull request
 - [Ngữ pháp B1/B2 #002: câu điều kiện loại 2](ngu-phap-b1-b2-002/)
 - [Mẫu câu #014: 4 cách trả lời How are you?](mau-cau-014/)
 
-### Tiếng Anh đi làm (15 bài)
+### Tiếng Anh đi làm (16 bài)
 
 - [Lỗi #001: borrow và lend](loi-001/)
 - [Lỗi #003: say và tell](loi-003/)
@@ -72,6 +72,7 @@ Báo lỗi dữ liệu bằng issue, đề xuất bài mới bằng pull request
 - [Quiz #018: 3 câu ôn lại tuần này](quiz-018/)
 - [TOEIC #526: 600 đến 700 lên 800+ trong 3 tuần có khả thi không](toeic-526/)
 - [Lỗi #013: attach the report to the email](loi-013-attach-to-email/)
+- [Vần điệu đời thường #001: Haste makes waste](van-dieu-001-haste-makes-waste/)
 
 ### Sửa phát âm (7 bài)
 

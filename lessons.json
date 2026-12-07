@@ -15108,6 +15108,124 @@
    "why": "printer là danh từ chỉ cái máy in. print là động từ chỉ hành động in, còn scanner là máy quét tài liệu vào máy tính.",
    "wrong": "Please put more paper in the computer.",
    "wrong_note": "Máy tính không chứa giấy để in ra."
+  },
+  {
+   "code": "Vần điệu đời thường #001",
+   "compare": [
+    {
+     "a": "She checked the numbers twice before sending the report.",
+     "b": "He sent the numbers in haste and sent the wrong file.",
+     "note": "Câu đầu làm chắc nên đúng, câu sau làm vội nên sai file."
+    },
+    {
+     "a": "Please read the email slowly before you reply.",
+     "b": "Please reply in haste before you read the email.",
+     "note": "Đọc kỹ trước khi trả lời thì ít sai hơn trả lời vội."
+    }
+   ],
+   "core": "Chậm mà chắc còn nhanh hơn làm vội rồi sửa lại.",
+   "date": "2026-12-07",
+   "dict_links": [
+    {
+     "label": "Cambridge, haste",
+     "url": "https://dictionary.cambridge.org/dictionary/english/haste"
+    },
+    {
+     "label": "Cambridge, waste",
+     "url": "https://dictionary.cambridge.org/us/pronunciation/english/waste"
+    }
+   ],
+   "examples": [
+    {
+     "en": "He sent the email in haste and forgot the file.",
+     "vi": "Anh ấy gửi email vội và quên mất file đính kèm."
+    },
+    {
+     "en": "Take your time with the report and check it twice.",
+     "vi": "Hãy làm báo cáo thong thả và kiểm tra lại hai lần."
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122116011549550200",
+   "image_src": "ngay-26/Van-dieu-001-haste-makes-waste.png",
+   "ipa": [
+    {
+     "note": "Từ này chỉ sự vội vàng.",
+     "source": "Cambridge, Anh Mỹ, haste",
+     "text": "/heɪst/"
+    },
+    {
+     "note": "waste là lãng phí, hỏng việc.",
+     "source": "Cambridge, Anh Mỹ, waste",
+     "text": "/weɪst/"
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "We should slow down and check the file first.",
+     "wrong": "We should hurry up and skip the check."
+    },
+    {
+     "right": "Haste made him forget the attachment.",
+     "wrong": "Haste helped him remember the attachment."
+    }
+   ],
+   "practice": [
+    {
+     "answer": 0,
+     "explanation": "Đáp án đúng là sự vội vàng.",
+     "options": [
+      "Sự vội vàng",
+      "Sự chậm rãi",
+      "Sự cẩn thận"
+     ],
+     "prompt": "Từ haste trong câu vần nghĩa là gì?"
+    },
+    {
+     "answer": 0,
+     "explanation": "Hai từ haste và waste vần nhau ở âm cuối.",
+     "options": [
+      "waste",
+      "time",
+      "money"
+     ],
+     "prompt": "Điền từ còn thiếu: Haste makes ___."
+    },
+    {
+     "answer": 0,
+     "explanation": "Gửi vội nên sai file, đúng tình huống của câu vần này.",
+     "options": [
+      "Haste makes waste.",
+      "Time is money.",
+      "Practice makes perfect."
+     ],
+     "prompt": "Đồng nghiệp gửi file vội và gửi nhầm bản cũ, bạn nhắc câu nào?"
+    }
+   ],
+   "problem": "Gửi email vội, bạn quên đính kèm file, sếp nhắc một câu vần tiếng Anh mà bạn chưa rõ nghĩa.",
+   "quiz": {
+    "answer": 0,
+    "explanation": "haste là sự vội vàng, waste là lãng phí và hỏng việc. Câu vần khuyên đừng làm vội kẻo phải sửa lại. Nguồn: Cambridge Dictionary, haste.",
+    "options": [
+     "Vội vàng thì hỏng việc",
+     "Làm nhanh thì xong sớm",
+     "Chậm chạp thì tốn thời gian"
+    ],
+    "prompt": "Chọn nghĩa đúng:",
+    "question": "Câu vần Haste makes waste nghĩa là gì?"
+   },
+   "remember": "Haste makes waste: vội thì dễ hỏng việc.",
+   "right": "Haste makes waste nghĩa là vội vàng thì hỏng việc.",
+   "right_note": "Làm vội dễ sai và phải làm lại từ đầu.",
+   "slug": "van-dieu-001-haste-makes-waste",
+   "tip": "Nghe haste thì nhớ vội, nghe waste thì nhớ lãng phí.",
+   "title": "Haste makes waste",
+   "topic": "công sở",
+   "type": "Quiz",
+   "why": "haste là sự vội vàng. waste trong câu này là lãng phí và hỏng việc, nên cả câu nhắc làm vội thì dễ phải làm lại.",
+   "wrong": "Haste makes waste nghĩa là làm nhanh thì xong sớm.",
+   "wrong_note": "Hiểu vậy là ngược ý của câu vần.",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
@@ -15153,7 +15271,8 @@
      "cham-diem-cau-003",
      "quiz-018",
      "toeic-526",
-     "loi-013-attach-to-email"
+     "loi-013-attach-to-email",
+     "van-dieu-001-haste-makes-waste"
     ],
     "icon": "💼"
    },
