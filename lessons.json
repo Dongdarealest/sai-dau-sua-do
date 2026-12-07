@@ -14919,6 +14919,88 @@
    "image_src": "ngay-25/Cau-nao-dung-008-everyday.png",
    "show_in_ui": true,
    "reel": null
+  },
+  {
+   "slug": "loi-013-attach-to-email",
+   "code": "Lỗi #013",
+   "type": "Lỗi",
+   "topic": "công sở",
+   "date": "2026-12-07",
+   "title": "attach the report to the email",
+   "wrong": "Please attach the report in the email.",
+   "wrong_note": "Vui lòng đính kèm báo cáo trong email.",
+   "right": "Please attach the report to the email.",
+   "right_note": "Vui lòng đính kèm báo cáo vào email.",
+   "why": "attach đi với to theo mẫu attach something to something. File được gắn vào email nên dùng to, không dùng in.",
+   "problem": "Gửi báo cáo cho sếp mà viết attach the report in the email thì sai giới từ ngay, vì attach không đi với in.",
+   "core": "attach something to something, đính kèm cái gì vào cái gì.",
+   "compare": [
+    {
+     "a": "Please attach the photo to your message.",
+     "b": "The photo is in your message.",
+     "note": "attach đi với to khi gắn file vào, in chỉ vị trí đã ở trong."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "Please attach the invoice to this email.",
+     "wrong": "Please attach the invoice in this email."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Please attach your CV to this email.",
+     "vi": "Vui lòng đính kèm CV vào email."
+    },
+    {
+     "en": "Please attach the timetable to the invitation.",
+     "vi": "Vui lòng đính kèm lịch trình vào thư mời."
+    }
+   ],
+   "tip": "Thấy attach thì nhớ ngay to ở phía sau, attach to.",
+   "practice": [
+    {
+     "prompt": "Điền giới từ đúng: Please attach the report ___ the email.",
+     "options": [
+      "in",
+      "to",
+      "on"
+     ],
+     "answer": 1,
+     "explanation": "attach đi với to nên đáp án là to."
+    },
+    {
+     "prompt": "Chọn câu đúng.",
+     "options": [
+      "Please attach the invoice in this email.",
+      "Please attach the invoice to this email."
+     ],
+     "answer": 1,
+     "explanation": "Đính kèm hóa đơn vào email thì dùng to."
+    },
+    {
+     "prompt": "Điền từ đúng: Please attach the photo ___ your message.",
+     "options": [
+      "to",
+      "in"
+     ],
+     "answer": 0,
+     "explanation": "attach something to something nên dùng to."
+    }
+   ],
+   "remember": "attach đi với to: attach something to something.",
+   "quiz": null,
+   "ipa": [],
+   "dict_links": [
+    {
+     "label": "Cambridge, attach",
+     "url": "https://dictionary.cambridge.org/dictionary/english/attach"
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122115915903550200",
+   "image_src": "ngay-26/Loi-013-attach-slide-1.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
@@ -14963,7 +15045,8 @@
      "dang-c-002",
      "cham-diem-cau-003",
      "quiz-018",
-     "toeic-526"
+     "toeic-526",
+     "loi-013-attach-to-email"
     ],
     "icon": "💼"
    },

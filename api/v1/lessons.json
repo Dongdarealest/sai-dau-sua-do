@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 156,
-    "visible_lessons": 145,
+    "total_lessons": 157,
+    "visible_lessons": 146,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2351,6 +2351,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/cau-nao-dung-008/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122115706131550200",
       "image": "ngay-25/Cau-nao-dung-008-everyday.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "loi-013-attach-to-email",
+      "code": "Lỗi #013",
+      "type": "Lỗi",
+      "topic": "công sở",
+      "title": "attach the report to the email",
+      "date": "2026-12-07",
+      "wrong": "Please attach the report in the email.",
+      "right": "Please attach the report to the email.",
+      "remember": "attach đi với to: attach something to something.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-013-attach-to-email/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122115915903550200",
+      "image": "ngay-26/Loi-013-attach-slide-1.png",
       "show_in_ui": true
     }
   ]

@@ -4120,5 +4120,33 @@
     "type": "Quiz",
     "date": "2026-12-06",
     "paths": []
+  },
+  {
+    "slug": "loi-013-attach-to-email",
+    "code": "Lỗi #013",
+    "title": "attach the report to the email",
+    "wrong": "Please attach the report in the email.",
+    "right": "Please attach the report to the email.",
+    "remember": "attach đi với to: attach something to something.",
+    "why": "attach đi với to theo mẫu attach something to something. File được gắn vào email nên dùng to, không dùng in.",
+    "examples": [
+      "Please attach your CV to this email. Vui lòng đính kèm CV vào email.",
+      "Please attach the timetable to the invitation. Vui lòng đính kèm lịch trình vào thư mời."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Điền giới từ đúng: Please attach the report ___ the email. in to on",
+      "Chọn câu đúng. Please attach the invoice in this email. Please attach the invoice to this email.",
+      "Điền từ đúng: Please attach the photo ___ your message. to in"
+    ],
+    "topic": "công sở",
+    "type": "Lỗi",
+    "date": "2026-12-07",
+    "paths": [
+      "tieng-anh-di-lam"
+    ]
   }
 ]
