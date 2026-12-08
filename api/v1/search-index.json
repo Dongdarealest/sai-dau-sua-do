@@ -4237,5 +4237,31 @@
     "type": "Quiz",
     "date": "2026-12-07",
     "paths": []
+  },
+  {
+    "slug": "loi-014-excuse-me-sorry",
+    "code": "Lỗi #014",
+    "title": "Excuse me và Sorry",
+    "wrong": "Sorry, where is the station?",
+    "right": "Excuse me, where is the station?",
+    "remember": "Excuse me mở lời, Sorry xin lỗi.",
+    "why": "Excuse me dùng để mở lời làm phiền trước khi hỏi. Sorry dùng để xin lỗi sau khi đã gây phiền.",
+    "examples": [
+      "Excuse me, is this seat free? Làm phiền chút, ghế này còn trống không?",
+      "Excuse me, do you speak English? Làm phiền chút, bạn có nói tiếng Anh không?"
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Điền cụm đúng: ___, where is the station? Sorry Excuse me",
+      "Chọn câu đúng khi hỏi đường người lạ. Sorry, where is the bus stop? Excuse me, where is the bus stop?",
+      "Điền cụm đúng: ___, I am late. Excuse me Sorry"
+    ],
+    "topic": "giao tiếp",
+    "type": "Lỗi",
+    "date": "2026-12-08",
+    "paths": []
   }
 ]

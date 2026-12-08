@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 160,
-    "visible_lessons": 149,
+    "total_lessons": 161,
+    "visible_lessons": 150,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2411,6 +2411,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-019-attach/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122116109385550200",
       "image": "ngay-26/Quiz-019-attach.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "loi-014-excuse-me-sorry",
+      "code": "Lỗi #014",
+      "type": "Lỗi",
+      "topic": "giao tiếp",
+      "title": "Excuse me và Sorry",
+      "date": "2026-12-08",
+      "wrong": "Sorry, where is the station?",
+      "right": "Excuse me, where is the station?",
+      "remember": "Excuse me mở lời, Sorry xin lỗi.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-014-excuse-me-sorry/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122116306161550200",
+      "image": "ngay-26/Loi-014-excuse-me-sorry-slide-1.png",
       "show_in_ui": true
     }
   ]

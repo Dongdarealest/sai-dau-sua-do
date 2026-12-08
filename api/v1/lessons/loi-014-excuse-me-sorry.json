@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "loi-014-excuse-me-sorry",
+    "code": "Lỗi #014",
+    "type": "Lỗi",
+    "topic": "giao tiếp",
+    "title": "Excuse me và Sorry",
+    "date": "2026-12-08",
+    "wrong": "Sorry, where is the station?",
+    "wrong_note": "Xin lỗi, nhà ga ở đâu?",
+    "right": "Excuse me, where is the station?",
+    "right_note": "Làm phiền chút, nhà ga ở đâu?",
+    "why": "Excuse me dùng để mở lời làm phiền trước khi hỏi. Sorry dùng để xin lỗi sau khi đã gây phiền.",
+    "problem": "Hỏi đường người lạ mà mở đầu bằng Sorry thì người nghe tưởng bạn vừa gây phiền cho họ.",
+    "core": "Mở lời hỏi thì Excuse me, xin lỗi thì Sorry.",
+    "compare": [
+      {
+        "a": "Excuse me, can you help me?",
+        "b": "Sorry, I am late.",
+        "note": "Excuse me mở lời nhờ giúp, Sorry xin lỗi vì đến muộn."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "Excuse me, where is the bus stop?",
+        "wrong": "Sorry, where is the bus stop?"
+      }
+    ],
+    "remember": "Excuse me mở lời, Sorry xin lỗi.",
+    "examples": [
+      {
+        "en": "Excuse me, is this seat free?",
+        "vi": "Làm phiền chút, ghế này còn trống không?"
+      },
+      {
+        "en": "Excuse me, do you speak English?",
+        "vi": "Làm phiền chút, bạn có nói tiếng Anh không?"
+      }
+    ],
+    "practice": [
+      {
+        "answer": 1,
+        "explanation": "Hỏi đường người lạ thì mở lời bằng Excuse me.",
+        "options": [
+          "Sorry",
+          "Excuse me"
+        ],
+        "prompt": "Điền cụm đúng: ___, where is the station?"
+      },
+      {
+        "answer": 1,
+        "explanation": "Mở lời hỏi đường dùng Excuse me, không dùng Sorry.",
+        "options": [
+          "Sorry, where is the bus stop?",
+          "Excuse me, where is the bus stop?"
+        ],
+        "prompt": "Chọn câu đúng khi hỏi đường người lạ."
+      },
+      {
+        "answer": 1,
+        "explanation": "Đến muộn là đã gây phiền nên xin lỗi bằng Sorry.",
+        "options": [
+          "Excuse me",
+          "Sorry"
+        ],
+        "prompt": "Điền cụm đúng: ___, I am late."
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": "Chưa gây phiền thì đừng xin lỗi, hãy mở lời bằng Excuse me.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [
+      {
+        "label": "Cambridge, excuse me",
+        "url": "https://dictionary.cambridge.org/dictionary/english/excuse-me"
+      }
+    ],
+    "image": "ngay-26/Loi-014-excuse-me-sorry-slide-1.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122116306161550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-014-excuse-me-sorry/",
+    "show_in_ui": true
+  }
+}

@@ -6613,7 +6613,8 @@
       ],
       "mistakes": [
         "hoi-thoai-006",
-        "hoi-thoai-014"
+        "hoi-thoai-014",
+        "loi-014-excuse-me-sorry"
       ]
     },
     "south": {
@@ -6731,7 +6732,8 @@
         }
       ],
       "mistakes": [
-        "do-010"
+        "do-010",
+        "loi-014-excuse-me-sorry"
       ]
     },
     "stay": {
@@ -8308,7 +8310,8 @@
       ],
       "mistakes": [
         "do-010",
-        "tong-hop-003"
+        "tong-hop-003",
+        "loi-014-excuse-me-sorry"
       ]
     },
     "which": {
