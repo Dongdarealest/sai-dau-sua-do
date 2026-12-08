@@ -4318,5 +4318,34 @@
     "type": "Quiz",
     "date": "2026-12-08",
     "paths": []
+  },
+  {
+    "slug": "quiz-020-what-do-you-do",
+    "code": "Quiz #020",
+    "title": "What do you do và What are you doing",
+    "wrong": "What are you doing? (khi hỏi nghề nghiệp)",
+    "right": "What do you do?",
+    "remember": "What do you do hỏi nghề nghiệp, What are you doing hỏi đang làm gì lúc này.",
+    "why": "What do you do hỏi nghề nghiệp. What are you doing hỏi việc đang làm ngay lúc này.",
+    "examples": [
+      "What do you do? I work at a hotel in Da Lat. Bạn làm nghề gì? Tôi làm việc ở một khách sạn tại Đà Lạt.",
+      "What are you doing now? I am reading a book. Giờ bạn đang làm gì? Tôi đang đọc sách."
+    ],
+    "quiz": [
+      "Hỏi nghề nghiệp người mới quen, câu nào đúng?",
+      "Chọn câu đúng để hỏi nghề nghiệp.",
+      "What are you doing?",
+      "What do you do?",
+      "What do you doing?"
+    ],
+    "practice": [
+      "Hỏi nghề của một người bạn mới, bạn nói câu nào? What are you doing? What do you do? What do you doing?",
+      "Thấy bạn đang nấu ăn, bạn hỏi bạn ấy đang làm gì thì nói câu nào? What do you do? What are you doing? What does you do?",
+      "What ___ she do? She is a nurse. does is are"
+    ],
+    "topic": "giao tiếp",
+    "type": "Quiz",
+    "date": "2026-12-08",
+    "paths": []
   }
 ]

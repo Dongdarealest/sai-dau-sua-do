@@ -15584,6 +15584,104 @@
    "image_src": "ngay-27/Quiz-nhanh-016-have-a-cold.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "code": "Quiz #020",
+   "compare": [
+    {
+     "a": "What do you do? I am a tour guide.",
+     "b": "What are you doing? I am cooking dinner.",
+     "note": "Câu đầu hỏi nghề nghiệp, câu sau hỏi việc đang làm lúc này."
+    }
+   ],
+   "core": "Hỏi nghề thì dùng What do you do, hỏi đang làm gì lúc này thì dùng What are you doing.",
+   "date": "2026-12-08",
+   "dict_links": [
+    {
+     "label": "Cambridge Grammar, Present simple",
+     "url": "https://dictionary.cambridge.org/grammar/british-grammar/present-simple-i-work"
+    }
+   ],
+   "examples": [
+    {
+     "en": "What do you do? I work at a hotel in Da Lat.",
+     "vi": "Bạn làm nghề gì? Tôi làm việc ở một khách sạn tại Đà Lạt."
+    },
+    {
+     "en": "What are you doing now? I am reading a book.",
+     "vi": "Giờ bạn đang làm gì? Tôi đang đọc sách."
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122116480821550200",
+   "image_src": "ngay-27/Quiz-020-what-do-you-do.png",
+   "ipa": [],
+   "mistakes": [
+    {
+     "right": "What does she do? She is a teacher.",
+     "wrong": "What does she doing? She is a teacher."
+    },
+    {
+     "right": "What are they doing now? They are playing football.",
+     "wrong": "What do they doing now? They are playing football."
+    }
+   ],
+   "practice": [
+    {
+     "answer": 1,
+     "explanation": "Hỏi nghề nghiệp thì dùng What do you do.",
+     "options": [
+      "What are you doing?",
+      "What do you do?",
+      "What do you doing?"
+     ],
+     "prompt": "Hỏi nghề của một người bạn mới, bạn nói câu nào?"
+    },
+    {
+     "answer": 1,
+     "explanation": "Hỏi việc đang làm lúc này thì dùng What are you doing.",
+     "options": [
+      "What do you do?",
+      "What are you doing?",
+      "What does you do?"
+     ],
+     "prompt": "Thấy bạn đang nấu ăn, bạn hỏi bạn ấy đang làm gì thì nói câu nào?"
+    },
+    {
+     "answer": 0,
+     "explanation": "Hỏi nghề với chủ ngữ she thì dùng What does she do.",
+     "options": [
+      "does",
+      "is",
+      "are"
+     ],
+     "prompt": "What ___ she do? She is a nurse."
+    }
+   ],
+   "problem": "Mới quen một người bạn, bạn muốn hỏi nghề của họ mà hỏi nhầm sang việc họ đang làm lúc này thì câu chuyện sẽ lệch hẳn.",
+   "quiz": {
+    "answer": 1,
+    "explanation": "What do you do hỏi nghề nghiệp, What are you doing hỏi đang làm gì lúc này. Nguồn: Cambridge Grammar, Present simple và Present continuous.",
+    "options": [
+     "What are you doing?",
+     "What do you do?",
+     "What do you doing?"
+    ],
+    "prompt": "Chọn câu đúng để hỏi nghề nghiệp.",
+    "question": "Hỏi nghề nghiệp người mới quen, câu nào đúng?"
+   },
+   "remember": "What do you do hỏi nghề nghiệp, What are you doing hỏi đang làm gì lúc này.",
+   "right": "What do you do?",
+   "right_note": "Bạn làm nghề gì?",
+   "slug": "quiz-020-what-do-you-do",
+   "tip": "Thấy do you do là hỏi nghề, thấy are you doing là hỏi việc đang làm lúc này.",
+   "title": "What do you do và What are you doing",
+   "topic": "giao tiếp",
+   "type": "Quiz",
+   "why": "What do you do hỏi nghề nghiệp. What are you doing hỏi việc đang làm ngay lúc này.",
+   "wrong": "What are you doing? (khi hỏi nghề nghiệp)",
+   "wrong_note": "Bạn đang làm gì vậy?",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
