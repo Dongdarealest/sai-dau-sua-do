@@ -4289,5 +4289,34 @@
     "type": "Lỗi",
     "date": "2026-12-08",
     "paths": []
+  },
+  {
+    "slug": "quiz-nhanh-016-have-a-cold",
+    "code": "Quiz nhanh #016",
+    "title": "I have a cold hay I am cold",
+    "wrong": "I am a cold, I need to rest.",
+    "right": "I have a cold, I need to rest.",
+    "remember": "have a cold là bị cảm lạnh, I am cold là tôi thấy lạnh.",
+    "why": "have a cold nghĩa bị cảm lạnh. I am cold nghĩa tôi thấy lạnh, nói về cảm giác lạnh của cơ thể, không nói bệnh cảm.",
+    "examples": [
+      "My sister has a cold and needs some rest. Chị tôi bị cảm lạnh và cần nghỉ ngơi một chút.",
+      "It is windy outside, I am cold now. Ngoài trời gió mạnh, giờ tôi thấy lạnh."
+    ],
+    "quiz": [
+      "I ___ a cold, I need to rest.",
+      "Chọn đáp án đúng để điền vào chỗ trống.",
+      "am",
+      "have",
+      "am having"
+    ],
+    "practice": [
+      "She ___ a cold and stays at home. is has is having",
+      "I ___ cold, please close the window. have am has",
+      "He has a cold, so he ___ some rest. needs is am"
+    ],
+    "topic": "giao tiếp",
+    "type": "Quiz",
+    "date": "2026-12-08",
+    "paths": []
   }
 ]

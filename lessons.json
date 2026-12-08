@@ -15486,6 +15486,104 @@
    "image_src": "ngay-25/Hoi-thoai-016-where-come-from.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "quiz-nhanh-016-have-a-cold",
+   "code": "Quiz nhanh #016",
+   "type": "Quiz",
+   "topic": "giao tiếp",
+   "date": "2026-12-08",
+   "title": "I have a cold hay I am cold",
+   "wrong": "I am a cold, I need to rest.",
+   "wrong_note": "Tôi là một cơn cảm lạnh, tôi cần nghỉ ngơi.",
+   "right": "I have a cold, I need to rest.",
+   "right_note": "Tôi bị cảm lạnh, tôi cần nghỉ ngơi.",
+   "why": "have a cold nghĩa bị cảm lạnh. I am cold nghĩa tôi thấy lạnh, nói về cảm giác lạnh của cơ thể, không nói bệnh cảm.",
+   "problem": "Sổ mũi, mệt người, bạn muốn xin nghỉ một ngày mà nói sai thành mình là một cơn cảm lạnh thì người nghe sẽ khựng lại.",
+   "core": "Bị cảm lạnh thì dùng have a cold, thấy lạnh thì dùng I am cold.",
+   "compare": [
+    {
+     "a": "She has a cold and stays at home today.",
+     "b": "She is cold and wants a warm jacket.",
+     "note": "Câu đầu nói bệnh cảm, câu sau nói cảm giác lạnh."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "He has a cold, so he drinks warm tea.",
+     "wrong": "He is a cold, so he drinks warm tea."
+    },
+    {
+     "right": "I am cold, please close the window.",
+     "wrong": "I have cold, please close the window."
+    }
+   ],
+   "examples": [
+    {
+     "en": "My sister has a cold and needs some rest.",
+     "vi": "Chị tôi bị cảm lạnh và cần nghỉ ngơi một chút."
+    },
+    {
+     "en": "It is windy outside, I am cold now.",
+     "vi": "Ngoài trời gió mạnh, giờ tôi thấy lạnh."
+    }
+   ],
+   "tip": "Thấy a cold đi sau have là bệnh cảm, còn cold đứng sau am là thấy lạnh.",
+   "quiz": {
+    "question": "I ___ a cold, I need to rest.",
+    "prompt": "Chọn đáp án đúng để điền vào chỗ trống.",
+    "options": [
+     "am",
+     "have",
+     "am having"
+    ],
+    "answer": 1,
+    "explanation": "have a cold nghĩa bị cảm lạnh. Nguồn: Cambridge Dictionary, have a cold."
+   },
+   "practice": [
+    {
+     "prompt": "She ___ a cold and stays at home.",
+     "options": [
+      "is",
+      "has",
+      "is having"
+     ],
+     "answer": 1,
+     "explanation": "Bị cảm lạnh thì dùng has a cold với chủ ngữ she."
+    },
+    {
+     "prompt": "I ___ cold, please close the window.",
+     "options": [
+      "have",
+      "am",
+      "has"
+     ],
+     "answer": 1,
+     "explanation": "Thấy lạnh thì dùng I am cold."
+    },
+    {
+     "prompt": "He has a cold, so he ___ some rest.",
+     "options": [
+      "needs",
+      "is",
+      "am"
+     ],
+     "answer": 0,
+     "explanation": "Sau he dùng needs khi nói cần nghỉ ngơi."
+    }
+   ],
+   "remember": "have a cold là bị cảm lạnh, I am cold là tôi thấy lạnh.",
+   "ipa": [],
+   "dict_links": [
+    {
+     "label": "Cambridge, have a cold",
+     "url": "https://dictionary.cambridge.org/dictionary/english/have-a-cold"
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122116391991550200",
+   "image_src": "ngay-27/Quiz-nhanh-016-have-a-cold.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {

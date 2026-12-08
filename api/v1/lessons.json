@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 162,
-    "visible_lessons": 151,
+    "total_lessons": 163,
+    "visible_lessons": 152,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2441,6 +2441,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/hoi-thoai-016/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122116351881550200",
       "image": "ngay-25/Hoi-thoai-016-where-come-from.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "quiz-nhanh-016-have-a-cold",
+      "code": "Quiz nhanh #016",
+      "type": "Quiz",
+      "topic": "giao tiếp",
+      "title": "I have a cold hay I am cold",
+      "date": "2026-12-08",
+      "wrong": "I am a cold, I need to rest.",
+      "right": "I have a cold, I need to rest.",
+      "remember": "have a cold là bị cảm lạnh, I am cold là tôi thấy lạnh.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-nhanh-016-have-a-cold/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122116391991550200",
+      "image": "ngay-27/Quiz-nhanh-016-have-a-cold.png",
       "show_in_ui": true
     }
   ]

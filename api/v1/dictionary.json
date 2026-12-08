@@ -1358,7 +1358,9 @@
           "meaning": "lạnh"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "quiz-nhanh-016-have-a-cold"
+      ]
     },
     "colder": {
       "senses": [
@@ -4765,7 +4767,8 @@
         }
       ],
       "mistakes": [
-        "quiz-011"
+        "quiz-011",
+        "quiz-nhanh-016-have-a-cold"
       ]
     },
     "needed": {
@@ -5746,7 +5749,9 @@
           "meaning": "phần còn lại"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "quiz-nhanh-016-have-a-cold"
+      ]
     },
     "rich": {
       "senses": [
