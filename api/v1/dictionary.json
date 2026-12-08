@@ -1379,7 +1379,8 @@
         }
       ],
       "mistakes": [
-        "mau-cau-002"
+        "mau-cau-002",
+        "hoi-thoai-016"
       ]
     },
     "comfortable": {
@@ -2598,7 +2599,8 @@
         }
       ],
       "mistakes": [
-        "mau-cau-002"
+        "mau-cau-002",
+        "hoi-thoai-016"
       ]
     },
     "fruit": {
@@ -8311,7 +8313,8 @@
       "mistakes": [
         "do-010",
         "tong-hop-003",
-        "loi-014-excuse-me-sorry"
+        "loi-014-excuse-me-sorry",
+        "hoi-thoai-016"
       ]
     },
     "which": {

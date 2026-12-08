@@ -4263,5 +4263,31 @@
     "type": "Lỗi",
     "date": "2026-12-08",
     "paths": []
+  },
+  {
+    "slug": "hoi-thoai-016",
+    "code": "Hội thoại #016",
+    "title": "Where do you come from",
+    "wrong": "Where are you come from?",
+    "right": "Where do you come from?",
+    "remember": "Come from hỏi bằng do, không hỏi bằng are.",
+    "why": "Câu hỏi với động từ thường dùng do để hỏi. Are đi với động từ thêm ing hoặc tính từ, không đi với come.",
+    "examples": [
+      "I come from Da Lat. Tôi đến từ Đà Lạt.",
+      "She comes from Hue. Cô ấy đến từ Huế."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Điền từ đúng: Where ___ you come from? are do",
+      "Chọn câu đúng khi hỏi quê bạn mới. Where is he come from? Where does he come from?",
+      "Điền từ đúng: ___ do you come from? What Where"
+    ],
+    "topic": "giao tiếp",
+    "type": "Lỗi",
+    "date": "2026-12-08",
+    "paths": []
   }
 ]

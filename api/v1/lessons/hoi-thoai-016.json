@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "hoi-thoai-016",
+    "code": "Hội thoại #016",
+    "type": "Lỗi",
+    "topic": "giao tiếp",
+    "title": "Where do you come from",
+    "date": "2026-12-08",
+    "wrong": "Where are you come from?",
+    "wrong_note": "Bạn đến từ đâu?",
+    "right": "Where do you come from?",
+    "right_note": "Bạn đến từ đâu?",
+    "why": "Câu hỏi với động từ thường dùng do để hỏi. Are đi với động từ thêm ing hoặc tính từ, không đi với come.",
+    "problem": "Hỏi quê bạn mới mà nói thừa chữ are thì câu nghe sai ngay từ đầu.",
+    "core": "Hỏi quê quán dùng do, không dùng are.",
+    "compare": [
+      {
+        "a": "What do you do?",
+        "b": "What are you doing?",
+        "note": "Động từ thường dùng do, động từ thêm ing dùng are."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "Where does she come from?",
+        "wrong": "Where is she come from?"
+      }
+    ],
+    "remember": "Come from hỏi bằng do, không hỏi bằng are.",
+    "examples": [
+      {
+        "en": "I come from Da Lat.",
+        "vi": "Tôi đến từ Đà Lạt."
+      },
+      {
+        "en": "She comes from Hue.",
+        "vi": "Cô ấy đến từ Huế."
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Điền từ đúng: Where ___ you come from?",
+        "options": [
+          "are",
+          "do"
+        ],
+        "answer": 1,
+        "explanation": "Come là động từ thường nên câu hỏi dùng do."
+      },
+      {
+        "prompt": "Chọn câu đúng khi hỏi quê bạn mới.",
+        "options": [
+          "Where is he come from?",
+          "Where does he come from?"
+        ],
+        "answer": 1,
+        "explanation": "Chủ ngữ he dùng does, không dùng is."
+      },
+      {
+        "prompt": "Điền từ đúng: ___ do you come from?",
+        "options": [
+          "What",
+          "Where"
+        ],
+        "answer": 1,
+        "explanation": "Hỏi quê quán là hỏi nơi chốn nên dùng Where."
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": "Nghe thấy come from thì nhớ ngay tới do ở phía trước.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [
+      {
+        "label": "Cambridge, come",
+        "url": "https://dictionary.cambridge.org/dictionary/english/come"
+      }
+    ],
+    "image": "ngay-25/Hoi-thoai-016-where-come-from.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122116351881550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/hoi-thoai-016/",
+    "show_in_ui": true
+  }
+}

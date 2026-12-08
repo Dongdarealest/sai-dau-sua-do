@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 161,
-    "visible_lessons": 150,
+    "total_lessons": 162,
+    "visible_lessons": 151,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2426,6 +2426,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-014-excuse-me-sorry/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122116306161550200",
       "image": "ngay-26/Loi-014-excuse-me-sorry-slide-1.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "hoi-thoai-016",
+      "code": "Hội thoại #016",
+      "type": "Lỗi",
+      "topic": "giao tiếp",
+      "title": "Where do you come from",
+      "date": "2026-12-08",
+      "wrong": "Where are you come from?",
+      "right": "Where do you come from?",
+      "remember": "Come from hỏi bằng do, không hỏi bằng are.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/hoi-thoai-016/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122116351881550200",
+      "image": "ngay-25/Hoi-thoai-016-where-come-from.png",
       "show_in_ui": true
     }
   ]
