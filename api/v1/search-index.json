@@ -4431,5 +4431,36 @@
     "type": "Mẫu câu",
     "date": "2026-12-09",
     "paths": []
+  },
+  {
+    "slug": "quiz-021-says",
+    "code": "Quiz #021",
+    "title": "says đọc thế nào",
+    "wrong": "says đọc là /seɪz/",
+    "right": "says đọc là /sez/",
+    "remember": "say /seɪ/, says /sez/, said /sed/.",
+    "why": "Dạng ngôi thứ ba số ít của say đổi hẳn cách đọc. Say đọc /seɪ/, says đọc /sez/, said đọc /sed/.",
+    "examples": [
+      "The teacher says class starts at eight. Giáo viên nói lớp học bắt đầu lúc tám giờ.",
+      "Our guide says the bus leaves at seven. Hướng dẫn viên nói xe buýt khởi hành lúc bảy giờ."
+    ],
+    "quiz": [
+      "He says he is busy. Từ says đọc thế nào?",
+      "Chọn cách đọc đúng của từ says.",
+      "/seɪz/",
+      "/sez/",
+      "/saɪz/"
+    ],
+    "practice": [
+      "He says he is busy. Từ says đọc thế nào? /seɪz/ /sez/ /saɪz/",
+      "Chọn cách đọc đúng của từ said. /sed/ /seɪd/ /saɪd/",
+      "Điền từ đúng: She ___ she is busy today. say says"
+    ],
+    "topic": "phát âm",
+    "type": "Quiz",
+    "date": "2026-12-09",
+    "paths": [
+      "sua-phat-am"
+    ]
   }
 ]

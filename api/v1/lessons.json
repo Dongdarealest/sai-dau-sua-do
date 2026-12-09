@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 167,
-    "visible_lessons": 156,
+    "total_lessons": 168,
+    "visible_lessons": 157,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2516,6 +2516,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/chuyen-mot-cau-002-we-need-to-talk/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122116901817550200",
       "image": "ngay-28/Chuyen-mot-cau-002-we-need-to-talk.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "quiz-021-says",
+      "code": "Quiz #021",
+      "type": "Quiz",
+      "topic": "phát âm",
+      "title": "says đọc thế nào",
+      "date": "2026-12-09",
+      "wrong": "says đọc là /seɪz/",
+      "right": "says đọc là /sez/",
+      "remember": "say /seɪ/, says /sez/, said /sed/.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-021-says/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122117009427550200",
+      "image": "ngay-28/Quiz-021-says.png",
       "show_in_ui": true
     }
   ]
