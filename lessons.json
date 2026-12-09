@@ -15682,6 +15682,115 @@
    "wrong_note": "Bạn đang làm gì vậy?",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "loi-015-says-sez",
+   "code": "Lỗi #015",
+   "type": "Lỗi",
+   "topic": "phát âm",
+   "date": "2026-12-09",
+   "title": "says đọc là /sez/",
+   "wrong": "says đọc là sây zờ",
+   "wrong_note": "Đọc says thành sây zờ là sai một âm.",
+   "right": "says đọc là /sez/",
+   "right_note": "Đọc gần như sêz, một âm tiết.",
+   "why": "Dạng ngôi thứ ba số ít của say đổi hẳn cách đọc. Say đọc /seɪ/, says đọc /sez/, said đọc /sed/.",
+   "problem": "Đọc to một câu có từ says, bạn đọc thành sây zờ thì người nghe nhận ra ngay chỗ sai.",
+   "core": "says đọc là /sez/, gần như sêz và chỉ có một âm tiết.",
+   "compare": [
+    {
+     "a": "They say they are busy today.",
+     "b": "She says the shop opens at eight.",
+     "note": "Chủ ngữ số nhiều dùng say, chủ ngữ she dùng says đọc là /sez/."
+    },
+    {
+     "a": "Please say it again slowly.",
+     "b": "He said it again slowly.",
+     "note": "say đọc /seɪ/, còn said đọc /sed/."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "My friend says the train is late.",
+     "wrong": "My friend say the train is late."
+    },
+    {
+     "right": "The teacher said the lesson was easy.",
+     "wrong": "The teacher saysed the lesson was easy."
+    }
+   ],
+   "examples": [
+    {
+     "en": "My mother says dinner is ready now.",
+     "vi": "Mẹ tôi nói bữa tối đã sẵn sàng rồi."
+    },
+    {
+     "en": "The guide says we leave at seven.",
+     "vi": "Hướng dẫn viên nói chúng ta khởi hành lúc bảy giờ."
+    }
+   ],
+   "remember": "say /seɪ/, says /sez/, said /sed/.",
+   "tip": "Nhìn thấy says thì đọc ngay thành sêz, đừng đọc theo chữ say.",
+   "articulation": "Đọc một âm tiết ngắn: bắt đầu bằng âm s, chuyển sang âm e ngắn, kết thúc bằng âm z rung nhẹ ở cuối.",
+   "practice": [
+    {
+     "prompt": "Từ says đọc thế nào?",
+     "options": [
+      "/seɪz/",
+      "/sez/",
+      "/saɪz/"
+     ],
+     "answer": 1,
+     "explanation": "says đọc là /sez/ theo Oxford, ở cả giọng Anh Anh và Anh Mỹ."
+    },
+    {
+     "prompt": "Chọn cách đọc đúng của từ said.",
+     "options": [
+      "/sed/",
+      "/seɪd/",
+      "/saɪd/"
+     ],
+     "answer": 0,
+     "explanation": "said đọc là /sed/, khác hẳn say đọc /seɪ/."
+    },
+    {
+     "prompt": "Điền từ đúng: She ___ she is busy today.",
+     "options": [
+      "say",
+      "says"
+     ],
+     "answer": 1,
+     "explanation": "Chủ ngữ she dùng says, và says đọc là /sez/."
+    }
+   ],
+   "ipa": [
+    {
+     "text": "/sez/",
+     "source": "Oxford, Anh Anh và Anh Mỹ",
+     "note": "says, dạng ngôi thứ ba số ít của say"
+    },
+    {
+     "text": "/seɪ/",
+     "source": "Oxford, Anh Anh và Anh Mỹ",
+     "note": "say"
+    },
+    {
+     "text": "/sed/",
+     "source": "Oxford, Anh Anh và Anh Mỹ",
+     "note": "said"
+    }
+   ],
+   "dict_links": [
+    {
+     "label": "Oxford, say",
+     "url": "https://www.oxfordlearnersdictionaries.com/definition/english/say_1"
+    }
+   ],
+   "quiz": null,
+   "fb": "https://www.facebook.com/1374376739101577/posts/122116806891550200",
+   "image_src": "ngay-26/Loi-015-says-slide-1.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
@@ -15743,7 +15852,8 @@
      "quiz-002",
      "quiz-nhanh-001",
      "quiz-nhanh-005",
-     "quiz-nhanh-006"
+     "quiz-nhanh-006",
+     "loi-015-says-sez"
     ],
     "icon": "🗣️"
    }

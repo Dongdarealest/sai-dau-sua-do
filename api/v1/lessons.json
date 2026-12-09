@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 164,
-    "visible_lessons": 153,
+    "total_lessons": 165,
+    "visible_lessons": 154,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2471,6 +2471,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-020-what-do-you-do/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122116480821550200",
       "image": "ngay-27/Quiz-020-what-do-you-do.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "loi-015-says-sez",
+      "code": "Lỗi #015",
+      "type": "Lỗi",
+      "topic": "phát âm",
+      "title": "says đọc là /sez/",
+      "date": "2026-12-09",
+      "wrong": "says đọc là sây zờ",
+      "right": "says đọc là /sez/",
+      "remember": "say /seɪ/, says /sez/, said /sed/.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-015-says-sez/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122116806891550200",
+      "image": "ngay-26/Loi-015-says-slide-1.png",
       "show_in_ui": true
     }
   ]
