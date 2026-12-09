@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 166,
-    "visible_lessons": 155,
+    "total_lessons": 167,
+    "visible_lessons": 156,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2501,6 +2501,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/mau-cau-016-tomb-comb/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122116857039550200",
       "image": "ngay-28/Mau-cau-016-tomb-comb.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "chuyen-mot-cau-002-we-need-to-talk",
+      "code": "Chuyện một câu #002",
+      "type": "Mẫu câu",
+      "topic": "giao tiếp",
+      "title": "Tin nhắn lúc 23 giờ: We need to talk",
+      "date": "2026-12-09",
+      "wrong": "We need to talk (tin nhắn lúc 23 giờ)",
+      "right": "We need to talk: chúng ta cần nói chuyện.",
+      "remember": "Thấy câu này thì hỏi thêm chuyện gì và khi nào nói, đừng tự đoán cả đêm.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/chuyen-mot-cau-002-we-need-to-talk/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122116901817550200",
+      "image": "ngay-28/Chuyen-mot-cau-002-we-need-to-talk.png",
       "show_in_ui": true
     }
   ]

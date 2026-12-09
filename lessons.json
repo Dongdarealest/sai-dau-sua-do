@@ -15908,6 +15908,103 @@
    "image_src": "ngay-28/Mau-cau-016-tomb-comb.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "chuyen-mot-cau-002-we-need-to-talk",
+   "code": "Chuyện một câu #002",
+   "type": "Mẫu câu",
+   "topic": "giao tiếp",
+   "date": "2026-12-09",
+   "title": "Tin nhắn lúc 23 giờ: We need to talk",
+   "wrong": "We need to talk (tin nhắn lúc 23 giờ)",
+   "wrong_note": "Nhận tin này lúc đêm muộn thì dễ lo cả đêm.",
+   "right": "We need to talk: chúng ta cần nói chuyện.",
+   "right_note": "Câu này chỉ nói là chúng ta cần nói chuyện, chưa nói chuyện gì.",
+   "why": "Câu này thường báo trước một cuộc nói chuyện nghiêm túc nên người nhận hay lo lắng. Nội dung thật chỉ rõ khi hai người bắt đầu nói.",
+   "problem": "Bạn nhận một tin nhắn ngắn lúc 23 giờ và cả đêm nghĩ người ta định nói gì, sáng hôm sau hóa ra chỉ là chuyện đổi ca làm.",
+   "core": "We need to talk nghĩa là chúng ta cần nói chuyện.",
+   "remember": "Thấy câu này thì hỏi thêm chuyện gì và khi nào nói, đừng tự đoán cả đêm.",
+   "tip": "Muốn đỡ làm người khác lo thì nói kèm chủ đề ngay sau câu này.",
+   "compare": [
+    {
+     "a": "We need to talk about the schedule.",
+     "b": "We need to talk about your shift tomorrow.",
+     "note": "Nói kèm chủ đề thì người nghe đỡ lo hơn."
+    },
+    {
+     "a": "Can we talk tomorrow morning?",
+     "b": "We need to talk now.",
+     "note": "Câu hỏi hẹn giờ nhẹ hơn, câu còn lại nghe gấp hơn."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "We need to talk.",
+     "wrong": "We need talk."
+    },
+    {
+     "right": "We need to talk about money.",
+     "wrong": "We need to talks about money."
+    }
+   ],
+   "examples": [
+    {
+     "en": "We need to talk about the schedule.",
+     "vi": "Chúng ta cần nói chuyện về lịch làm việc."
+    },
+    {
+     "en": "She sent a message at night.",
+     "vi": "Cô ấy gửi một tin nhắn vào ban đêm."
+    },
+    {
+     "en": "It was only about a shift change.",
+     "vi": "Chuyện đó chỉ là đổi ca làm thôi."
+    }
+   ],
+   "practice": [
+    {
+     "prompt": "Tin nhắn We need to talk nghĩa là gì?",
+     "options": [
+      "Chúng ta cần nói chuyện.",
+      "Chúng ta cần đi ngủ.",
+      "Chúng ta cần ăn tối."
+     ],
+     "answer": 0,
+     "explanation": "Câu này nghĩa là chúng ta cần nói chuyện."
+    },
+    {
+     "prompt": "Điền từ còn thiếu: We need ___ talk about the schedule.",
+     "options": [
+      "to",
+      "for",
+      "at"
+     ],
+     "answer": 0,
+     "explanation": "Sau need dùng to rồi tới động từ."
+    },
+    {
+     "prompt": "Câu nào nói kèm chủ đề để người nghe đỡ lo?",
+     "options": [
+      "We need to talk.",
+      "We need to talk about the schedule.",
+      "Talk we need."
+     ],
+     "answer": 1,
+     "explanation": "Nói kèm chủ đề thì người nghe biết chuyện gì sắp nói."
+    }
+   ],
+   "quiz": null,
+   "ipa": [],
+   "dict_links": [
+    {
+     "label": "Cambridge, talk",
+     "url": "https://dictionary.cambridge.org/dictionary/english/talk"
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122116901817550200",
+   "image_src": "ngay-28/Chuyen-mot-cau-002-we-need-to-talk.png",
+   "show_in_ui": true,
+   "reel": null
   }
  ],
  "site": {

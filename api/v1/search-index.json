@@ -4404,5 +4404,32 @@
     "paths": [
       "sua-phat-am"
     ]
+  },
+  {
+    "slug": "chuyen-mot-cau-002-we-need-to-talk",
+    "code": "Chuyện một câu #002",
+    "title": "Tin nhắn lúc 23 giờ: We need to talk",
+    "wrong": "We need to talk (tin nhắn lúc 23 giờ)",
+    "right": "We need to talk: chúng ta cần nói chuyện.",
+    "remember": "Thấy câu này thì hỏi thêm chuyện gì và khi nào nói, đừng tự đoán cả đêm.",
+    "why": "Câu này thường báo trước một cuộc nói chuyện nghiêm túc nên người nhận hay lo lắng. Nội dung thật chỉ rõ khi hai người bắt đầu nói.",
+    "examples": [
+      "We need to talk about the schedule. Chúng ta cần nói chuyện về lịch làm việc.",
+      "She sent a message at night. Cô ấy gửi một tin nhắn vào ban đêm.",
+      "It was only about a shift change. Chuyện đó chỉ là đổi ca làm thôi."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Tin nhắn We need to talk nghĩa là gì? Chúng ta cần nói chuyện. Chúng ta cần đi ngủ. Chúng ta cần ăn tối.",
+      "Điền từ còn thiếu: We need ___ talk about the schedule. to for at",
+      "Câu nào nói kèm chủ đề để người nghe đỡ lo? We need to talk. We need to talk about the schedule. Talk we need."
+    ],
+    "topic": "giao tiếp",
+    "type": "Mẫu câu",
+    "date": "2026-12-09",
+    "paths": []
   }
 ]
