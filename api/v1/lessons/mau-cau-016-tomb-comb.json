@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "mau-cau-016-tomb-comb",
+    "code": "Mẫu câu #016",
+    "type": "Mẫu câu",
+    "topic": "phát âm",
+    "title": "Chữ b câm sau chữ m: comb và tomb",
+    "date": "2026-12-09",
+    "wrong": "comb đọc là côm bờ",
+    "wrong_note": "Đọc thêm chữ b ở cuối là sai.",
+    "right": "comb đọc là /koʊm/",
+    "right_note": "Đọc gần như côum, chữ b câm hẳn.",
+    "why": "Chữ b ở cuối từ, ngay sau chữ m, thì không đọc thành tiếng. Vì vậy comb và tomb đều kết thúc bằng âm m.",
+    "problem": "Cầm chiếc lược lên mà đọc comb thành côm bờ, người nghe sẽ thấy ngay chữ b bị đọc thừa.",
+    "core": "Thấy mb ở cuối từ thì chỉ đọc âm m, chữ b câm.",
+    "compare": [
+      {
+        "a": "She combs her hair every morning.",
+        "b": "He climbs the hill every Sunday.",
+        "note": "Cả combs và climbs đều có chữ b câm sau chữ m."
+      },
+      {
+        "a": "The old tomb is near the river.",
+        "b": "My comb is in the bag.",
+        "note": "tomb đọc là /tuːm/, comb đọc là /koʊm/ giọng Anh Mỹ."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "comb /koʊm/",
+        "wrong": "comb đọc côm bờ"
+      },
+      {
+        "right": "tomb /tuːm/",
+        "wrong": "tomb đọc tum bờ"
+      }
+    ],
+    "remember": "mb ở cuối từ: đọc âm m, chữ b câm. comb /koʊm/, tomb /tuːm/.",
+    "examples": [
+      {
+        "en": "The comb is on the table.",
+        "vi": "Chiếc lược ở trên bàn."
+      },
+      {
+        "en": "We visited the tomb yesterday.",
+        "vi": "Hôm qua chúng tôi thăm mộ."
+      },
+      {
+        "en": "Please climb the stairs slowly.",
+        "vi": "Hãy leo cầu thang chậm thôi."
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Từ comb đọc thế nào theo giọng Anh Mỹ?",
+        "options": [
+          "/koʊm/",
+          "côm bờ",
+          "/kɒmb/"
+        ],
+        "answer": 0,
+        "explanation": "comb đọc là /koʊm/ theo Cambridge, chữ b sau chữ m thì câm."
+      },
+      {
+        "prompt": "Từ tomb đọc thế nào?",
+        "options": [
+          "tum bờ",
+          "/tuːm/",
+          "/toʊmb/"
+        ],
+        "answer": 1,
+        "explanation": "tomb đọc là /tuːm/ theo Cambridge, ở cả giọng Anh Anh và Anh Mỹ."
+      },
+      {
+        "prompt": "Trong từ climb, chữ b ở cuối có đọc thành tiếng không?",
+        "options": [
+          "Có, đọc rõ âm b",
+          "Không, chữ b câm"
+        ],
+        "answer": 1,
+        "explanation": "Chữ b cuối từ sau chữ m thì câm, climb cũng vậy."
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": "Nhìn thấy mb ở cuối từ thì dừng lại ở âm m, đừng bật thêm âm b.",
+    "articulation": "Kết thúc từ bằng âm m: hai môi khép lại và hơi đi qua mũi, không mở môi để bật âm b ở cuối.",
+    "ipa": [
+      {
+        "text": "/koʊm/",
+        "source": "Cambridge, Anh Mỹ",
+        "note": "comb"
+      },
+      {
+        "text": "/kəʊm/",
+        "source": "Cambridge, Anh Anh",
+        "note": "comb"
+      },
+      {
+        "text": "/tuːm/",
+        "source": "Cambridge, Anh Anh và Anh Mỹ",
+        "note": "tomb"
+      }
+    ],
+    "dict_links": [
+      {
+        "label": "Cambridge, comb",
+        "url": "https://dictionary.cambridge.org/dictionary/english/comb"
+      },
+      {
+        "label": "Cambridge, tomb",
+        "url": "https://dictionary.cambridge.org/dictionary/english/tomb"
+      }
+    ],
+    "image": "ngay-28/Mau-cau-016-tomb-comb.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122116857039550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/mau-cau-016-tomb-comb/",
+    "show_in_ui": true
+  }
+}

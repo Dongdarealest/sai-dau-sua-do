@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 165,
-    "visible_lessons": 154,
+    "total_lessons": 166,
+    "visible_lessons": 155,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2486,6 +2486,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-015-says-sez/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122116806891550200",
       "image": "ngay-26/Loi-015-says-slide-1.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "mau-cau-016-tomb-comb",
+      "code": "Mẫu câu #016",
+      "type": "Mẫu câu",
+      "topic": "phát âm",
+      "title": "Chữ b câm sau chữ m: comb và tomb",
+      "date": "2026-12-09",
+      "wrong": "comb đọc là côm bờ",
+      "right": "comb đọc là /koʊm/",
+      "remember": "mb ở cuối từ: đọc âm m, chữ b câm. comb /koʊm/, tomb /tuːm/.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/mau-cau-016-tomb-comb/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122116857039550200",
+      "image": "ngay-28/Mau-cau-016-tomb-comb.png",
       "show_in_ui": true
     }
   ]

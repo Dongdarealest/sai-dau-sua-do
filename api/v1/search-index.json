@@ -4375,5 +4375,34 @@
     "paths": [
       "sua-phat-am"
     ]
+  },
+  {
+    "slug": "mau-cau-016-tomb-comb",
+    "code": "Mẫu câu #016",
+    "title": "Chữ b câm sau chữ m: comb và tomb",
+    "wrong": "comb đọc là côm bờ",
+    "right": "comb đọc là /koʊm/",
+    "remember": "mb ở cuối từ: đọc âm m, chữ b câm. comb /koʊm/, tomb /tuːm/.",
+    "why": "Chữ b ở cuối từ, ngay sau chữ m, thì không đọc thành tiếng. Vì vậy comb và tomb đều kết thúc bằng âm m.",
+    "examples": [
+      "The comb is on the table. Chiếc lược ở trên bàn.",
+      "We visited the tomb yesterday. Hôm qua chúng tôi thăm mộ.",
+      "Please climb the stairs slowly. Hãy leo cầu thang chậm thôi."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Từ comb đọc thế nào theo giọng Anh Mỹ? /koʊm/ côm bờ /kɒmb/",
+      "Từ tomb đọc thế nào? tum bờ /tuːm/ /toʊmb/",
+      "Trong từ climb, chữ b ở cuối có đọc thành tiếng không? Có, đọc rõ âm b Không, chữ b câm"
+    ],
+    "topic": "phát âm",
+    "type": "Mẫu câu",
+    "date": "2026-12-09",
+    "paths": [
+      "sua-phat-am"
+    ]
   }
 ]
