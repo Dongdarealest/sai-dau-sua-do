@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "quiz-on-002-ba-loi-dau-tuan",
+    "code": "Quiz ôn #002",
+    "type": "Quiz",
+    "topic": "nhắc lại",
+    "title": "3 lỗi đầu tuần",
+    "date": "2026-12-10",
+    "wrong": "Attach the report in the email.",
+    "wrong_note": "Đính kèm báo cáo vào email.",
+    "right": "Attach the report to the email.",
+    "right_note": "Đính kèm báo cáo vào email.",
+    "why": "attach đi với to khi đính kèm cái gì vào cái gì. Hỏi đường thì mở lời bằng Excuse me, còn says đọc là /sez/.",
+    "problem": "Đầu tuần ôn lại 3 lỗi hay gặp, từ đính kèm file, hỏi đường tới cách đọc says.",
+    "core": "attach something to something, mở lời hỏi đường dùng Excuse me, says đọc /sez/.",
+    "compare": [
+      {
+        "a": "Excuse me, where is the station?",
+        "b": "Sorry, where is the station?",
+        "note": "Excuse me để mở lời và gây chú ý, Sorry là lời xin lỗi."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "Attach the report to the email.",
+        "wrong": "Attach the report in the email."
+      },
+      {
+        "right": "Excuse me, where is the station?",
+        "wrong": "Sorry, where is the station?"
+      },
+      {
+        "right": "He says he is busy.",
+        "wrong": "He says he is busy, đọc says thành /seɪz/."
+      }
+    ],
+    "remember": "attach to, Excuse me khi hỏi đường, says đọc /sez/.",
+    "examples": [
+      {
+        "en": "Please attach the file to your reply.",
+        "vi": "Vui lòng đính kèm tệp vào thư trả lời của bạn."
+      },
+      {
+        "en": "Excuse me, is this seat free?",
+        "vi": "Xin lỗi, ghế này còn trống không?"
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Attach the report ___ the email.",
+        "options": [
+          "in",
+          "to",
+          "on"
+        ],
+        "answer": 1,
+        "explanation": "attach something to something, đính kèm cái gì vào cái gì thì dùng to."
+      },
+      {
+        "prompt": "Hỏi đường người lạ, mở lời bằng câu nào?",
+        "options": [
+          "Sorry, where is the station?",
+          "Excuse me, where is the station?"
+        ],
+        "answer": 1,
+        "explanation": "Mở lời hỏi đường dùng Excuse me, Sorry là lời xin lỗi."
+      },
+      {
+        "prompt": "He says he is busy. Từ says đọc thế nào?",
+        "options": [
+          "/seɪz/",
+          "/sez/"
+        ],
+        "answer": 1,
+        "explanation": "say đọc /seɪ/, says đọc /sez/, said đọc /sed/."
+      }
+    ],
+    "quiz": {
+      "question": "Attach the report ___ the email.",
+      "prompt": "Chọn đáp án đúng để điền vào chỗ trống.",
+      "options": [
+        "in",
+        "to",
+        "on"
+      ],
+      "answer": 1,
+      "explanation": "attach something to something, đính kèm cái gì vào cái gì thì dùng to."
+    },
+    "reel": null,
+    "tip": "Nhớ nhanh: đính kèm thì to, hỏi đường thì Excuse me, says đọc ngắn thành /sez/.",
+    "articulation": null,
+    "ipa": [
+      {
+        "text": "/sez/",
+        "source": "Oxford, Anh Anh và Anh Mỹ",
+        "note": "says, dạng ngôi thứ ba số ít của say"
+      },
+      {
+        "text": "/seɪ/",
+        "source": "Oxford, Anh Anh và Anh Mỹ",
+        "note": "say"
+      }
+    ],
+    "dict_links": [
+      {
+        "label": "Oxford, say",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/say_1"
+      }
+    ],
+    "image": "ngay-29/Quiz-on-002-ba-loi-dau-tuan.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122117188425550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-on-002-ba-loi-dau-tuan/",
+    "show_in_ui": true
+  }
+}

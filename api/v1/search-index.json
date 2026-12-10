@@ -4462,5 +4462,34 @@
     "paths": [
       "sua-phat-am"
     ]
+  },
+  {
+    "slug": "quiz-on-002-ba-loi-dau-tuan",
+    "code": "Quiz ôn #002",
+    "title": "3 lỗi đầu tuần",
+    "wrong": "Attach the report in the email.",
+    "right": "Attach the report to the email.",
+    "remember": "attach to, Excuse me khi hỏi đường, says đọc /sez/.",
+    "why": "attach đi với to khi đính kèm cái gì vào cái gì. Hỏi đường thì mở lời bằng Excuse me, còn says đọc là /sez/.",
+    "examples": [
+      "Please attach the file to your reply. Vui lòng đính kèm tệp vào thư trả lời của bạn.",
+      "Excuse me, is this seat free? Xin lỗi, ghế này còn trống không?"
+    ],
+    "quiz": [
+      "Attach the report ___ the email.",
+      "Chọn đáp án đúng để điền vào chỗ trống.",
+      "in",
+      "to",
+      "on"
+    ],
+    "practice": [
+      "Attach the report ___ the email. in to on",
+      "Hỏi đường người lạ, mở lời bằng câu nào? Sorry, where is the station? Excuse me, where is the station?",
+      "He says he is busy. Từ says đọc thế nào? /seɪz/ /sez/"
+    ],
+    "topic": "nhắc lại",
+    "type": "Quiz",
+    "date": "2026-12-10",
+    "paths": []
   }
 ]

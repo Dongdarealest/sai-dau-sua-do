@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 168,
-    "visible_lessons": 157,
+    "total_lessons": 169,
+    "visible_lessons": 158,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2531,6 +2531,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-021-says/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122117009427550200",
       "image": "ngay-28/Quiz-021-says.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "quiz-on-002-ba-loi-dau-tuan",
+      "code": "Quiz ôn #002",
+      "type": "Quiz",
+      "topic": "nhắc lại",
+      "title": "3 lỗi đầu tuần",
+      "date": "2026-12-10",
+      "wrong": "Attach the report in the email.",
+      "right": "Attach the report to the email.",
+      "remember": "attach to, Excuse me khi hỏi đường, says đọc /sez/.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-on-002-ba-loi-dau-tuan/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122117188425550200",
+      "image": "ngay-29/Quiz-on-002-ba-loi-dau-tuan.png",
       "show_in_ui": true
     }
   ]
