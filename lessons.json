@@ -16317,6 +16317,109 @@
    "image_src": "ngay-29/Ngu-phap-006-neither-nor.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "cau-nao-dung-009-talented",
+   "code": "Câu nào đúng? #009",
+   "type": "Quiz",
+   "topic": "ngữ pháp",
+   "date": "2026-12-10",
+   "title": "talent và talented",
+   "wrong": "He is very talent.",
+   "wrong_note": "Dùng danh từ talent sau very.",
+   "right": "He is very talented.",
+   "right_note": "Sau very cần tính từ talented.",
+   "why": "talent là danh từ, nghĩa là tài năng. talented là tính từ, nghĩa là có tài, nên sau very ta dùng talented để khen một người.",
+   "problem": "Khi khen bạn mình có tài, nhiều bạn nói He is very talent vì nghĩ talent cũng dùng để khen được. Thật ra câu này thiếu một tính từ sau very.",
+   "core": "talent là danh từ, talented là tính từ.",
+   "compare": [
+    {
+     "a": "She has a talent for singing.",
+     "b": "She is a talented singer.",
+     "note": "Câu đầu nói về tài năng như một danh từ, câu sau khen cô ấy là ca sĩ có tài."
+    },
+    {
+     "a": "His talent is drawing.",
+     "b": "He is talented at drawing.",
+     "note": "talent đứng như danh từ trong câu đầu, talented làm tính từ trong câu sau."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "She is very talented at music.",
+     "wrong": "She is very talent at music."
+    },
+    {
+     "right": "They are talented students.",
+     "wrong": "They are talent students."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Lan is a talented cook.",
+     "vi": "Lan là một đầu bếp có tài."
+    },
+    {
+     "en": "Minh has a talent for languages.",
+     "vi": "Minh có tài năng về ngôn ngữ."
+    }
+   ],
+   "ipa": [],
+   "dict_links": [
+    {
+     "label": "Cambridge, talented",
+     "url": "https://dictionary.cambridge.org/dictionary/english/talented"
+    },
+    {
+     "label": "Cambridge, talent",
+     "url": "https://dictionary.cambridge.org/dictionary/english/talent"
+    }
+   ],
+   "quiz": {
+    "question": "Khen bạn mình có tài, câu nào đúng?",
+    "prompt": "Chọn câu đúng:",
+    "options": [
+     "He is very talent.",
+     "He is very talented."
+    ],
+    "answer": 1,
+    "explanation": "talent là danh từ, talented là tính từ. Sau very cần tính từ nên ta dùng talented. Nguồn: Cambridge Dictionary, talent và talented."
+   },
+   "practice": [
+    {
+     "prompt": "Bạn khen bạn mình hát hay, chọn câu đúng:",
+     "options": [
+      "She is a very talented singer.",
+      "She is a very talent singer."
+     ],
+     "answer": 0,
+     "explanation": "Trước danh từ singer và sau very ta dùng tính từ talented."
+    },
+    {
+     "prompt": "Điền từ đúng: 'He has a ___ for drawing.'",
+     "options": [
+      "talent",
+      "talented"
+     ],
+     "answer": 0,
+     "explanation": "Sau a và trước for drawing ta cần danh từ talent."
+    },
+    {
+     "prompt": "Bạn kể về một học sinh giỏi vẽ, chọn câu đúng:",
+     "options": [
+      "This student is talent at painting.",
+      "This student is talented at painting."
+     ],
+     "answer": 1,
+     "explanation": "Sau is ta dùng tính từ talented để khen học sinh này."
+    }
+   ],
+   "remember": "talent là danh từ, talented là tính từ dùng để khen người có tài.",
+   "tip": "Nhớ nhanh: thấy very phía trước thì chọn tính từ talented.",
+   "fb": "https://www.facebook.com/1374376739101577/posts/122117299323550200",
+   "image_src": "ngay-29/Cau-nao-dung-009-talented.png",
+   "show_in_ui": true,
+   "reel": null
   }
  ],
  "site": {

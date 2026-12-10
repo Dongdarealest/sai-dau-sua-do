@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 170,
-    "visible_lessons": 159,
+    "total_lessons": 171,
+    "visible_lessons": 160,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2561,6 +2561,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/ngu-phap-006-neither-nor/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122117245611550200",
       "image": "ngay-29/Ngu-phap-006-neither-nor.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "cau-nao-dung-009-talented",
+      "code": "Câu nào đúng? #009",
+      "type": "Quiz",
+      "topic": "ngữ pháp",
+      "title": "talent và talented",
+      "date": "2026-12-10",
+      "wrong": "He is very talent.",
+      "right": "He is very talented.",
+      "remember": "talent là danh từ, talented là tính từ dùng để khen người có tài.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/cau-nao-dung-009-talented/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122117299323550200",
+      "image": "ngay-29/Cau-nao-dung-009-talented.png",
       "show_in_ui": true
     }
   ]
