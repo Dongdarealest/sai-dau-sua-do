@@ -4545,5 +4545,34 @@
     "type": "Quiz",
     "date": "2026-12-10",
     "paths": []
+  },
+  {
+    "slug": "quiz-022-insist-on",
+    "code": "Quiz #022",
+    "title": "insist on hay insist me on",
+    "wrong": "He insisted me on having another drink.",
+    "right": "He insisted on having another drink.",
+    "remember": "insist on cộng động từ thêm ing, không chen người vào giữa.",
+    "why": "insist on là cụm cố định, sau on là động từ thêm ing. Cụm này không có tân ngữ chỉ người đứng ở giữa.",
+    "examples": [
+      "Lan insisted on helping me with the bags. Lan cứ nằng nặc đòi giúp tôi xách túi.",
+      "The guide insisted on leaving before dark. Anh hướng dẫn viên nhất quyết rời đi trước khi trời tối."
+    ],
+    "quiz": [
+      "He insisted ___ having another drink.",
+      "Chọn cụm đúng:",
+      "me on",
+      "on",
+      "me"
+    ],
+    "practice": [
+      "Chọn câu đúng: She insisted on staying a bit longer. She insisted me on staying a bit longer.",
+      "Điền cụm đúng: 'They insisted ___ taking a taxi.' on me on",
+      "Bạn kể chuyện bạn mình nhất quyết trả tiền, chọn câu đúng: He insisted him on paying. He insisted on paying for dinner."
+    ],
+    "topic": "ngữ pháp",
+    "type": "Quiz",
+    "date": "2026-12-10",
+    "paths": []
   }
 ]

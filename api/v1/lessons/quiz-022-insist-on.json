@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "quiz-022-insist-on",
+    "code": "Quiz #022",
+    "type": "Quiz",
+    "topic": "ngữ pháp",
+    "title": "insist on hay insist me on",
+    "date": "2026-12-10",
+    "wrong": "He insisted me on having another drink.",
+    "wrong_note": "Thừa tân ngữ chỉ người ở giữa insist và on.",
+    "right": "He insisted on having another drink.",
+    "right_note": "insist on đi thẳng với động từ thêm ing.",
+    "why": "insist on là cụm cố định, sau on là động từ thêm ing. Cụm này không có tân ngữ chỉ người đứng ở giữa.",
+    "problem": "Khi ép bạn uống thêm một ly, nhiều bạn viết thêm me vào giữa insist và on cho đủ người. Thật ra insist không đi với tân ngữ kiểu đó, nên câu thừa mất một người.",
+    "core": "insist on cộng động từ thêm ing, không có tân ngữ ở giữa.",
+    "compare": [
+      {
+        "a": "She insisted on paying the bill.",
+        "b": "She insisted me on paying the bill.",
+        "note": "Câu đầu đúng vì insist on đi thẳng với paying, câu sau thừa me ở giữa."
+      },
+      {
+        "a": "They insisted on leaving early.",
+        "b": "They insisted us on leaving early.",
+        "note": "Câu đầu gọn và đúng, câu sau chen us vào giữa nên sai."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "My mother insisted on cooking at home.",
+        "wrong": "My mother insisted me on cooking at home."
+      },
+      {
+        "right": "He insisted on walking to school.",
+        "wrong": "He insisted him on walking to school."
+      }
+    ],
+    "remember": "insist on cộng động từ thêm ing, không chen người vào giữa.",
+    "examples": [
+      {
+        "en": "Lan insisted on helping me with the bags.",
+        "vi": "Lan cứ nằng nặc đòi giúp tôi xách túi."
+      },
+      {
+        "en": "The guide insisted on leaving before dark.",
+        "vi": "Anh hướng dẫn viên nhất quyết rời đi trước khi trời tối."
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Chọn câu đúng:",
+        "options": [
+          "She insisted on staying a bit longer.",
+          "She insisted me on staying a bit longer."
+        ],
+        "answer": 0,
+        "explanation": "insist on đi thẳng với staying, không chen tân ngữ vào giữa."
+      },
+      {
+        "prompt": "Điền cụm đúng: 'They insisted ___ taking a taxi.'",
+        "options": [
+          "on",
+          "me on"
+        ],
+        "answer": 0,
+        "explanation": "Sau insisted ta dùng on rồi tới động từ thêm ing."
+      },
+      {
+        "prompt": "Bạn kể chuyện bạn mình nhất quyết trả tiền, chọn câu đúng:",
+        "options": [
+          "He insisted him on paying.",
+          "He insisted on paying for dinner."
+        ],
+        "answer": 1,
+        "explanation": "insist on paying là cụm đúng, không có him ở giữa."
+      }
+    ],
+    "quiz": {
+      "question": "He insisted ___ having another drink.",
+      "prompt": "Chọn cụm đúng:",
+      "options": [
+        "me on",
+        "on",
+        "me"
+      ],
+      "answer": 1,
+      "explanation": "insist on đi thẳng với động từ thêm ing, không có tân ngữ chỉ người ở giữa. Nguồn: Cambridge Dictionary, insist on doing something."
+    },
+    "reel": null,
+    "tip": "Nhớ nhanh: insist thì nhớ ngay on, rồi thêm ing ở phía sau.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [
+      {
+        "label": "Cambridge, insist",
+        "url": "https://dictionary.cambridge.org/dictionary/english/insist"
+      }
+    ],
+    "image": "ngay-29/Quiz-022-insist-on.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122117423133550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-022-insist-on/",
+    "show_in_ui": true
+  }
+}

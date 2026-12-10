@@ -269,7 +269,9 @@
           "meaning": "một cái khác"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "quiz-022-insist-on"
+      ]
     },
     "answer": {
       "senses": [
@@ -1845,7 +1847,9 @@
           "example_vi": "Tôi uống nước."
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "quiz-022-insist-on"
+      ]
     },
     "drive": {
       "senses": [

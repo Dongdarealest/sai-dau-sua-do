@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 171,
-    "visible_lessons": 160,
+    "total_lessons": 172,
+    "visible_lessons": 161,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2576,6 +2576,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/cau-nao-dung-009-talented/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122117299323550200",
       "image": "ngay-29/Cau-nao-dung-009-talented.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "quiz-022-insist-on",
+      "code": "Quiz #022",
+      "type": "Quiz",
+      "topic": "ngữ pháp",
+      "title": "insist on hay insist me on",
+      "date": "2026-12-10",
+      "wrong": "He insisted me on having another drink.",
+      "right": "He insisted on having another drink.",
+      "remember": "insist on cộng động từ thêm ing, không chen người vào giữa.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-022-insist-on/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122117423133550200",
+      "image": "ngay-29/Quiz-022-insist-on.png",
       "show_in_ui": true
     }
   ]
