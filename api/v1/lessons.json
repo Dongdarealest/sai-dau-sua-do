@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 169,
-    "visible_lessons": 158,
+    "total_lessons": 170,
+    "visible_lessons": 159,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2546,6 +2546,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-on-002-ba-loi-dau-tuan/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122117188425550200",
       "image": "ngay-29/Quiz-on-002-ba-loi-dau-tuan.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "ngu-phap-006-neither-nor",
+      "code": "Ngữ pháp B1/B2 #006",
+      "type": "Lỗi",
+      "topic": "ngữ pháp",
+      "title": "neither nor chia động từ",
+      "date": "2026-12-10",
+      "wrong": "Neither Lan nor the students was late.",
+      "right": "Neither Lan nor the students were late.",
+      "remember": "neither nor thì nhìn chủ ngữ gần nhất rồi chia động từ.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/ngu-phap-006-neither-nor/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122117245611550200",
+      "image": "ngay-29/Ngu-phap-006-neither-nor.png",
       "show_in_ui": true
     }
   ]

@@ -3871,7 +3871,8 @@
       "mistakes": [
         "cau-nao-dung-001",
         "hoi-thoai-006",
-        "hoi-thoai-014"
+        "hoi-thoai-014",
+        "ngu-phap-006-neither-nor"
       ]
     },
     "later": {
@@ -4788,7 +4789,9 @@
           "meaning": "không cái nào trong hai"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "ngu-phap-006-neither-nor"
+      ]
     },
     "never": {
       "senses": [
@@ -8126,7 +8129,8 @@
         "loi-003",
         "quiz-002",
         "tong-hop-003",
-        "ngu-phap-b1-b2-005"
+        "ngu-phap-b1-b2-005",
+        "ngu-phap-006-neither-nor"
       ]
     },
     "watch": {
@@ -8272,7 +8276,9 @@
           "meaning": "đã là, đã ở"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "ngu-phap-006-neither-nor"
+      ]
     },
     "west": {
       "senses": [

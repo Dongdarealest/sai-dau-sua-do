@@ -4491,5 +4491,31 @@
     "type": "Quiz",
     "date": "2026-12-10",
     "paths": []
+  },
+  {
+    "slug": "ngu-phap-006-neither-nor",
+    "code": "Ngữ pháp B1/B2 #006",
+    "title": "neither nor chia động từ",
+    "wrong": "Neither Lan nor the students was late.",
+    "right": "Neither Lan nor the students were late.",
+    "remember": "neither nor thì nhìn chủ ngữ gần nhất rồi chia động từ.",
+    "why": "Động từ chia theo chủ ngữ đứng gần nhất. students là số nhiều nên dùng were.",
+    "examples": [
+      "Neither the students nor Lan was late. Cả các học sinh và Lan đều không muộn.",
+      "Neither Lan nor Minh was late. Cả Lan và Minh đều không muộn."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Neither the teacher nor the students ___ present? was were",
+      "Neither the boys nor Nam ___ late. was were",
+      "Chọn câu đúng: Neither Mai nor her sisters was home. Neither Mai nor her sisters were home."
+    ],
+    "topic": "ngữ pháp",
+    "type": "Lỗi",
+    "date": "2026-12-10",
+    "paths": []
   }
 ]

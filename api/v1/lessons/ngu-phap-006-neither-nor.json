@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "ngu-phap-006-neither-nor",
+    "code": "Ngữ pháp B1/B2 #006",
+    "type": "Lỗi",
+    "topic": "ngữ pháp",
+    "title": "neither nor chia động từ",
+    "date": "2026-12-10",
+    "wrong": "Neither Lan nor the students was late.",
+    "wrong_note": "Cả Lan và các học sinh đều không muộn.",
+    "right": "Neither Lan nor the students were late.",
+    "right_note": "Cả Lan và các học sinh đều không muộn.",
+    "why": "Động từ chia theo chủ ngữ đứng gần nhất. students là số nhiều nên dùng were.",
+    "problem": "Họp sáng mà cả Lan và các học sinh đều không muộn. Viết was sau students là sai một chữ mà cả câu lệch hẳn.",
+    "core": "Neither A nor B thì động từ chia theo B, chủ ngữ đứng gần động từ nhất.",
+    "compare": [
+      {
+        "a": "Neither the teacher nor the students was present.",
+        "b": "Neither the teacher nor the students were present.",
+        "note": "students là số nhiều nên động từ đúng là were."
+      },
+      {
+        "a": "Neither Minh nor the children was ready.",
+        "b": "Neither Minh nor the children were ready.",
+        "note": "children là số nhiều nên động từ đúng là were."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Neither Hoa nor her friends was at school.",
+        "right": "Neither Hoa nor her friends were at school."
+      },
+      {
+        "wrong": "Neither the boys nor Nam were late.",
+        "right": "Neither the boys nor Nam was late."
+      }
+    ],
+    "remember": "neither nor thì nhìn chủ ngữ gần nhất rồi chia động từ.",
+    "examples": [
+      {
+        "en": "Neither the students nor Lan was late.",
+        "vi": "Cả các học sinh và Lan đều không muộn."
+      },
+      {
+        "en": "Neither Lan nor Minh was late.",
+        "vi": "Cả Lan và Minh đều không muộn."
+      }
+    ],
+    "practice": [
+      {
+        "kind": "fill_blank",
+        "prompt": "Neither the teacher nor the students ___ present?",
+        "options": [
+          "was",
+          "were"
+        ],
+        "answer": 1,
+        "explanation": "students là số nhiều và đứng gần động từ nhất nên dùng were."
+      },
+      {
+        "kind": "fill_blank",
+        "prompt": "Neither the boys nor Nam ___ late.",
+        "options": [
+          "was",
+          "were"
+        ],
+        "answer": 0,
+        "explanation": "Nam là số ít và đứng gần động từ nhất nên dùng was."
+      },
+      {
+        "prompt": "Chọn câu đúng:",
+        "options": [
+          "Neither Mai nor her sisters was home.",
+          "Neither Mai nor her sisters were home."
+        ],
+        "answer": 1,
+        "explanation": "sisters là số nhiều và đứng gần động từ nhất nên dùng were."
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": "Thấy neither nor thì khoanh chủ ngữ đứng ngay trước động từ rồi mới chọn was hay were.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [],
+    "image": "ngay-29/Ngu-phap-006-neither-nor.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122117245611550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/ngu-phap-006-neither-nor/",
+    "show_in_ui": true
+  }
+}
