@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "mau-cau-017-retake",
+    "code": "Mẫu câu #017",
+    "type": "Mẫu câu",
+    "topic": "từ vựng",
+    "title": "3 câu nói chuyện thi lại: retake và resit",
+    "date": "2026-12-11",
+    "wrong": "I want to retest IELTS in December.",
+    "wrong_note": "Nói retest nghe như kiểm tra lại máy móc.",
+    "right": "I want to retake IELTS in December.",
+    "right_note": "Tôi muốn thi lại IELTS vào tháng 12.",
+    "why": "Thi lại một kỳ thi thì nói retake. Resit là cách nói Anh Anh cùng nghĩa, còn retest thường dùng khi kiểm tra lại một thứ gì đó.",
+    "problem": "Điểm IELTS chưa đủ để nộp hồ sơ, bạn muốn nói mình sẽ thi lại vào tháng sau mà lại nói retest như đang kiểm tra máy.",
+    "core": "Thi lại nói retake, quá khứ là retook. Resit cùng nghĩa theo cách nói Anh Anh.",
+    "compare": [
+      {
+        "a": "She retook the test last month.",
+        "b": "She will retake the test next month.",
+        "note": "retook là quá khứ, retake là hiện tại và tương lai."
+      },
+      {
+        "a": "You can resit the exam in January.",
+        "b": "You can retake the exam in January.",
+        "note": "Hai câu cùng nghĩa, resit là cách nói Anh Anh."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "retake IELTS",
+        "wrong": "retest IELTS"
+      },
+      {
+        "right": "She retook the test.",
+        "wrong": "She retaked the test."
+      }
+    ],
+    "remember": "Thi lại: retake. Quá khứ: retook. Anh Anh còn nói resit.",
+    "examples": [
+      {
+        "en": "She retook the test last month.",
+        "vi": "Tháng trước cô ấy đã thi lại."
+      },
+      {
+        "en": "You can resit the exam in January.",
+        "vi": "Bạn có thể thi lại vào tháng 1."
+      },
+      {
+        "en": "He retook TOEIC twice this year.",
+        "vi": "Năm nay anh ấy đã thi lại TOEIC hai lần."
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "Muốn nói thi lại IELTS, chọn từ đúng: I want to ___ IELTS in December.",
+        "options": [
+          "retake",
+          "retest",
+          "recheck"
+        ],
+        "answer": 0,
+        "explanation": "Thi lại một kỳ thi thì nói retake."
+      },
+      {
+        "prompt": "Quá khứ của retake là từ nào?",
+        "options": [
+          "retaked",
+          "retook",
+          "retakes"
+        ],
+        "answer": 1,
+        "explanation": "Retake đi theo take và took nên quá khứ là retook."
+      },
+      {
+        "prompt": "Câu nào dùng resit đúng nghĩa thi lại?",
+        "options": [
+          "You can resit the exam in January.",
+          "Please resit the chair.",
+          "Resit the soup, please."
+        ],
+        "answer": 0,
+        "explanation": "Resit là cách nói Anh Anh cho việc thi lại một kỳ thi."
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": "Nhớ cặp retake và retook như take và took, chỉ thêm re ở đầu.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [
+      {
+        "label": "Cambridge, retake",
+        "url": "https://dictionary.cambridge.org/dictionary/english/retake"
+      },
+      {
+        "label": "Cambridge, resit",
+        "url": "https://dictionary.cambridge.org/dictionary/english/resit"
+      }
+    ],
+    "image": "ngay-30/Mau-cau-017-retake.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122117605119550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/mau-cau-017-retake/",
+    "show_in_ui": true
+  }
+}

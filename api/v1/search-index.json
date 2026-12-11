@@ -4574,5 +4574,32 @@
     "type": "Quiz",
     "date": "2026-12-10",
     "paths": []
+  },
+  {
+    "slug": "mau-cau-017-retake",
+    "code": "Mẫu câu #017",
+    "title": "3 câu nói chuyện thi lại: retake và resit",
+    "wrong": "I want to retest IELTS in December.",
+    "right": "I want to retake IELTS in December.",
+    "remember": "Thi lại: retake. Quá khứ: retook. Anh Anh còn nói resit.",
+    "why": "Thi lại một kỳ thi thì nói retake. Resit là cách nói Anh Anh cùng nghĩa, còn retest thường dùng khi kiểm tra lại một thứ gì đó.",
+    "examples": [
+      "She retook the test last month. Tháng trước cô ấy đã thi lại.",
+      "You can resit the exam in January. Bạn có thể thi lại vào tháng 1.",
+      "He retook TOEIC twice this year. Năm nay anh ấy đã thi lại TOEIC hai lần."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Muốn nói thi lại IELTS, chọn từ đúng: I want to ___ IELTS in December. retake retest recheck",
+      "Quá khứ của retake là từ nào? retaked retook retakes",
+      "Câu nào dùng resit đúng nghĩa thi lại? You can resit the exam in January. Please resit the chair. Resit the soup, please."
+    ],
+    "topic": "từ vựng",
+    "type": "Mẫu câu",
+    "date": "2026-12-11",
+    "paths": []
   }
 ]
