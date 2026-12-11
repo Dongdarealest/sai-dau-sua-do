@@ -4628,5 +4628,34 @@
     "type": "Mẫu câu",
     "date": "2026-12-11",
     "paths": []
+  },
+  {
+    "slug": "van-dieu-002-no-pain-no-gain",
+    "code": "Vần điệu đời thường #002",
+    "title": "No pain, no gain",
+    "wrong": "No pain, no gain (chưa rõ nghĩa)",
+    "right": "No pain, no gain: không vất vả thì không có thành quả.",
+    "remember": "No pain, no gain: không vất vả thì không có thành quả.",
+    "why": "pain là nỗi đau và sự vất vả. gain là thành quả đạt được, nên cả câu nhắc muốn có thành quả thì phải chịu khó.",
+    "examples": [
+      "No pain, no gain, keep studying. Không vất vả thì không có thành quả, cứ học tiếp đi.",
+      "She runs every morning because she believes in no pain, no gain. Cô ấy chạy bộ mỗi sáng vì tin rằng chịu khó mới có thành quả."
+    ],
+    "quiz": [
+      "Câu vần No pain, no gain nghĩa là gì?",
+      "Chọn nghĩa đúng:",
+      "Đau thì nên bỏ cuộc",
+      "Không vất vả thì không có thành quả",
+      "Càng đau càng khỏe ngay"
+    ],
+    "practice": [
+      "Từ gain trong câu vần nghĩa là gì? Nỗi đau Thành quả đạt được Sự mệt mỏi",
+      "Điền từ còn thiếu: No pain, no ___. time money gain",
+      "Bạn ôn thi mệt và muốn bỏ cuộc, bạn tự nhắc câu nào? No pain, no gain. Time is money. Haste makes waste."
+    ],
+    "topic": "từ vựng",
+    "type": "Quiz",
+    "date": "2026-12-11",
+    "paths": []
   }
 ]

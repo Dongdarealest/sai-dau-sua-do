@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 174,
-    "visible_lessons": 163,
+    "total_lessons": 175,
+    "visible_lessons": 164,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2621,6 +2621,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/mau-cau-018-goat/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122117659593550200",
       "image": "ngay-31/Mau-cau-018-goat.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "van-dieu-002-no-pain-no-gain",
+      "code": "Vần điệu đời thường #002",
+      "type": "Quiz",
+      "topic": "từ vựng",
+      "title": "No pain, no gain",
+      "date": "2026-12-11",
+      "wrong": "No pain, no gain (chưa rõ nghĩa)",
+      "right": "No pain, no gain: không vất vả thì không có thành quả.",
+      "remember": "No pain, no gain: không vất vả thì không có thành quả.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/van-dieu-002-no-pain-no-gain/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122117704761550200",
+      "image": "ngay-30/Van-dieu-002-no-pain-no-gain.png",
       "show_in_ui": true
     }
   ]

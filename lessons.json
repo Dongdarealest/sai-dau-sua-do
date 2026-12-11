@@ -16718,6 +16718,124 @@
    "image_src": "ngay-31/Mau-cau-018-goat.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "code": "Vần điệu đời thường #002",
+   "compare": [
+    {
+     "a": "She studied a little every day and passed the test.",
+     "b": "She stopped studying because the lessons felt hard.",
+     "note": "Câu đầu chịu khó mỗi ngày nên qua kỳ thi, câu sau bỏ cuộc khi thấy khó."
+    },
+    {
+     "a": "Please keep practicing even when the exercise feels tiring.",
+     "b": "Please quit practicing as soon as the exercise feels tiring.",
+     "note": "Luyện tiếp khi mệt thì mới tiến bộ, bỏ ngay khi mệt thì đứng yên."
+    }
+   ],
+   "core": "Muốn có thành quả thì phải chấp nhận vất vả.",
+   "date": "2026-12-11",
+   "dict_links": [
+    {
+     "label": "Cambridge, pain",
+     "url": "https://dictionary.cambridge.org/dictionary/english/pain"
+    },
+    {
+     "label": "Cambridge, gain",
+     "url": "https://dictionary.cambridge.org/dictionary/english/gain"
+    }
+   ],
+   "examples": [
+    {
+     "en": "No pain, no gain, keep studying.",
+     "vi": "Không vất vả thì không có thành quả, cứ học tiếp đi."
+    },
+    {
+     "en": "She runs every morning because she believes in no pain, no gain.",
+     "vi": "Cô ấy chạy bộ mỗi sáng vì tin rằng chịu khó mới có thành quả."
+    }
+   ],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122117704761550200",
+   "image_src": "ngay-30/Van-dieu-002-no-pain-no-gain.png",
+   "ipa": [
+    {
+     "note": "Từ này chỉ nỗi đau và sự vất vả.",
+     "source": "Cambridge, Anh Mỹ, pain",
+     "text": "/peɪn/"
+    },
+    {
+     "note": "gain là thành quả đạt được.",
+     "source": "Cambridge, Anh Mỹ, gain",
+     "text": "/ɡeɪn/"
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "I feel tired, but I will finish this lesson today.",
+     "wrong": "I feel tired, so I will quit this lesson today."
+    },
+    {
+     "right": "Hard work today brings a better result tomorrow.",
+     "wrong": "Easy work today brings a better result tomorrow."
+    }
+   ],
+   "practice": [
+    {
+     "answer": 1,
+     "explanation": "gain là thành quả đạt được sau khi cố gắng.",
+     "options": [
+      "Nỗi đau",
+      "Thành quả đạt được",
+      "Sự mệt mỏi"
+     ],
+     "prompt": "Từ gain trong câu vần nghĩa là gì?"
+    },
+    {
+     "answer": 2,
+     "explanation": "Hai từ pain và gain vần nhau ở âm cuối.",
+     "options": [
+      "time",
+      "money",
+      "gain"
+     ],
+     "prompt": "Điền từ còn thiếu: No pain, no ___."
+    },
+    {
+     "answer": 0,
+     "explanation": "Câu này tự động viên chịu khó để có thành quả, đúng tình huống ôn thi mệt.",
+     "options": [
+      "No pain, no gain.",
+      "Time is money.",
+      "Haste makes waste."
+     ],
+     "prompt": "Bạn ôn thi mệt và muốn bỏ cuộc, bạn tự nhắc câu nào?"
+    }
+   ],
+   "problem": "Ôn thi mệt và muốn bỏ cuộc, bạn nghe người ta tự nhắc một câu vần tiếng Anh mà bạn chưa rõ nghĩa.",
+   "quiz": {
+    "answer": 1,
+    "explanation": "pain là nỗi đau và sự vất vả, gain là thành quả đạt được. Câu vần nhắc muốn có thành quả thì phải chịu khó. Nguồn: Cambridge Dictionary, pain và gain.",
+    "options": [
+     "Đau thì nên bỏ cuộc",
+     "Không vất vả thì không có thành quả",
+     "Càng đau càng khỏe ngay"
+    ],
+    "prompt": "Chọn nghĩa đúng:",
+    "question": "Câu vần No pain, no gain nghĩa là gì?"
+   },
+   "remember": "No pain, no gain: không vất vả thì không có thành quả.",
+   "right": "No pain, no gain: không vất vả thì không có thành quả.",
+   "right_note": "Câu này dùng để tự động viên khi việc đang khó và mệt.",
+   "slug": "van-dieu-002-no-pain-no-gain",
+   "tip": "Nghe pain thì nhớ vất vả, nghe gain thì nhớ thành quả.",
+   "title": "No pain, no gain",
+   "topic": "từ vựng",
+   "type": "Quiz",
+   "why": "pain là nỗi đau và sự vất vả. gain là thành quả đạt được, nên cả câu nhắc muốn có thành quả thì phải chịu khó.",
+   "wrong": "No pain, no gain (chưa rõ nghĩa)",
+   "wrong_note": "Chưa rõ nghĩa thì dễ hiểu ngược thành đau là xấu nên phải tránh.",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
