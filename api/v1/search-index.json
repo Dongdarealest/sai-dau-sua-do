@@ -4657,5 +4657,34 @@
     "type": "Quiz",
     "date": "2026-12-11",
     "paths": []
+  },
+  {
+    "slug": "quiz-023-promptly",
+    "code": "Quiz #023",
+    "title": "prompt hay promptly",
+    "wrong": "The license is prompt renewed.",
+    "right": "The license is promptly renewed.",
+    "remember": "prompt là tính từ, promptly là trạng từ, promptness là danh từ.",
+    "why": "Chỗ trống đứng trước renewed và bổ nghĩa cho động từ này. prompt là tính từ, promptly là trạng từ, promptness là danh từ.",
+    "examples": [
+      "Please renew your license promptly. Hãy gia hạn giấy phép của bạn ngay nhé.",
+      "She replied promptly to every email. Cô ấy trả lời mọi email rất nhanh."
+    ],
+    "quiz": [
+      "The license is ___ renewed, as the new deadline approaches.",
+      "Chọn từ đúng:",
+      "prompt",
+      "promptly",
+      "promptness"
+    ],
+    "practice": [
+      "She answered the email ___. prompt promptly promptness",
+      "We need a ___ reply. prompt promptly promptness",
+      "His ___ impressed the boss. prompt promptly promptness"
+    ],
+    "topic": "ngữ pháp",
+    "type": "Quiz",
+    "date": "2026-12-11",
+    "paths": []
   }
 ]

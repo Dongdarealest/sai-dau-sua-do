@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 175,
-    "visible_lessons": 164,
+    "total_lessons": 176,
+    "visible_lessons": 165,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2636,6 +2636,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/van-dieu-002-no-pain-no-gain/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122117704761550200",
       "image": "ngay-30/Van-dieu-002-no-pain-no-gain.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "quiz-023-promptly",
+      "code": "Quiz #023",
+      "type": "Quiz",
+      "topic": "ngữ pháp",
+      "title": "prompt hay promptly",
+      "date": "2026-12-11",
+      "wrong": "The license is prompt renewed.",
+      "right": "The license is promptly renewed.",
+      "remember": "prompt là tính từ, promptly là trạng từ, promptness là danh từ.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-023-promptly/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122117793741550200",
+      "image": "ngay-30/Quiz-023-promptly.png",
       "show_in_ui": true
     }
   ]

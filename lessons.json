@@ -16836,6 +16836,119 @@
    "wrong_note": "Chưa rõ nghĩa thì dễ hiểu ngược thành đau là xấu nên phải tránh.",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "quiz-023-promptly",
+   "code": "Quiz #023",
+   "type": "Quiz",
+   "topic": "ngữ pháp",
+   "date": "2026-12-11",
+   "title": "prompt hay promptly",
+   "wrong": "The license is prompt renewed.",
+   "wrong_note": "prompt là tính từ, không bổ nghĩa cho động từ renewed được.",
+   "right": "The license is promptly renewed.",
+   "right_note": "promptly là trạng từ, bổ nghĩa cho renewed.",
+   "why": "Chỗ trống đứng trước renewed và bổ nghĩa cho động từ này. prompt là tính từ, promptly là trạng từ, promptness là danh từ.",
+   "problem": "Làm TOEIC Part 5, bạn gặp chỗ trống trước động từ renewed và phân vân giữa prompt và promptly.",
+   "core": "Chỗ trống bổ nghĩa cho động từ thì chọn trạng từ promptly.",
+   "compare": [
+    {
+     "a": "He gave a prompt reply.",
+     "b": "He replied promptly.",
+     "note": "Câu đầu prompt đứng trước danh từ reply nên là tính từ, câu sau promptly bổ nghĩa cho replied nên là trạng từ."
+    },
+    {
+     "a": "We need a prompt answer.",
+     "b": "We need an answer promptly.",
+     "note": "prompt đi với danh từ answer, promptly đi với động từ need và cho biết việc cần làm nhanh."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "She answered promptly.",
+     "wrong": "She answered prompt."
+    },
+    {
+     "right": "Please send a prompt reply.",
+     "wrong": "Please send a promptly reply."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Please renew your license promptly.",
+     "vi": "Hãy gia hạn giấy phép của bạn ngay nhé."
+    },
+    {
+     "en": "She replied promptly to every email.",
+     "vi": "Cô ấy trả lời mọi email rất nhanh."
+    }
+   ],
+   "ipa": [
+    {
+     "text": "/ˈprɑːmptli/",
+     "source": "Cambridge, Anh Mỹ, promptly",
+     "note": "promptly là trạng từ, nghĩa là ngay lập tức và không chậm trễ."
+    }
+   ],
+   "dict_links": [
+    {
+     "label": "Cambridge, promptly",
+     "url": "https://dictionary.cambridge.org/dictionary/english/promptly"
+    },
+    {
+     "label": "Cambridge, prompt",
+     "url": "https://dictionary.cambridge.org/dictionary/english/prompt"
+    }
+   ],
+   "quiz": {
+    "question": "The license is ___ renewed, as the new deadline approaches.",
+    "prompt": "Chọn từ đúng:",
+    "options": [
+     "prompt",
+     "promptly",
+     "promptness"
+    ],
+    "answer": 1,
+    "explanation": "Sau is và trước renewed cần trạng từ promptly. prompt là tính từ, promptness là danh từ. Nguồn: Cambridge Dictionary, promptly và prompt."
+   },
+   "practice": [
+    {
+     "prompt": "She answered the email ___.",
+     "options": [
+      "prompt",
+      "promptly",
+      "promptness"
+     ],
+     "answer": 1,
+     "explanation": "Chỗ trống bổ nghĩa cho động từ answered nên cần trạng từ promptly."
+    },
+    {
+     "prompt": "We need a ___ reply.",
+     "options": [
+      "prompt",
+      "promptly",
+      "promptness"
+     ],
+     "answer": 0,
+     "explanation": "Chỗ trống đứng trước danh từ reply nên cần tính từ prompt."
+    },
+    {
+     "prompt": "His ___ impressed the boss.",
+     "options": [
+      "prompt",
+      "promptly",
+      "promptness"
+     ],
+     "answer": 2,
+     "explanation": "Sau His cần một danh từ làm chủ ngữ, đó là promptness."
+    }
+   ],
+   "remember": "prompt là tính từ, promptly là trạng từ, promptness là danh từ.",
+   "tip": "Thấy đuôi ly thì nghĩ tới trạng từ bổ nghĩa cho động từ.",
+   "fb": "https://www.facebook.com/1374376739101577/posts/122117793741550200",
+   "image_src": "ngay-30/Quiz-023-promptly.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
