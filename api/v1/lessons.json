@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 173,
-    "visible_lessons": 162,
+    "total_lessons": 174,
+    "visible_lessons": 163,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2606,6 +2606,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/mau-cau-017-retake/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122117605119550200",
       "image": "ngay-30/Mau-cau-017-retake.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "mau-cau-018-goat",
+      "code": "Mẫu câu #018",
+      "type": "Mẫu câu",
+      "topic": "từ vựng",
+      "title": "GOAT không phải con dê",
+      "date": "2026-12-11",
+      "wrong": "Messi is a goat.",
+      "right": "Messi is the GOAT.",
+      "remember": "Khen giỏi nhất mọi thời đại: the GOAT, viết hoa GOAT.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/mau-cau-018-goat/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122117659593550200",
+      "image": "ngay-31/Mau-cau-018-goat.png",
       "show_in_ui": true
     }
   ]

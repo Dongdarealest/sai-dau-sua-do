@@ -4601,5 +4601,32 @@
     "type": "Mẫu câu",
     "date": "2026-12-11",
     "paths": []
+  },
+  {
+    "slug": "mau-cau-018-goat",
+    "code": "Mẫu câu #018",
+    "title": "GOAT không phải con dê",
+    "wrong": "Messi is a goat.",
+    "right": "Messi is the GOAT.",
+    "remember": "Khen giỏi nhất mọi thời đại: the GOAT, viết hoa GOAT.",
+    "why": "GOAT là viết tắt của Greatest Of All Time. Viết thường thành goat thì nghĩa là con dê, nên khi khen người phải viết hoa và dùng the.",
+    "examples": [
+      "She is the GOAT of our team. Cô ấy là người giỏi nhất đội mình.",
+      "For me, she is the GOAT of cooking. Với mình, cô ấy là người nấu ăn giỏi nhất.",
+      "He is the GOAT of football in our school. Cậu ấy là người đá bóng giỏi nhất trường mình."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Khen Messi giỏi nhất mọi thời đại, chọn câu đúng: Messi is a goat. Messi is the GOAT. Messi is goat.",
+      "GOAT là viết tắt của cụm nào? Greatest Of All Time Goat Of All Teams Great One At Training",
+      "Điền từ đúng: She is ___ GOAT of our team. a the an"
+    ],
+    "topic": "từ vựng",
+    "type": "Mẫu câu",
+    "date": "2026-12-11",
+    "paths": []
   }
 ]
