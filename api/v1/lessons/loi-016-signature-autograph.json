@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "loi-016-signature-autograph",
+    "code": "Lỗi #016",
+    "type": "Lỗi",
+    "topic": "từ vựng",
+    "title": "signature và autograph",
+    "date": "2026-12-12",
+    "wrong": "Please give me your autograph on this contract.",
+    "wrong_note": "Xin chữ ký người nổi tiếng vào hợp đồng này.",
+    "right": "Please give me your signature on this contract.",
+    "right_note": "Vui lòng ký tên vào hợp đồng này.",
+    "why": "signature là chữ ký nói chung, dùng cho giấy tờ. autograph là chữ ký người nổi tiếng, xin làm kỷ niệm.",
+    "problem": "Xin sếp ký hợp đồng mà nói autograph thì nghe như xin chữ ký thần tượng. Giấy tờ ở công ty cần một từ khác.",
+    "core": "Ký giấy tờ dùng signature. Xin chữ ký người nổi tiếng làm kỷ niệm mới dùng autograph.",
+    "compare": [
+      {
+        "a": "I need your autograph on this form.",
+        "b": "I need your signature on this form.",
+        "note": "Biểu mẫu là giấy tờ nên dùng signature."
+      },
+      {
+        "a": "She asked the singer for his signature.",
+        "b": "She asked the singer for his autograph.",
+        "note": "Xin chữ ký ca sĩ làm kỷ niệm nên dùng autograph."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Your autograph is missing on page two.",
+        "right": "Your signature is missing on page two."
+      },
+      {
+        "wrong": "Fans waited for the actor signature.",
+        "right": "Fans waited for the actor autograph."
+      }
+    ],
+    "remember": "signature ký giấy tờ, autograph xin người nổi tiếng.",
+    "examples": [
+      {
+        "en": "Please sign here.",
+        "vi": "Vui lòng ký vào đây."
+      },
+      {
+        "en": "Her signature is on page two.",
+        "vi": "Chữ ký của cô ấy ở trang hai."
+      }
+    ],
+    "practice": [
+      {
+        "kind": "fill_blank",
+        "prompt": "Please put your ___ on this form.",
+        "options": [
+          "autograph",
+          "signature"
+        ],
+        "answer": 1,
+        "explanation": "Biểu mẫu là giấy tờ nên dùng signature."
+      },
+      {
+        "kind": "fill_blank",
+        "prompt": "Fans asked the singer for an ___.",
+        "options": [
+          "autograph",
+          "signature"
+        ],
+        "answer": 0,
+        "explanation": "Chữ ký người nổi tiếng làm kỷ niệm là autograph."
+      },
+      {
+        "prompt": "Chọn câu đúng:",
+        "options": [
+          "The contract needs your autograph.",
+          "The contract needs your signature."
+        ],
+        "answer": 1,
+        "explanation": "Hợp đồng là giấy tờ nên dùng signature."
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": "Thấy hợp đồng, đơn từ, biểu mẫu thì nghĩ ngay tới signature.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [],
+    "image": "ngay-31/Loi-016-signature-autograph-slide-1.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122118044691550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-016-signature-autograph/",
+    "show_in_ui": true
+  }
+}

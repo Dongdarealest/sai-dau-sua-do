@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 177,
-    "visible_lessons": 166,
+    "total_lessons": 178,
+    "visible_lessons": 167,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2666,6 +2666,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-024-tong-hop-tuan/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122117985873550200",
       "image": "ngay-31/Quiz-024-tong-hop-tuan.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "loi-016-signature-autograph",
+      "code": "Lỗi #016",
+      "type": "Lỗi",
+      "topic": "từ vựng",
+      "title": "signature và autograph",
+      "date": "2026-12-12",
+      "wrong": "Please give me your autograph on this contract.",
+      "right": "Please give me your signature on this contract.",
+      "remember": "signature ký giấy tờ, autograph xin người nổi tiếng.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-016-signature-autograph/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122118044691550200",
+      "image": "ngay-31/Loi-016-signature-autograph-slide-1.png",
       "show_in_ui": true
     }
   ]

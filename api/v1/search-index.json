@@ -4715,5 +4715,31 @@
     "type": "Quiz",
     "date": "2026-12-12",
     "paths": []
+  },
+  {
+    "slug": "loi-016-signature-autograph",
+    "code": "Lỗi #016",
+    "title": "signature và autograph",
+    "wrong": "Please give me your autograph on this contract.",
+    "right": "Please give me your signature on this contract.",
+    "remember": "signature ký giấy tờ, autograph xin người nổi tiếng.",
+    "why": "signature là chữ ký nói chung, dùng cho giấy tờ. autograph là chữ ký người nổi tiếng, xin làm kỷ niệm.",
+    "examples": [
+      "Please sign here. Vui lòng ký vào đây.",
+      "Her signature is on page two. Chữ ký của cô ấy ở trang hai."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Please put your ___ on this form. autograph signature",
+      "Fans asked the singer for an ___. autograph signature",
+      "Chọn câu đúng: The contract needs your autograph. The contract needs your signature."
+    ],
+    "topic": "từ vựng",
+    "type": "Lỗi",
+    "date": "2026-12-12",
+    "paths": []
   }
 ]
