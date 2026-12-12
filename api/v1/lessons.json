@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 178,
-    "visible_lessons": 167,
+    "total_lessons": 179,
+    "visible_lessons": 168,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2681,6 +2681,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-016-signature-autograph/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122118044691550200",
       "image": "ngay-31/Loi-016-signature-autograph-slide-1.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "quiz-nhanh-017-cakes",
+      "code": "Quiz nhanh #017",
+      "type": "Quiz",
+      "topic": "từ vựng",
+      "title": "cake và cakes",
+      "date": "2026-12-12",
+      "wrong": "I bought two cake yesterday.",
+      "right": "I bought two cakes yesterday.",
+      "remember": "Đếm chiếc bánh thì cakes, nói chung về món bánh thì cake.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-nhanh-017-cakes/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122118091785550200",
+      "image": "ngay-31/Quiz-nhanh-017-cakes.png",
       "show_in_ui": true
     }
   ]

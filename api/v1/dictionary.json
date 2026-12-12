@@ -847,7 +847,8 @@
         }
       ],
       "mistakes": [
-        "trend-tam-lang-half-kilo"
+        "trend-tam-lang-half-kilo",
+        "quiz-nhanh-017-cakes"
       ]
     },
     "boy": {
@@ -1070,7 +1071,9 @@
           "meaning": "bánh ngọt"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "quiz-nhanh-017-cakes"
+      ]
     },
     "call": {
       "senses": [
@@ -7790,7 +7793,9 @@
           "meaning": "hai"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "quiz-nhanh-017-cakes"
+      ]
     },
     "umbrella": {
       "senses": [
@@ -8756,7 +8761,8 @@
       ],
       "mistakes": [
         "meme-005",
-        "cham-diem-cau-001"
+        "cham-diem-cau-001",
+        "quiz-nhanh-017-cakes"
       ]
     },
     "yet": {

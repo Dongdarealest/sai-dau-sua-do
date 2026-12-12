@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "quiz-nhanh-017-cakes",
+    "code": "Quiz nhanh #017",
+    "type": "Quiz",
+    "topic": "từ vựng",
+    "title": "cake và cakes",
+    "date": "2026-12-12",
+    "wrong": "I bought two cake yesterday.",
+    "wrong_note": "Đếm hai chiếc bánh nguyên chiếc mà cake chưa thêm s.",
+    "right": "I bought two cakes yesterday.",
+    "right_note": "Hôm qua tôi mua hai chiếc bánh.",
+    "why": "Đếm từng chiếc bánh nguyên chiếc thì cake là danh từ đếm được và thêm s khi số nhiều. Nói chung về món bánh như một loại thức ăn thì cake không đếm được.",
+    "problem": "Mua bánh ở tiệm, bạn nói số lượng hai chiếc nhưng quên thêm s vào cake.",
+    "core": "Đếm chiếc thì cakes, nói chung về món bánh thì cake.",
+    "compare": [
+      {
+        "a": "We need three cakes for the party.",
+        "b": "We need three cake for the party.",
+        "note": "Ba chiếc bánh đếm được nên dùng cakes, cake không có s là sai."
+      },
+      {
+        "a": "Would you like some cake?",
+        "b": "Would you like some cakes?",
+        "note": "Câu đầu mời ăn một phần bánh nói chung, câu sau nghe như mời ăn nhiều chiếc bánh nguyên chiếc."
+      }
+    ],
+    "mistakes": [
+      {
+        "right": "She baked two cakes this morning.",
+        "wrong": "She baked two cake this morning."
+      },
+      {
+        "right": "This cake tastes sweet.",
+        "wrong": "This cakes tastes sweet."
+      }
+    ],
+    "remember": "Đếm chiếc bánh thì cakes, nói chung về món bánh thì cake.",
+    "examples": [
+      {
+        "en": "He ordered four small cakes for his friends.",
+        "vi": "Anh ấy gọi bốn chiếc bánh nhỏ cho bạn bè."
+      },
+      {
+        "en": "I love chocolate cake with coffee.",
+        "vi": "Tôi thích bánh sô cô la ăn kèm cà phê."
+      }
+    ],
+    "practice": [
+      {
+        "prompt": "She made three ___ for the school fair.",
+        "options": [
+          "cake",
+          "cakes",
+          "a cake"
+        ],
+        "answer": 1,
+        "explanation": "Ba chiếc bánh đếm được nên thêm s thành cakes."
+      },
+      {
+        "prompt": "Would you like some ___ with your tea?",
+        "options": [
+          "cake",
+          "cakes",
+          "a cakes"
+        ],
+        "answer": 0,
+        "explanation": "Mời ăn bánh nói chung, không đếm chiếc, nên dùng cake."
+      },
+      {
+        "prompt": "Câu nào đúng?",
+        "options": [
+          "He bought a cakes yesterday.",
+          "He bought a cake yesterday.",
+          "He bought two a cake yesterday."
+        ],
+        "answer": 1,
+        "explanation": "Một chiếc bánh dùng a cake, hai chiếc dùng two cakes."
+      }
+    ],
+    "quiz": {
+      "question": "I bought two ___ yesterday.",
+      "prompt": "Chọn từ đúng:",
+      "options": [
+        "cake",
+        "cakes",
+        "a cake"
+      ],
+      "answer": 1,
+      "explanation": "Đếm hai chiếc bánh nguyên chiếc nên dùng cakes. Nguồn: Cambridge Dictionary, cake countable and uncountable."
+    },
+    "reel": null,
+    "tip": "Thấy số đếm từ two trở lên trước cake thì nhớ thêm s.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [
+      {
+        "label": "Cambridge, cake",
+        "url": "https://dictionary.cambridge.org/dictionary/english/cake"
+      }
+    ],
+    "image": "ngay-31/Quiz-nhanh-017-cakes.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122118091785550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-nhanh-017-cakes/",
+    "show_in_ui": true
+  }
+}
