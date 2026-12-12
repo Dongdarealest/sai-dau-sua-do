@@ -4770,5 +4770,33 @@
     "type": "Quiz",
     "date": "2026-12-12",
     "paths": []
+  },
+  {
+    "slug": "cau-nao-dung-010-on-leave",
+    "code": "Câu nào đúng? #010",
+    "title": "on leave",
+    "wrong": "My manager is in leave today.",
+    "right": "My manager is on leave today.",
+    "remember": "Nghỉ phép thì nói on leave, giống on holiday.",
+    "why": "Cụm cố định để nói đang nghỉ phép là on leave. Cụm này đi cùng họ với on holiday và on a business trip.",
+    "examples": [
+      "Please email Lan, I am on leave until Friday. Vui lòng gửi thư cho Lan, tôi nghỉ phép tới thứ Sáu.",
+      "Two nurses are on leave this weekend. Hai y tá nghỉ phép cuối tuần này."
+    ],
+    "quiz": [
+      "Sếp nghỉ phép hôm nay, câu nào đúng?",
+      "Chọn câu đúng:",
+      "My manager is in leave today.",
+      "My manager is on leave today."
+    ],
+    "practice": [
+      "Bạn báo đồng nghiệp đang nghỉ phép, chọn câu đúng: She is on leave today. She is in leave today.",
+      "Điền từ đúng: 'He is ___ holiday this week.' in on",
+      "Bạn xin nghỉ tuần sau, chọn câu đúng: I will be in leave next week. I will be on leave next week."
+    ],
+    "topic": "công sở",
+    "type": "Quiz",
+    "date": "2026-12-12",
+    "paths": []
   }
 ]

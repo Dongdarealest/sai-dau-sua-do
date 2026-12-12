@@ -17260,6 +17260,105 @@
    "image_src": "ngay-31/Quiz-nhanh-017-cakes.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "cau-nao-dung-010-on-leave",
+   "code": "Câu nào đúng? #010",
+   "type": "Quiz",
+   "topic": "công sở",
+   "date": "2026-12-12",
+   "title": "on leave",
+   "wrong": "My manager is in leave today.",
+   "wrong_note": "Dùng in trước leave khi nói sếp đang nghỉ phép.",
+   "right": "My manager is on leave today.",
+   "right_note": "Quản lý của tôi đang nghỉ phép hôm nay.",
+   "why": "Cụm cố định để nói đang nghỉ phép là on leave. Cụm này đi cùng họ với on holiday và on a business trip.",
+   "problem": "Khách hỏi sếp đâu, bạn muốn báo sếp đang nghỉ phép hôm nay nhưng phân vân giữa in leave và on leave.",
+   "core": "Nghỉ phép thì nói on leave.",
+   "compare": [
+    {
+     "a": "She is on holiday this week.",
+     "b": "She is in holiday this week.",
+     "note": "Đang đi nghỉ thì dùng on holiday, không dùng in holiday."
+    },
+    {
+     "a": "He is on a business trip.",
+     "b": "He is in a business trip.",
+     "note": "Đang đi công tác thì dùng on a business trip."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "Our teacher is on leave this month.",
+     "wrong": "Our teacher is in leave this month."
+    },
+    {
+     "right": "I will be on leave next Monday.",
+     "wrong": "I will be in leave next Monday."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Please email Lan, I am on leave until Friday.",
+     "vi": "Vui lòng gửi thư cho Lan, tôi nghỉ phép tới thứ Sáu."
+    },
+    {
+     "en": "Two nurses are on leave this weekend.",
+     "vi": "Hai y tá nghỉ phép cuối tuần này."
+    }
+   ],
+   "ipa": [],
+   "dict_links": [
+    {
+     "label": "Cambridge, leave",
+     "url": "https://dictionary.cambridge.org/dictionary/english/leave"
+    }
+   ],
+   "quiz": {
+    "question": "Sếp nghỉ phép hôm nay, câu nào đúng?",
+    "prompt": "Chọn câu đúng:",
+    "options": [
+     "My manager is in leave today.",
+     "My manager is on leave today."
+    ],
+    "answer": 1,
+    "explanation": "Cụm cố định là on leave, giống on holiday và on a business trip. Nguồn: Cambridge Dictionary, leave, cụm on leave."
+   },
+   "practice": [
+    {
+     "prompt": "Bạn báo đồng nghiệp đang nghỉ phép, chọn câu đúng:",
+     "options": [
+      "She is on leave today.",
+      "She is in leave today."
+     ],
+     "answer": 0,
+     "explanation": "Nghỉ phép dùng cụm cố định on leave."
+    },
+    {
+     "prompt": "Điền từ đúng: 'He is ___ holiday this week.'",
+     "options": [
+      "in",
+      "on"
+     ],
+     "answer": 1,
+     "explanation": "Đang đi nghỉ dùng on holiday."
+    },
+    {
+     "prompt": "Bạn xin nghỉ tuần sau, chọn câu đúng:",
+     "options": [
+      "I will be in leave next week.",
+      "I will be on leave next week."
+     ],
+     "answer": 1,
+     "explanation": "Cụm on leave dùng cả cho kế hoạch nghỉ phép sắp tới."
+    }
+   ],
+   "remember": "Nghỉ phép thì nói on leave, giống on holiday.",
+   "tip": "Nhớ họ nhà on: on leave, on holiday, on a business trip.",
+   "fb": "https://www.facebook.com/1374376739101577/posts/122118166971550200",
+   "image_src": "ngay-31/Cau-nao-dung-010-on-leave.png",
+   "show_in_ui": true,
+   "reel": null
   }
  ],
  "site": {

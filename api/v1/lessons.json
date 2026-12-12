@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 179,
-    "visible_lessons": 168,
+    "total_lessons": 180,
+    "visible_lessons": 169,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2696,6 +2696,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-nhanh-017-cakes/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122118091785550200",
       "image": "ngay-31/Quiz-nhanh-017-cakes.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "cau-nao-dung-010-on-leave",
+      "code": "Câu nào đúng? #010",
+      "type": "Quiz",
+      "topic": "công sở",
+      "title": "on leave",
+      "date": "2026-12-12",
+      "wrong": "My manager is in leave today.",
+      "right": "My manager is on leave today.",
+      "remember": "Nghỉ phép thì nói on leave, giống on holiday.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/cau-nao-dung-010-on-leave/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122118166971550200",
+      "image": "ngay-31/Cau-nao-dung-010-on-leave.png",
       "show_in_ui": true
     }
   ]
