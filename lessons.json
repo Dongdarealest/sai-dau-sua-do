@@ -16949,6 +16949,127 @@
    "image_src": "ngay-30/Quiz-023-promptly.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "quiz-024-tong-hop-tuan",
+   "code": "Quiz #024",
+   "type": "Quiz",
+   "topic": "quiz tổng hợp",
+   "date": "2026-12-12",
+   "title": "3 câu ôn lại tuần này",
+   "wrong": "Please attach the report in the email.",
+   "wrong_note": "Đính kèm báo cáo vào email, attach đi với to chứ không phải in.",
+   "right": "Please attach the report to the email.",
+   "right_note": "Đính kèm báo cáo vào email giúp tôi nhé.",
+   "why": "attach đi với to theo mẫu attach something to something. Hỏi đường người lạ mở đầu bằng Excuse me, còn says đọc là /sez/.",
+   "problem": "Cuối tuần ôn lại 3 điểm đã học trong tuần, từ đính kèm email, hỏi đường tới cách đọc says.",
+   "core": "attach to, Excuse me khi hỏi đường, says đọc là /sez/.",
+   "compare": [
+    {
+     "a": "Please attach your CV to this email.",
+     "b": "Please attach your CV in this email.",
+     "note": "Câu đầu đúng vì attach đi với to, câu sau dùng in nên sai."
+    },
+    {
+     "a": "Excuse me, is this seat free?",
+     "b": "Sorry, is this seat free?",
+     "note": "Excuse me dùng để mở lời trước khi hỏi, Sorry dùng để xin lỗi sau khi đã gây phiền."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "Please attach the timetable to the invitation.",
+     "wrong": "Please attach the timetable in the invitation."
+    },
+    {
+     "right": "Excuse me, where is the station?",
+     "wrong": "Sorry, where is the station?"
+    },
+    {
+     "right": "My mother says dinner is ready now.",
+     "wrong": "My mother says dinner is ready now, đọc says là /seɪz/."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Excuse me, do you speak English?",
+     "vi": "Làm phiền chút, bạn có nói tiếng Anh không?"
+    },
+    {
+     "en": "The guide says we leave at seven.",
+     "vi": "Hướng dẫn viên nói chúng ta khởi hành lúc bảy giờ."
+    }
+   ],
+   "ipa": [
+    {
+     "text": "/sez/",
+     "source": "Oxford, Anh Anh và Anh Mỹ",
+     "note": "says, dạng ngôi thứ ba số ít của say"
+    }
+   ],
+   "dict_links": [
+    {
+     "label": "Cambridge, attach",
+     "url": "https://dictionary.cambridge.org/dictionary/english/attach"
+    },
+    {
+     "label": "Cambridge, excuse me",
+     "url": "https://dictionary.cambridge.org/dictionary/english/excuse-me"
+    },
+    {
+     "label": "Oxford, say",
+     "url": "https://www.oxfordlearnersdictionaries.com/definition/english/say_1"
+    }
+   ],
+   "quiz": {
+    "question": "Please attach the report ___ the email.",
+    "prompt": "Chọn từ đúng:",
+    "options": [
+     "in",
+     "to",
+     "on"
+    ],
+    "answer": 1,
+    "explanation": "attach đi với to theo mẫu attach something to something. Nguồn: Cambridge Dictionary, attach."
+   },
+   "practice": [
+    {
+     "prompt": "Hỏi đường người lạ, mở đầu bằng gì?",
+     "options": [
+      "Sorry",
+      "Excuse me",
+      "Please sorry"
+     ],
+     "answer": 1,
+     "explanation": "Excuse me dùng để mở lời làm phiền trước khi hỏi. Nguồn: Cambridge Dictionary, excuse me."
+    },
+    {
+     "prompt": "He says he is busy. says đọc là gì?",
+     "options": [
+      "/seɪz/",
+      "/sez/",
+      "/saɪz/"
+     ],
+     "answer": 1,
+     "explanation": "says đọc là /sez/, say đọc là /seɪ/. Nguồn: Oxford, say."
+    },
+    {
+     "prompt": "Please attach the file ___ your message.",
+     "options": [
+      "in",
+      "to",
+      "on"
+     ],
+     "answer": 1,
+     "explanation": "File được gắn vào tin nhắn nên dùng to."
+    }
+   ],
+   "remember": "attach to, Excuse me khi hỏi đường, says đọc là /sez/.",
+   "tip": "Nhớ nhanh: gắn file thì attach to, hỏi đường thì Excuse me, gặp says thì đọc /sez/.",
+   "fb": "https://www.facebook.com/1374376739101577/posts/122117985873550200",
+   "image_src": "ngay-31/Quiz-024-tong-hop-tuan.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {

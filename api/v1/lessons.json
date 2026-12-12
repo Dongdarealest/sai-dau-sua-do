@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 176,
-    "visible_lessons": 165,
+    "total_lessons": 177,
+    "visible_lessons": 166,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2651,6 +2651,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-023-promptly/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122117793741550200",
       "image": "ngay-30/Quiz-023-promptly.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "quiz-024-tong-hop-tuan",
+      "code": "Quiz #024",
+      "type": "Quiz",
+      "topic": "quiz tổng hợp",
+      "title": "3 câu ôn lại tuần này",
+      "date": "2026-12-12",
+      "wrong": "Please attach the report in the email.",
+      "right": "Please attach the report to the email.",
+      "remember": "attach to, Excuse me khi hỏi đường, says đọc là /sez/.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-024-tong-hop-tuan/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122117985873550200",
+      "image": "ngay-31/Quiz-024-tong-hop-tuan.png",
       "show_in_ui": true
     }
   ]

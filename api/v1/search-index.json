@@ -4686,5 +4686,34 @@
     "type": "Quiz",
     "date": "2026-12-11",
     "paths": []
+  },
+  {
+    "slug": "quiz-024-tong-hop-tuan",
+    "code": "Quiz #024",
+    "title": "3 câu ôn lại tuần này",
+    "wrong": "Please attach the report in the email.",
+    "right": "Please attach the report to the email.",
+    "remember": "attach to, Excuse me khi hỏi đường, says đọc là /sez/.",
+    "why": "attach đi với to theo mẫu attach something to something. Hỏi đường người lạ mở đầu bằng Excuse me, còn says đọc là /sez/.",
+    "examples": [
+      "Excuse me, do you speak English? Làm phiền chút, bạn có nói tiếng Anh không?",
+      "The guide says we leave at seven. Hướng dẫn viên nói chúng ta khởi hành lúc bảy giờ."
+    ],
+    "quiz": [
+      "Please attach the report ___ the email.",
+      "Chọn từ đúng:",
+      "in",
+      "to",
+      "on"
+    ],
+    "practice": [
+      "Hỏi đường người lạ, mở đầu bằng gì? Sorry Excuse me Please sorry",
+      "He says he is busy. says đọc là gì? /seɪz/ /sez/ /saɪz/",
+      "Please attach the file ___ your message. in to on"
+    ],
+    "topic": "quiz tổng hợp",
+    "type": "Quiz",
+    "date": "2026-12-12",
+    "paths": []
   }
 ]
