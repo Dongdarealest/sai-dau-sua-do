@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 181,
-    "visible_lessons": 170,
+    "total_lessons": 182,
+    "visible_lessons": 171,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2726,6 +2726,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-025-tong-hop-cuoi-tuan/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122118330927550200",
       "image": "ngay-32/Quiz-025-tong-hop-cuoi-tuan.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "loi-017-hard-hardly",
+      "code": "Lỗi #017",
+      "type": "Lỗi",
+      "topic": "ngữ pháp",
+      "title": "hard và hardly nghĩa ngược nhau",
+      "date": "2026-12-13",
+      "wrong": "He hardly works every day.",
+      "right": "He works hard every day.",
+      "remember": "hard chăm chỉ, hardly hầu như không.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-017-hard-hardly/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122118376695550200",
+      "image": "ngay-32/Loi-017-hard-hardly-slide-1.png",
       "show_in_ui": true
     }
   ]

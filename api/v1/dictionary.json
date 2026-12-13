@@ -2118,7 +2118,8 @@
       "mistakes": [
         "meme-002",
         "tu-002",
-        "cau-nao-dung-008"
+        "cau-nao-dung-008",
+        "loi-017-hard-hardly"
       ]
     },
     "everybody": {
@@ -3002,7 +3003,9 @@
           "meaning": "khó"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "loi-017-hard-hardly"
+      ]
     },
     "has": {
       "senses": [

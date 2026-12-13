@@ -4826,5 +4826,31 @@
     "type": "Quiz",
     "date": "2026-12-13",
     "paths": []
+  },
+  {
+    "slug": "loi-017-hard-hardly",
+    "code": "Lỗi #017",
+    "title": "hard và hardly nghĩa ngược nhau",
+    "wrong": "He hardly works every day.",
+    "right": "He works hard every day.",
+    "remember": "hard chăm chỉ, hardly hầu như không.",
+    "why": "hard là trạng từ nghĩa chăm chỉ, hết sức, còn hardly nghĩa hầu như không, gần như không bao giờ. Thêm ly vào hard là nghĩa quay ngược hẳn.",
+    "examples": [
+      "She works hard to finish the report. Cô ấy làm việc chăm chỉ để hoàn thành báo cáo.",
+      "I hardly slept last night. Tối qua tôi hầu như không ngủ được."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Khen bạn học chăm chỉ: She studies ___ every evening. hardly hard",
+      "Hầu như không nghe thấy: I can ___ hear you. hardly hard",
+      "Chọn câu đúng: He hardly works, so his boss praises him. He works hard, so his boss praises him."
+    ],
+    "topic": "ngữ pháp",
+    "type": "Lỗi",
+    "date": "2026-12-13",
+    "paths": []
   }
 ]

@@ -17462,6 +17462,93 @@
    "image_src": "ngay-32/Quiz-025-tong-hop-cuoi-tuan.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "loi-017-hard-hardly",
+   "code": "Lỗi #017",
+   "type": "Lỗi",
+   "topic": "ngữ pháp",
+   "date": "2026-12-13",
+   "title": "hard và hardly nghĩa ngược nhau",
+   "wrong": "He hardly works every day.",
+   "wrong_note": "Anh ấy hầu như không làm việc mỗi ngày.",
+   "right": "He works hard every day.",
+   "right_note": "Anh ấy làm việc chăm chỉ mỗi ngày.",
+   "why": "hard là trạng từ nghĩa chăm chỉ, hết sức, còn hardly nghĩa hầu như không, gần như không bao giờ. Thêm ly vào hard là nghĩa quay ngược hẳn.",
+   "problem": "Khen đồng nghiệp chăm chỉ mà thêm ly vào hard thì câu thành chê người ta hầu như không làm việc. Đây là cặp từ lừa nhiều người học nhất vì nhìn rất giống nhau.",
+   "core": "Khen chăm chỉ dùng hard, đặt sau động từ. Nói hầu như không dùng hardly, đặt trước động từ chính.",
+   "compare": [
+    {
+     "a": "She hardly studies at night.",
+     "b": "She studies hard at night.",
+     "note": "Câu B khen cô ấy học chăm chỉ buổi tối, câu A nói cô ấy hầu như không học."
+    },
+    {
+     "a": "We hardly know each other.",
+     "b": "We know each other hard.",
+     "note": "Hầu như không quen nhau thì dùng hardly, câu B sai."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "He works hardly for his family.",
+     "right": "He works hard for his family."
+    },
+    {
+     "wrong": "I can hard hear you.",
+     "right": "I can hardly hear you."
+    }
+   ],
+   "examples": [
+    {
+     "en": "She works hard to finish the report.",
+     "vi": "Cô ấy làm việc chăm chỉ để hoàn thành báo cáo."
+    },
+    {
+     "en": "I hardly slept last night.",
+     "vi": "Tối qua tôi hầu như không ngủ được."
+    }
+   ],
+   "remember": "hard chăm chỉ, hardly hầu như không.",
+   "tip": "Thấy ly đừng vội nghĩ là trạng từ của hard, cặp này nghĩa ngược nhau hoàn toàn.",
+   "practice": [
+    {
+     "kind": "fill_blank",
+     "prompt": "Khen bạn học chăm chỉ: She studies ___ every evening.",
+     "options": [
+      "hardly",
+      "hard"
+     ],
+     "answer": 1,
+     "explanation": "Khen chăm chỉ dùng hard."
+    },
+    {
+     "kind": "fill_blank",
+     "prompt": "Hầu như không nghe thấy: I can ___ hear you.",
+     "options": [
+      "hardly",
+      "hard"
+     ],
+     "answer": 0,
+     "explanation": "Hầu như không dùng hardly."
+    },
+    {
+     "prompt": "Chọn câu đúng:",
+     "options": [
+      "He hardly works, so his boss praises him.",
+      "He works hard, so his boss praises him."
+     ],
+     "answer": 1,
+     "explanation": "Được sếp khen vì chăm chỉ thì dùng works hard."
+    }
+   ],
+   "quiz": null,
+   "ipa": [],
+   "dict_links": [],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122118376695550200",
+   "image_src": "ngay-32/Loi-017-hard-hardly-slide-1.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
