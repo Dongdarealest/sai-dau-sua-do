@@ -4798,5 +4798,33 @@
     "type": "Quiz",
     "date": "2026-12-12",
     "paths": []
+  },
+  {
+    "slug": "quiz-025-tong-hop-cuoi-tuan",
+    "code": "Quiz #025",
+    "title": "3 câu ôn lại tuần này",
+    "wrong": "He is very talent.",
+    "right": "He is very talented.",
+    "remember": "talented sau very, signature khi ký giấy tờ, động từ theo chủ ngữ gần nhất sau nor.",
+    "why": "talent là danh từ, talented là tính từ nên sau very dùng talented. Ký giấy tờ dùng signature, còn cấu trúc neither nor chia động từ theo chủ ngữ gần nhất.",
+    "examples": [
+      "Our new designer is very talented. Nhà thiết kế mới của chúng tôi rất có tài.",
+      "Neither Lan nor her friends were at home. Cả Lan và các bạn của cô ấy đều không ở nhà."
+    ],
+    "quiz": [
+      "He is very ___.",
+      "Điền từ đúng để khen anh ấy có tài:",
+      "talent",
+      "talented"
+    ],
+    "practice": [
+      "Xin sếp ký hợp đồng, nói từ nào? autograph signature",
+      "Neither Lan nor the students ___ late. was were",
+      "Neither the students nor Lan ___ late. was were"
+    ],
+    "topic": "quiz tổng hợp",
+    "type": "Quiz",
+    "date": "2026-12-13",
+    "paths": []
   }
 ]

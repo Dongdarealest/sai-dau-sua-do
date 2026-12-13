@@ -17359,6 +17359,109 @@
    "image_src": "ngay-31/Cau-nao-dung-010-on-leave.png",
    "show_in_ui": true,
    "reel": null
+  },
+  {
+   "slug": "quiz-025-tong-hop-cuoi-tuan",
+   "code": "Quiz #025",
+   "type": "Quiz",
+   "topic": "quiz tổng hợp",
+   "date": "2026-12-13",
+   "title": "3 câu ôn lại tuần này",
+   "wrong": "He is very talent.",
+   "wrong_note": "Khen bạn có tài, talent là danh từ nên đặt sau very là chưa đúng.",
+   "right": "He is very talented.",
+   "right_note": "Anh ấy rất có tài.",
+   "why": "talent là danh từ, talented là tính từ nên sau very dùng talented. Ký giấy tờ dùng signature, còn cấu trúc neither nor chia động từ theo chủ ngữ gần nhất.",
+   "problem": "Cuối tuần ôn lại 3 điểm đã học trong tuần, khen người có tài, ký hợp đồng và neither... nor.",
+   "core": "talented sau very, signature khi ký giấy tờ, động từ theo chủ ngữ gần nhất sau nor.",
+   "compare": [
+    {
+     "a": "She is a talented singer.",
+     "b": "She is a talent singer.",
+     "note": "Trước danh từ singer cần tính từ talented, talent là danh từ."
+    },
+    {
+     "a": "Please put your signature here.",
+     "b": "Please put your autograph here.",
+     "note": "Ký giấy tờ dùng signature, autograph là chữ ký kỷ niệm của người nổi tiếng."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "Neither the teacher nor the students were late.",
+     "wrong": "Neither the teacher nor the students was late."
+    },
+    {
+     "right": "I need your signature on this form.",
+     "wrong": "I need your autograph on this form."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Our new designer is very talented.",
+     "vi": "Nhà thiết kế mới của chúng tôi rất có tài."
+    },
+    {
+     "en": "Neither Lan nor her friends were at home.",
+     "vi": "Cả Lan và các bạn của cô ấy đều không ở nhà."
+    }
+   ],
+   "ipa": [],
+   "dict_links": [
+    {
+     "label": "Cambridge, talented",
+     "url": "https://dictionary.cambridge.org/dictionary/english/talented"
+    },
+    {
+     "label": "Cambridge, signature",
+     "url": "https://dictionary.cambridge.org/dictionary/english/signature"
+    }
+   ],
+   "quiz": {
+    "question": "He is very ___.",
+    "prompt": "Điền từ đúng để khen anh ấy có tài:",
+    "options": [
+     "talent",
+     "talented"
+    ],
+    "answer": 1,
+    "explanation": "Sau very cần tính từ talented, talent là danh từ."
+   },
+   "practice": [
+    {
+     "prompt": "Xin sếp ký hợp đồng, nói từ nào?",
+     "options": [
+      "autograph",
+      "signature"
+     ],
+     "answer": 1,
+     "explanation": "Ký giấy tờ dùng signature, autograph là chữ ký kỷ niệm của người nổi tiếng."
+    },
+    {
+     "prompt": "Neither Lan nor the students ___ late.",
+     "options": [
+      "was",
+      "were"
+     ],
+     "answer": 1,
+     "explanation": "Động từ chia theo chủ ngữ gần nhất là the students nên dùng were."
+    },
+    {
+     "prompt": "Neither the students nor Lan ___ late.",
+     "options": [
+      "was",
+      "were"
+     ],
+     "answer": 0,
+     "explanation": "Chủ ngữ gần nhất là Lan nên dùng was."
+    }
+   ],
+   "remember": "talented sau very, signature khi ký giấy tờ, động từ theo chủ ngữ gần nhất sau nor.",
+   "tip": "Nhớ nhanh: có tài là talented, ký hợp đồng là signature, nhìn chủ ngữ sát nor nhất.",
+   "fb": "https://www.facebook.com/1374376739101577/posts/122118330927550200",
+   "image_src": "ngay-32/Quiz-025-tong-hop-cuoi-tuan.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {

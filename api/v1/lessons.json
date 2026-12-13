@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 180,
-    "visible_lessons": 169,
+    "total_lessons": 181,
+    "visible_lessons": 170,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2711,6 +2711,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/cau-nao-dung-010-on-leave/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122118166971550200",
       "image": "ngay-31/Cau-nao-dung-010-on-leave.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "quiz-025-tong-hop-cuoi-tuan",
+      "code": "Quiz #025",
+      "type": "Quiz",
+      "topic": "quiz tổng hợp",
+      "title": "3 câu ôn lại tuần này",
+      "date": "2026-12-13",
+      "wrong": "He is very talent.",
+      "right": "He is very talented.",
+      "remember": "talented sau very, signature khi ký giấy tờ, động từ theo chủ ngữ gần nhất sau nor.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/quiz-025-tong-hop-cuoi-tuan/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122118330927550200",
+      "image": "ngay-32/Quiz-025-tong-hop-cuoi-tuan.png",
       "show_in_ui": true
     }
   ]
