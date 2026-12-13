@@ -4444,7 +4444,9 @@
           "example_vi": "Rất vui được gặp bạn."
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "meme-014-looking-forward"
+      ]
     },
     "meeting": {
       "senses": [
@@ -4457,7 +4459,8 @@
         "loi-nhanh-001",
         "quiz-017",
         "dang-c-002",
-        "reel-a-002"
+        "reel-a-002",
+        "meme-014-looking-forward"
       ]
     },
     "melt": {

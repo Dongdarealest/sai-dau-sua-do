@@ -17648,6 +17648,93 @@
    "image_src": "ngay-32/Cau-nao-dung-011-business-trip.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "meme-014-looking-forward",
+   "code": "Meme #014",
+   "type": "Lỗi",
+   "topic": "công sở",
+   "date": "2026-12-13",
+   "title": "looking forward to meeting",
+   "wrong": "I am looking forward to meet you.",
+   "wrong_note": "Tôi mong được gặp bạn.",
+   "right": "I am looking forward to meeting you.",
+   "right_note": "Tôi mong được gặp bạn.",
+   "why": "to trong cụm look forward to là giới từ, nên động từ đứng sau nó thêm ing. Vì vậy meet đổi thành meeting.",
+   "problem": "Cuối email hẹn gặp khách, nhiều bạn viết looking forward to meet vì thấy to là nghĩ ngay tới động từ nguyên mẫu. Cụm này lại là ngoại lệ quen thuộc trong email công sở.",
+   "core": "look forward to đi với động từ thêm ing.",
+   "compare": [
+    {
+     "a": "I want to meet you tomorrow.",
+     "b": "I look forward to meeting you tomorrow.",
+     "note": "want to đi với meet nguyên mẫu, look forward to đi với meeting thêm ing."
+    },
+    {
+     "a": "We hope to see you soon.",
+     "b": "We look forward to seeing you soon.",
+     "note": "hope to đi với see nguyên mẫu, look forward to đi với seeing."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "She is looking forward to starting her new job.",
+     "wrong": "She is looking forward to start her new job."
+    },
+    {
+     "right": "They look forward to visiting Da Lat again.",
+     "wrong": "They look forward to visit Da Lat again."
+    }
+   ],
+   "examples": [
+    {
+     "en": "We look forward to hearing from you.",
+     "vi": "Chúng tôi mong nhận được phản hồi từ bạn."
+    },
+    {
+     "en": "I look forward to working with your team.",
+     "vi": "Tôi mong được làm việc với đội của bạn."
+    }
+   ],
+   "ipa": [],
+   "dict_links": [],
+   "quiz": null,
+   "practice": [
+    {
+     "kind": "fill_blank",
+     "prompt": "Cuối email hẹn gặp: I look forward to ___ you.",
+     "options": [
+      "meet",
+      "meeting"
+     ],
+     "answer": 1,
+     "explanation": "look forward to đi với động từ thêm ing nên dùng meeting."
+    },
+    {
+     "prompt": "Chọn câu đúng:",
+     "options": [
+      "We look forward to hear from you.",
+      "We look forward to hearing from you."
+     ],
+     "answer": 1,
+     "explanation": "Sau look forward to, hear đổi thành hearing."
+    },
+    {
+     "kind": "fill_blank",
+     "prompt": "Mong được làm việc cùng bạn: I look forward to ___ with you.",
+     "options": [
+      "work",
+      "working"
+     ],
+     "answer": 1,
+     "explanation": "look forward to đi với working, động từ thêm ing."
+    }
+   ],
+   "remember": "look forward to đi với động từ thêm ing.",
+   "tip": "Thấy look forward to thì nhớ ngay ing đứng sau, đừng để meet nguyên mẫu.",
+   "fb": "https://www.facebook.com/1374376739101577/posts/122118506433550200",
+   "image_src": "ngay-17/Meme-014-looking-forward-to-meeting.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {

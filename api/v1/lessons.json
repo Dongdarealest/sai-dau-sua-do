@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 183,
-    "visible_lessons": 172,
+    "total_lessons": 184,
+    "visible_lessons": 173,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2756,6 +2756,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/cau-nao-dung-011-business-trip/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122118414645550200",
       "image": "ngay-32/Cau-nao-dung-011-business-trip.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "meme-014-looking-forward",
+      "code": "Meme #014",
+      "type": "Lỗi",
+      "topic": "công sở",
+      "title": "looking forward to meeting",
+      "date": "2026-12-13",
+      "wrong": "I am looking forward to meet you.",
+      "right": "I am looking forward to meeting you.",
+      "remember": "look forward to đi với động từ thêm ing.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/meme-014-looking-forward/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122118506433550200",
+      "image": "ngay-17/Meme-014-looking-forward-to-meeting.png",
       "show_in_ui": true
     }
   ]

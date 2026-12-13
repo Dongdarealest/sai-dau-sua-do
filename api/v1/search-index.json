@@ -4880,5 +4880,31 @@
     "type": "Quiz",
     "date": "2026-12-13",
     "paths": []
+  },
+  {
+    "slug": "meme-014-looking-forward",
+    "code": "Meme #014",
+    "title": "looking forward to meeting",
+    "wrong": "I am looking forward to meet you.",
+    "right": "I am looking forward to meeting you.",
+    "remember": "look forward to đi với động từ thêm ing.",
+    "why": "to trong cụm look forward to là giới từ, nên động từ đứng sau nó thêm ing. Vì vậy meet đổi thành meeting.",
+    "examples": [
+      "We look forward to hearing from you. Chúng tôi mong nhận được phản hồi từ bạn.",
+      "I look forward to working with your team. Tôi mong được làm việc với đội của bạn."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Cuối email hẹn gặp: I look forward to ___ you. meet meeting",
+      "Chọn câu đúng: We look forward to hear from you. We look forward to hearing from you.",
+      "Mong được làm việc cùng bạn: I look forward to ___ with you. work working"
+    ],
+    "topic": "công sở",
+    "type": "Lỗi",
+    "date": "2026-12-13",
+    "paths": []
   }
 ]
