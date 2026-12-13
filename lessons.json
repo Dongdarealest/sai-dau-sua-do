@@ -17549,6 +17549,105 @@
    "image_src": "ngay-32/Loi-017-hard-hardly-slide-1.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "cau-nao-dung-011-business-trip",
+   "code": "Câu nào đúng? #011",
+   "type": "Quiz",
+   "topic": "công sở",
+   "date": "2026-12-13",
+   "title": "on a business trip",
+   "wrong": "He is in a business trip in Da Lat this week.",
+   "wrong_note": "Dùng in trước a business trip khi nói đang đi công tác.",
+   "right": "He is on a business trip in Da Lat this week.",
+   "right_note": "Tuần này anh ấy đi công tác ở Đà Lạt.",
+   "why": "Cụm cố định để nói đang đi công tác là on a business trip. Cụm này đi cùng họ với on holiday và on leave.",
+   "problem": "Sếp nhắn đang đi công tác ở Đà Lạt, bạn viết thư báo lại cho khách nhưng phân vân giữa in a business trip và on a business trip.",
+   "core": "Đi công tác thì nói on a business trip.",
+   "compare": [
+    {
+     "a": "She is on holiday this week.",
+     "b": "She is in holiday this week.",
+     "note": "Đang đi nghỉ thì dùng on holiday, không dùng in holiday."
+    },
+    {
+     "a": "My manager is on leave today.",
+     "b": "My manager is in leave today.",
+     "note": "Đang nghỉ phép thì dùng on leave, không dùng in leave."
+    }
+   ],
+   "mistakes": [
+    {
+     "right": "Our director is on a business trip to Ha Noi.",
+     "wrong": "Our director is in a business trip to Ha Noi."
+    },
+    {
+     "right": "I will be on a business trip next Monday.",
+     "wrong": "I will be in a business trip next Monday."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Please call Minh tomorrow, he is on a business trip today.",
+     "vi": "Vui lòng gọi Minh ngày mai, hôm nay anh ấy đi công tác."
+    },
+    {
+     "en": "Two engineers are on a business trip this weekend.",
+     "vi": "Hai kỹ sư đi công tác cuối tuần này."
+    }
+   ],
+   "ipa": [],
+   "dict_links": [
+    {
+     "label": "Cambridge, business trip",
+     "url": "https://dictionary.cambridge.org/dictionary/english/business-trip"
+    }
+   ],
+   "quiz": {
+    "question": "Đi công tác ở Đà Lạt tuần này, câu nào đúng?",
+    "prompt": "Chọn câu đúng:",
+    "options": [
+     "He is in a business trip in Da Lat this week.",
+     "He is on a business trip in Da Lat this week."
+    ],
+    "answer": 1,
+    "explanation": "Cụm cố định là on a business trip, giống on holiday và on leave. Nguồn: Cambridge Dictionary, business trip."
+   },
+   "practice": [
+    {
+     "prompt": "Bạn báo đồng nghiệp đang đi công tác, chọn câu đúng:",
+     "options": [
+      "She is on a business trip today.",
+      "She is in a business trip today."
+     ],
+     "answer": 0,
+     "explanation": "Đi công tác dùng cụm cố định on a business trip."
+    },
+    {
+     "prompt": "Điền từ đúng: 'He is ___ holiday this week.'",
+     "options": [
+      "in",
+      "on"
+     ],
+     "answer": 1,
+     "explanation": "Đang đi nghỉ dùng on holiday."
+    },
+    {
+     "prompt": "Bạn báo kế hoạch công tác tuần sau, chọn câu đúng:",
+     "options": [
+      "I will be in a business trip next week.",
+      "I will be on a business trip next week."
+     ],
+     "answer": 1,
+     "explanation": "Cụm on a business trip dùng cả cho chuyến công tác sắp tới."
+    }
+   ],
+   "remember": "Đi công tác thì nói on a business trip, giống on holiday.",
+   "tip": "Nhớ họ nhà on: on a business trip, on holiday, on leave.",
+   "fb": "https://www.facebook.com/1374376739101577/posts/122118414645550200",
+   "image_src": "ngay-32/Cau-nao-dung-011-business-trip.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {

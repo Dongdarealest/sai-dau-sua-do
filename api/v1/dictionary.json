@@ -7727,7 +7727,8 @@
         }
       ],
       "mistakes": [
-        "loi-012"
+        "loi-012",
+        "cau-nao-dung-011-business-trip"
       ]
     },
     "true": {
@@ -8240,7 +8241,9 @@
           "example_vi": "Hẹn gặp tuần sau."
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "cau-nao-dung-011-business-trip"
+      ]
     },
     "weekend": {
       "senses": [

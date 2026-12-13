@@ -4852,5 +4852,33 @@
     "type": "Lỗi",
     "date": "2026-12-13",
     "paths": []
+  },
+  {
+    "slug": "cau-nao-dung-011-business-trip",
+    "code": "Câu nào đúng? #011",
+    "title": "on a business trip",
+    "wrong": "He is in a business trip in Da Lat this week.",
+    "right": "He is on a business trip in Da Lat this week.",
+    "remember": "Đi công tác thì nói on a business trip, giống on holiday.",
+    "why": "Cụm cố định để nói đang đi công tác là on a business trip. Cụm này đi cùng họ với on holiday và on leave.",
+    "examples": [
+      "Please call Minh tomorrow, he is on a business trip today. Vui lòng gọi Minh ngày mai, hôm nay anh ấy đi công tác.",
+      "Two engineers are on a business trip this weekend. Hai kỹ sư đi công tác cuối tuần này."
+    ],
+    "quiz": [
+      "Đi công tác ở Đà Lạt tuần này, câu nào đúng?",
+      "Chọn câu đúng:",
+      "He is in a business trip in Da Lat this week.",
+      "He is on a business trip in Da Lat this week."
+    ],
+    "practice": [
+      "Bạn báo đồng nghiệp đang đi công tác, chọn câu đúng: She is on a business trip today. She is in a business trip today.",
+      "Điền từ đúng: 'He is ___ holiday this week.' in on",
+      "Bạn báo kế hoạch công tác tuần sau, chọn câu đúng: I will be in a business trip next week. I will be on a business trip next week."
+    ],
+    "topic": "công sở",
+    "type": "Quiz",
+    "date": "2026-12-13",
+    "paths": []
   }
 ]

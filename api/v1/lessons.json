@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 182,
-    "visible_lessons": 171,
+    "total_lessons": 183,
+    "visible_lessons": 172,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2741,6 +2741,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-017-hard-hardly/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122118376695550200",
       "image": "ngay-32/Loi-017-hard-hardly-slide-1.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "cau-nao-dung-011-business-trip",
+      "code": "Câu nào đúng? #011",
+      "type": "Quiz",
+      "topic": "công sở",
+      "title": "on a business trip",
+      "date": "2026-12-13",
+      "wrong": "He is in a business trip in Da Lat this week.",
+      "right": "He is on a business trip in Da Lat this week.",
+      "remember": "Đi công tác thì nói on a business trip, giống on holiday.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/cau-nao-dung-011-business-trip/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122118414645550200",
+      "image": "ngay-32/Cau-nao-dung-011-business-trip.png",
       "show_in_ui": true
     }
   ]
