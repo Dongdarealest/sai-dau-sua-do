@@ -17990,6 +17990,103 @@
    "image_src": "ngay-33/Viet-mot-cau-001-by.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "quiz-026-by-until",
+   "code": "Quiz #026",
+   "type": "Quiz",
+   "topic": "công sở",
+   "date": "2026-12-14",
+   "title": "by hay until",
+   "wrong": "Please send it until the end of the day.",
+   "wrong_note": "Gửi nó liên tục tới cuối ngày.",
+   "right": "Please send it by the end of the day.",
+   "right_note": "Vui lòng gửi nó trước cuối ngày.",
+   "why": "by là hạn chót, việc phải xong trước thời điểm đó. until là kéo dài liên tục tới lúc đó.",
+   "problem": "Sếp dặn gửi báo cáo trước cuối ngày, bạn phân vân giữa by và until khi viết email xác nhận.",
+   "core": "Hạn chót dùng by. Việc kéo dài liên tục tới một lúc dùng until.",
+   "compare": [
+    {
+     "a": "The shop is open until 9 pm.",
+     "b": "Please reply by 9 pm.",
+     "note": "Cửa hàng mở liên tục tới 9 giờ tối dùng until, trả lời xong trước 9 giờ dùng by."
+    },
+    {
+     "a": "I waited until Friday.",
+     "b": "Send the form by Friday.",
+     "note": "Chờ kéo dài tới thứ Sáu dùng until, gửi xong trước thứ Sáu dùng by."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Please finish it until tomorrow.",
+     "right": "Please finish it by tomorrow."
+    },
+    {
+     "wrong": "The office is open by 5 pm every day.",
+     "right": "The office is open until 5 pm every day."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Please reply by Friday.",
+     "vi": "Vui lòng trả lời trước thứ Sáu."
+    },
+    {
+     "en": "We stayed at the office until 7 pm.",
+     "vi": "Chúng tôi ở văn phòng tới 7 giờ tối."
+    }
+   ],
+   "ipa": [],
+   "dict_links": [],
+   "quiz": {
+    "question": "Please send it ___ the end of the day.",
+    "prompt": "Gửi báo cáo trước cuối ngày, chọn từ nào?",
+    "options": [
+     "until",
+     "by",
+     "in"
+    ],
+    "answer": 1,
+    "explanation": "by là hạn chót, xong trước thời điểm đó, until là kéo dài liên tục tới lúc đó. Nguồn: Cambridge Grammar, by và until."
+   },
+   "practice": [
+    {
+     "kind": "fill_blank",
+     "prompt": "Nộp hồ sơ trước thứ Hai: Please submit the file ___ Monday.",
+     "options": [
+      "until",
+      "by"
+     ],
+     "answer": 1,
+     "explanation": "Hạn chót dùng by."
+    },
+    {
+     "kind": "fill_blank",
+     "prompt": "Quán mở tới 10 giờ tối: The cafe is open ___ 10 pm.",
+     "options": [
+      "until",
+      "by"
+     ],
+     "answer": 0,
+     "explanation": "Mở liên tục tới 10 giờ dùng until."
+    },
+    {
+     "prompt": "Chọn câu đúng:",
+     "options": [
+      "Please call me until tonight.",
+      "Please call me by tonight."
+     ],
+     "answer": 1,
+     "explanation": "Gọi xong trước tối nay là hạn chót nên dùng by."
+    }
+   ],
+   "remember": "by là hạn chót, until là kéo dài tới lúc đó.",
+   "tip": "Thấy mốc thời gian là điểm phải xong việc thì chọn by, thấy việc đang diễn ra liên tục thì chọn until.",
+   "fb": "https://www.facebook.com/1374376739101577/posts/122118840447550200",
+   "image_src": "ngay-33/Quiz-026-by-until.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
@@ -18036,7 +18133,8 @@
      "quiz-018",
      "toeic-526",
      "loi-013-attach-to-email",
-     "van-dieu-001-haste-makes-waste"
+     "van-dieu-001-haste-makes-waste",
+     "quiz-026-by-until"
     ],
     "icon": "💼"
    },

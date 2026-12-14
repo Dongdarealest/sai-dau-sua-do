@@ -4984,5 +4984,36 @@
     "type": "Mẫu câu",
     "date": "2026-12-14",
     "paths": []
+  },
+  {
+    "slug": "quiz-026-by-until",
+    "code": "Quiz #026",
+    "title": "by hay until",
+    "wrong": "Please send it until the end of the day.",
+    "right": "Please send it by the end of the day.",
+    "remember": "by là hạn chót, until là kéo dài tới lúc đó.",
+    "why": "by là hạn chót, việc phải xong trước thời điểm đó. until là kéo dài liên tục tới lúc đó.",
+    "examples": [
+      "Please reply by Friday. Vui lòng trả lời trước thứ Sáu.",
+      "We stayed at the office until 7 pm. Chúng tôi ở văn phòng tới 7 giờ tối."
+    ],
+    "quiz": [
+      "Please send it ___ the end of the day.",
+      "Gửi báo cáo trước cuối ngày, chọn từ nào?",
+      "until",
+      "by",
+      "in"
+    ],
+    "practice": [
+      "Nộp hồ sơ trước thứ Hai: Please submit the file ___ Monday. until by",
+      "Quán mở tới 10 giờ tối: The cafe is open ___ 10 pm. until by",
+      "Chọn câu đúng: Please call me until tonight. Please call me by tonight."
+    ],
+    "topic": "công sở",
+    "type": "Quiz",
+    "date": "2026-12-14",
+    "paths": [
+      "tieng-anh-di-lam"
+    ]
   }
 ]
