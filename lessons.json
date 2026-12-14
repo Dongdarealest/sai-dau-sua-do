@@ -17903,6 +17903,93 @@
    "image_src": "ngay-33/Mau-cau-019-call-you-back.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "viet-mot-cau-001-by",
+   "code": "Viết một câu #001",
+   "type": "Mẫu câu",
+   "topic": "công sở",
+   "date": "2026-12-14",
+   "title": "hạn chót với by",
+   "wrong": "Please send it until Friday.",
+   "wrong_note": "Vui lòng gửi nó cho tới thứ Sáu.",
+   "right": "Please send it by Friday.",
+   "right_note": "Vui lòng gửi nó trước thứ Sáu.",
+   "why": "by chỉ hạn chót, việc phải xong trước thời điểm đó. until chỉ một việc kéo dài liên tục cho tới lúc đó, nên dùng until cho hạn gửi là sai nghĩa.",
+   "problem": "Bạn muốn hẹn một hạn chót rõ ràng trong email mà chọn nhầm giới từ thì người đọc hiểu thành việc kéo dài liên tục. Viết một câu của riêng bạn giúp nhớ mẫu này lâu hơn.",
+   "core": "Hạn chót dùng by. Kéo dài liên tục tới một lúc dùng until.",
+   "compare": [
+    {
+     "a": "The shop is open until 9 pm.",
+     "b": "Please reply by 9 pm.",
+     "note": "Cửa hàng mở liên tục tới 9 giờ tối dùng until, trả lời xong trước 9 giờ dùng by."
+    },
+    {
+     "a": "I waited until Friday.",
+     "b": "Send the form by Friday.",
+     "note": "Chờ kéo dài tới thứ Sáu dùng until, gửi xong trước thứ Sáu dùng by."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Please finish it until tomorrow.",
+     "right": "Please finish it by tomorrow."
+    },
+    {
+     "wrong": "The office is open by 5 pm every day.",
+     "right": "The office is open until 5 pm every day."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Please send the photos by tonight.",
+     "vi": "Vui lòng gửi ảnh trước tối nay."
+    },
+    {
+     "en": "Please send the report by 5 pm.",
+     "vi": "Vui lòng gửi báo cáo trước 5 giờ chiều."
+    }
+   ],
+   "remember": "by là hạn chót, until là kéo dài tới lúc đó.",
+   "tip": "Thấy một mốc thời gian là điểm phải xong việc thì chọn by, thấy việc đang diễn ra liên tục thì chọn until.",
+   "practice": [
+    {
+     "kind": "fill_blank",
+     "prompt": "Gửi hồ sơ trước thứ Hai: Please send the file ___ Monday.",
+     "options": [
+      "until",
+      "by"
+     ],
+     "answer": 1,
+     "explanation": "Hạn chót dùng by."
+    },
+    {
+     "kind": "fill_blank",
+     "prompt": "Quán mở tới 10 giờ tối: The cafe is open ___ 10 pm.",
+     "options": [
+      "until",
+      "by"
+     ],
+     "answer": 0,
+     "explanation": "Mở liên tục tới 10 giờ dùng until."
+    },
+    {
+     "prompt": "Chọn câu đúng:",
+     "options": [
+      "Please call me until tonight.",
+      "Please call me by tonight."
+     ],
+     "answer": 1,
+     "explanation": "Gọi xong trước tối nay là hạn chót nên dùng by."
+    }
+   ],
+   "quiz": null,
+   "ipa": [],
+   "dict_links": [],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122118736917550200",
+   "image_src": "ngay-33/Viet-mot-cau-001-by.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {
