@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "source": {
+      "name": "Sai Đâu Sửa Đó",
+      "site": "https://dongdarealest.github.io/sai-dau-sua-do",
+      "facebook_page": "https://www.facebook.com/profile.php?id=61596506009854",
+      "facebook_group": "https://www.facebook.com/groups/4387154551501983",
+      "license": "CC BY 4.0",
+      "attribution": "Nguồn: Sai Đâu Sửa Đó. Dùng lại nội dung xin ghi công và giữ link về Trang."
+    }
+  },
+  "lesson": {
+    "slug": "loi-018-by-end-of-day",
+    "code": "Lỗi #018",
+    "type": "Lỗi",
+    "topic": "công sở",
+    "title": "by the end of the day",
+    "date": "2026-12-14",
+    "wrong": "Please send it until the end of the day.",
+    "wrong_note": "Vui lòng gửi nó cho tới cuối ngày.",
+    "right": "Please send it by the end of the day.",
+    "right_note": "Vui lòng gửi nó trước cuối ngày.",
+    "why": "by chỉ hạn chót, việc phải xong trước thời điểm đó. until chỉ một việc kéo dài liên tục cho tới lúc đó, nên dùng until cho hạn gửi là sai nghĩa.",
+    "problem": "Sếp dặn gửi báo cáo trước cuối ngày, viết until thì câu thành gửi liên tục tới cuối ngày. Đây là lỗi giới từ hay gặp nhất khi viết email hẹn hạn chót.",
+    "core": "Hạn chót dùng by. Kéo dài liên tục tới một lúc dùng until.",
+    "compare": [
+      {
+        "a": "The shop is open until 9 pm.",
+        "b": "Please reply by 9 pm.",
+        "note": "Cửa hàng mở liên tục tới 9 giờ tối dùng until, trả lời xong trước 9 giờ dùng by."
+      },
+      {
+        "a": "I waited until Friday.",
+        "b": "Send the form by Friday.",
+        "note": "Chờ kéo dài tới thứ Sáu dùng until, gửi xong trước thứ Sáu dùng by."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Please finish it until tomorrow.",
+        "right": "Please finish it by tomorrow."
+      },
+      {
+        "wrong": "The office is open by 5 pm every day.",
+        "right": "The office is open until 5 pm every day."
+      }
+    ],
+    "remember": "by là hạn chót, until là kéo dài tới lúc đó.",
+    "examples": [
+      {
+        "en": "Please reply by Friday.",
+        "vi": "Vui lòng trả lời trước thứ Sáu."
+      },
+      {
+        "en": "We worked until midnight to finish the slides.",
+        "vi": "Chúng tôi làm việc tới nửa đêm để xong bộ slide."
+      }
+    ],
+    "practice": [
+      {
+        "kind": "fill_blank",
+        "prompt": "Gửi hồ sơ trước thứ Hai: Please send the file ___ Monday.",
+        "options": [
+          "until",
+          "by"
+        ],
+        "answer": 1,
+        "explanation": "Hạn chót dùng by."
+      },
+      {
+        "kind": "fill_blank",
+        "prompt": "Quán mở tới 10 giờ tối: The cafe is open ___ 10 pm.",
+        "options": [
+          "until",
+          "by"
+        ],
+        "answer": 0,
+        "explanation": "Mở liên tục tới 10 giờ dùng until."
+      },
+      {
+        "prompt": "Chọn câu đúng:",
+        "options": [
+          "Please call me until tonight.",
+          "Please call me by tonight."
+        ],
+        "answer": 1,
+        "explanation": "Gọi xong trước tối nay là hạn chót nên dùng by."
+      }
+    ],
+    "quiz": null,
+    "reel": null,
+    "tip": "Thấy một mốc thời gian là điểm phải xong việc thì chọn by, thấy việc đang diễn ra liên tục thì chọn until.",
+    "articulation": null,
+    "ipa": [],
+    "dict_links": [],
+    "image": "ngay-33/Loi-018-by-end-of-day.png",
+    "fb": "https://www.facebook.com/1374376739101577/posts/122118674001550200",
+    "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-018-by-end-of-day/",
+    "show_in_ui": true
+  }
+}

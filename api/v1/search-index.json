@@ -4906,5 +4906,31 @@
     "type": "Lỗi",
     "date": "2026-12-13",
     "paths": []
+  },
+  {
+    "slug": "loi-018-by-end-of-day",
+    "code": "Lỗi #018",
+    "title": "by the end of the day",
+    "wrong": "Please send it until the end of the day.",
+    "right": "Please send it by the end of the day.",
+    "remember": "by là hạn chót, until là kéo dài tới lúc đó.",
+    "why": "by chỉ hạn chót, việc phải xong trước thời điểm đó. until chỉ một việc kéo dài liên tục cho tới lúc đó, nên dùng until cho hạn gửi là sai nghĩa.",
+    "examples": [
+      "Please reply by Friday. Vui lòng trả lời trước thứ Sáu.",
+      "We worked until midnight to finish the slides. Chúng tôi làm việc tới nửa đêm để xong bộ slide."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Gửi hồ sơ trước thứ Hai: Please send the file ___ Monday. until by",
+      "Quán mở tới 10 giờ tối: The cafe is open ___ 10 pm. until by",
+      "Chọn câu đúng: Please call me until tonight. Please call me by tonight."
+    ],
+    "topic": "công sở",
+    "type": "Lỗi",
+    "date": "2026-12-14",
+    "paths": []
   }
 ]

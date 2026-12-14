@@ -1052,7 +1052,8 @@
       "mistakes": [
         "hoi-thoai-003",
         "quiz-nhanh-008",
-        "so-tay-lat-nhanh-002-email"
+        "so-tay-lat-nhanh-002-email",
+        "loi-018-by-end-of-day"
       ]
     },
     "cafe": {
@@ -2042,7 +2043,9 @@
           "meaning": "kết thúc"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "loi-018-by-end-of-day"
+      ]
     },
     "english": {
       "senses": [
@@ -3627,7 +3630,8 @@
       "mistakes": [
         "meme-003",
         "thu-thach-ngay-2",
-        "tinh-huong-001"
+        "tinh-huong-001",
+        "loi-018-by-end-of-day"
       ]
     },
     "its": {
@@ -6140,7 +6144,8 @@
       "mistakes": [
         "loi-nhanh-004",
         "loi-give-me-the-pdf",
-        "so-tay-lat-nhanh-002-email"
+        "so-tay-lat-nhanh-002-email",
+        "loi-018-by-end-of-day"
       ]
     },
     "sent": {
@@ -7865,7 +7870,9 @@
           "meaning": "cho đến khi"
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "loi-018-by-end-of-day"
+      ]
     },
     "up": {
       "senses": [

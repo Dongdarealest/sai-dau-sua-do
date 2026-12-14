@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 184,
-    "visible_lessons": 173,
+    "total_lessons": 185,
+    "visible_lessons": 174,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2771,6 +2771,21 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/meme-014-looking-forward/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122118506433550200",
       "image": "ngay-17/Meme-014-looking-forward-to-meeting.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "loi-018-by-end-of-day",
+      "code": "Lỗi #018",
+      "type": "Lỗi",
+      "topic": "công sở",
+      "title": "by the end of the day",
+      "date": "2026-12-14",
+      "wrong": "Please send it until the end of the day.",
+      "right": "Please send it by the end of the day.",
+      "remember": "by là hạn chót, until là kéo dài tới lúc đó.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-018-by-end-of-day/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122118674001550200",
+      "image": "ngay-33/Loi-018-by-end-of-day.png",
       "show_in_ui": true
     }
   ]
