@@ -1,8 +1,8 @@
 {
   "meta": {
     "api_version": "1.0.0",
-    "total_lessons": 185,
-    "visible_lessons": 174,
+    "total_lessons": 187,
+    "visible_lessons": 176,
     "source": {
       "name": "Sai Đâu Sửa Đó",
       "site": "https://dongdarealest.github.io/sai-dau-sua-do",
@@ -2786,6 +2786,36 @@
       "url": "https://dongdarealest.github.io/sai-dau-sua-do/loi-018-by-end-of-day/",
       "fb": "https://www.facebook.com/1374376739101577/posts/122118674001550200",
       "image": "ngay-33/Loi-018-by-end-of-day.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "mau-cau-019-call-you-back",
+      "code": "Mẫu câu #019",
+      "type": "Mẫu câu",
+      "topic": "công sở",
+      "title": "3 câu gọi lại lịch sự",
+      "date": "2026-12-14",
+      "wrong": "I will call back you later.",
+      "right": "I will call you back later.",
+      "remember": "call you back: đại từ đứng giữa call và back.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/mau-cau-019-call-you-back/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122118736773550200",
+      "image": "ngay-33/Mau-cau-019-call-you-back.png",
+      "show_in_ui": true
+    },
+    {
+      "slug": "viet-mot-cau-001-by",
+      "code": "Viết một câu #001",
+      "type": "Mẫu câu",
+      "topic": "công sở",
+      "title": "hạn chót với by",
+      "date": "2026-12-14",
+      "wrong": "Please send it until Friday.",
+      "right": "Please send it by Friday.",
+      "remember": "by là hạn chót, until là kéo dài tới lúc đó.",
+      "url": "https://dongdarealest.github.io/sai-dau-sua-do/viet-mot-cau-001-by/",
+      "fb": "https://www.facebook.com/1374376739101577/posts/122118736917550200",
+      "image": "ngay-33/Viet-mot-cau-001-by.png",
       "show_in_ui": true
     }
   ]

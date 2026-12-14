@@ -4932,5 +4932,57 @@
     "type": "Lỗi",
     "date": "2026-12-14",
     "paths": []
+  },
+  {
+    "slug": "mau-cau-019-call-you-back",
+    "code": "Mẫu câu #019",
+    "title": "3 câu gọi lại lịch sự",
+    "wrong": "I will call back you later.",
+    "right": "I will call you back later.",
+    "remember": "call you back: đại từ đứng giữa call và back.",
+    "why": "call back là cụm động từ tách được: đại từ như you, him, her phải đứng giữa call và back. Danh từ đầy đủ có thể đứng ở cả hai vị trí.",
+    "examples": [
+      "I am busy now. I will call you back. Tôi đang bận. Tôi sẽ gọi lại cho bạn.",
+      "Can I call you back in 10 minutes? Tôi gọi lại cho bạn sau 10 phút được không?",
+      "Please call me back when you are free. Vui lòng gọi lại cho tôi khi bạn rảnh."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Tôi sẽ gọi lại cho anh ấy tối nay: I will call ___ back tonight. him back him",
+      "Chọn câu đúng: Please call back me later. Please call me back later."
+    ],
+    "topic": "công sở",
+    "type": "Mẫu câu",
+    "date": "2026-12-14",
+    "paths": []
+  },
+  {
+    "slug": "viet-mot-cau-001-by",
+    "code": "Viết một câu #001",
+    "title": "hạn chót với by",
+    "wrong": "Please send it until Friday.",
+    "right": "Please send it by Friday.",
+    "remember": "by là hạn chót, until là kéo dài tới lúc đó.",
+    "why": "by chỉ hạn chót, việc phải xong trước thời điểm đó. until chỉ một việc kéo dài liên tục cho tới lúc đó, nên dùng until cho hạn gửi là sai nghĩa.",
+    "examples": [
+      "Please send the photos by tonight. Vui lòng gửi ảnh trước tối nay.",
+      "Please send the report by 5 pm. Vui lòng gửi báo cáo trước 5 giờ chiều."
+    ],
+    "quiz": [
+      "",
+      ""
+    ],
+    "practice": [
+      "Gửi hồ sơ trước thứ Hai: Please send the file ___ Monday. until by",
+      "Quán mở tới 10 giờ tối: The cafe is open ___ 10 pm. until by",
+      "Chọn câu đúng: Please call me until tonight. Please call me by tonight."
+    ],
+    "topic": "công sở",
+    "type": "Mẫu câu",
+    "date": "2026-12-14",
+    "paths": []
   }
 ]

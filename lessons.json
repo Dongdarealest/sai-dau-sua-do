@@ -17822,6 +17822,87 @@
    "image_src": "ngay-33/Loi-018-by-end-of-day.png",
    "reel": null,
    "show_in_ui": true
+  },
+  {
+   "slug": "mau-cau-019-call-you-back",
+   "code": "Mẫu câu #019",
+   "type": "Mẫu câu",
+   "topic": "công sở",
+   "date": "2026-12-14",
+   "title": "3 câu gọi lại lịch sự",
+   "wrong": "I will call back you later.",
+   "wrong_note": "Tôi sẽ gọi lại bạn sau, nhưng you đặt sai vị trí.",
+   "right": "I will call you back later.",
+   "right_note": "Tôi sẽ gọi lại cho bạn sau.",
+   "why": "call back là cụm động từ tách được: đại từ như you, him, her phải đứng giữa call và back. Danh từ đầy đủ có thể đứng ở cả hai vị trí.",
+   "problem": "Đang họp mà khách gọi, nói I will call back you là sai vị trí của you. Đây là lỗi rất hay gặp khi nói điện thoại công sở.",
+   "core": "call you back, call him back, call her back: đại từ luôn ở giữa.",
+   "compare": [
+    {
+     "a": "I will call back you.",
+     "b": "I will call you back.",
+     "note": "Đại từ you phải đứng giữa call và back."
+    },
+    {
+     "a": "Please call back me.",
+     "b": "Please call me back.",
+     "note": "Đại từ me cũng đứng giữa call và back."
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I will call back him tonight.",
+     "right": "I will call him back tonight."
+    },
+    {
+     "wrong": "Can you call back me later?",
+     "right": "Can you call me back later?"
+    }
+   ],
+   "examples": [
+    {
+     "en": "I am busy now. I will call you back.",
+     "vi": "Tôi đang bận. Tôi sẽ gọi lại cho bạn."
+    },
+    {
+     "en": "Can I call you back in 10 minutes?",
+     "vi": "Tôi gọi lại cho bạn sau 10 phút được không?"
+    },
+    {
+     "en": "Please call me back when you are free.",
+     "vi": "Vui lòng gọi lại cho tôi khi bạn rảnh."
+    }
+   ],
+   "remember": "call you back: đại từ đứng giữa call và back.",
+   "tip": "Thấy you, me, him, her đi với call back thì đặt đại từ vào giữa hai chữ.",
+   "practice": [
+    {
+     "kind": "fill_blank",
+     "prompt": "Tôi sẽ gọi lại cho anh ấy tối nay: I will call ___ back tonight.",
+     "options": [
+      "him",
+      "back him"
+     ],
+     "answer": 0,
+     "explanation": "Đại từ him đứng giữa call và back."
+    },
+    {
+     "prompt": "Chọn câu đúng:",
+     "options": [
+      "Please call back me later.",
+      "Please call me back later."
+     ],
+     "answer": 1,
+     "explanation": "Đại từ me đứng giữa call và back."
+    }
+   ],
+   "quiz": null,
+   "ipa": [],
+   "dict_links": [],
+   "fb": "https://www.facebook.com/1374376739101577/posts/122118736773550200",
+   "image_src": "ngay-33/Mau-cau-019-call-you-back.png",
+   "reel": null,
+   "show_in_ui": true
   }
  ],
  "site": {

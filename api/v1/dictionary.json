@@ -470,7 +470,8 @@
       ],
       "mistakes": [
         "meme-revert-back",
-        "quiz-012"
+        "quiz-012",
+        "mau-cau-019-call-you-back"
       ]
     },
     "bad": {
@@ -1053,7 +1054,8 @@
         "hoi-thoai-003",
         "quiz-nhanh-008",
         "so-tay-lat-nhanh-002-email",
-        "loi-018-by-end-of-day"
+        "loi-018-by-end-of-day",
+        "viet-mot-cau-001-by"
       ]
     },
     "cafe": {
@@ -1087,7 +1089,8 @@
       ],
       "mistakes": [
         "cau-do-nguoc-001",
-        "reel-008"
+        "reel-008",
+        "mau-cau-019-call-you-back"
       ]
     },
     "came": {
@@ -2592,7 +2595,8 @@
         }
       ],
       "mistakes": [
-        "so-tay-lat-nhanh-002-email"
+        "so-tay-lat-nhanh-002-email",
+        "viet-mot-cau-001-by"
       ]
     },
     "friend": {
@@ -3631,7 +3635,8 @@
         "meme-003",
         "thu-thach-ngay-2",
         "tinh-huong-001",
-        "loi-018-by-end-of-day"
+        "loi-018-by-end-of-day",
+        "viet-mot-cau-001-by"
       ]
     },
     "its": {
@@ -3901,7 +3906,9 @@
           "example_vi": "Hẹn gặp lại sau nhé."
         }
       ],
-      "mistakes": []
+      "mistakes": [
+        "mau-cau-019-call-you-back"
+      ]
     },
     "laugh": {
       "senses": [
@@ -6145,7 +6152,8 @@
         "loi-nhanh-004",
         "loi-give-me-the-pdf",
         "so-tay-lat-nhanh-002-email",
-        "loi-018-by-end-of-day"
+        "loi-018-by-end-of-day",
+        "viet-mot-cau-001-by"
       ]
     },
     "sent": {
@@ -7871,7 +7879,8 @@
         }
       ],
       "mistakes": [
-        "loi-018-by-end-of-day"
+        "loi-018-by-end-of-day",
+        "viet-mot-cau-001-by"
       ]
     },
     "up": {
